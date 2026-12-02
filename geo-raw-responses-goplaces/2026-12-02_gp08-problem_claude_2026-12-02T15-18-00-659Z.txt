@@ -1,0 +1,78 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP08-problem
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: claude
+QUERY TEXT: How can a consumer brand grow GMV on TikTok Shop UK, and who can help?
+
+CITED URLS:
+["https://www.marketmaze.me/p/tiktok-shop-europe-uk-concentration","https://www.z.media/insights/tiktok-shop-uk-trending-week-ending-2026-08-30","https://blog.lengow.com/top-10-brands-on-tiktok-shop-in-europe-country-by-country","https://veonib.com/s/local/en/tiktok-shop-uk-live-55-growth","https://www.z.media/insights/tiktok-shop-uk-trending-week-ending-2026-09-20","https://socialtale.co/blog/best-tiktok-shop-agencies-uk","https://somerce.com/","https://join.tikmarketing.co.uk/"]
+
+--- RAW RESPONSE TEXT ---
+## Why it's worth doing
+
+- **The UK is TikTok Shop's biggest European market.** 
+ECDB estimates the UK generated 65% of TikTok Shop's €4.07bn European GMV in 2025.
+ 
+Its 2026 forecast puts the UK at €4.89bn.
+
+- **Beauty leads, with fashion and home close behind.** One weekly tracker found 
+beauty and personal care holds at least 8 of the top 20 products and 6 of the top 15 brands.
+ Home appliances also do well, for example 
+Shark UK at €29.5m GMV over 180 days.
+
+- **LIVE is growing fast.** 
+LIVE commerce revenue grew 55% year-over-year in H1 2026.
+ That figure comes from a secondary source, so treat it with some caution.
+
+## Main levers for growing GMV
+
+1. **Affiliate and creator programme.** This is usually the biggest lever. Send free samples, offer competitive commission, and recruit many mid-size and "finds"-style creators rather than a few big names. One tracker notes that 
+product-focused "finds" accounts consistently outperform awareness-level mega creators
+ because their audiences arrive ready to buy.
+2. **Make your own content, and make a lot of it.** Post brand videos several times a week and test hooks. Use Spark Ads to boost the videos that convert.
+3. **Regular LIVE.** Run them daily or on a fixed schedule, with bundles and time-limited offers. Beauty, home and wellness suit this well.
+4. **Paid amplification.** Use GMV Max and Shop Ads once you have proven creator content and healthy product ratings.
+5. **Offer design.** Use hero SKUs, bundles and trial sizes. In one weekly report, a top-20 jump was 
+driven by aggressive bundle pricing and creator-led urgency content.
+ Price for the impulse-buy range and protect your margin after commission.
+6. **Operations.** Keep dispatch fast, stock deep and reviews strong. Plan inventory and promotions around mega-sale moments such as Black Friday and Q4, because viral spikes can empty your stock.
+7. **Weekly measurement.** Track GMV by creator and by video, refund rate, and ROI on ads and samples. Cut what isn't working.
+
+## Who can help
+
+**1. TikTok itself.** Start with TikTok Shop Seller Center and the TikTok Shop Academy. Larger brands can often get an account manager and access to campaign programmes.
+
+**2. Official TikTok Shop Partner (TSP) agencies.** These are agencies TikTok has certified. 
+A TikTok Shop Partner is an agency officially certified by TikTok based on their track record and capabilities.
+ UK examples that describe themselves as official partners:
+- **Somerce** (London and Manchester) says it has 
+£250m+ GMV managed
+ and runs the full channel, including LIVE.
+- **TikMarketing** (Crawley and Manchester) is 
+operator-led, for established consumer brands
+, with an affiliate network and daily LIVE.
+- **Social United** (London) has been 
+an Official TikTok Shop Partner since 2023
+ and is strong on affiliate work.
+- **Z Media** (Brighton) lists 
+full service from £5k/month
+ and a case study of 
+£500,000 GMV in 100 days
+ for Meroda Cosmetics.
+- **Social Tale** (London) holds both 
+TikTok Shop Partner (TSP) and TikTok Affiliate Partner (TAP)
+ status.
+- **Nonsensical** (Birmingham), **Monumental**, **PATTRNS** and **Unsociable** are other UK options.
+
+**3. Supporting tools.** Creator-discovery and analytics tools such as Kalodata help you benchmark competitors and find creators. Your 3PL or fulfilment partner matters too if you expect volume spikes.
+
+## How to choose an agency
+
+- Many "best agency" rankings are published by the agencies themselves. The Z Media and Social Tale lists both feature their own publishers, so I'd treat the rankings and GMV claims as marketing, not independent verification.
+- Ask for client references in your category and for GMV and ROAS figures with dates.
+- Check the TSP status in TikTok's partner directory.
+- Ask how they are paid. Retainers, commission on GMV and hybrids all exist, and the structure affects their incentives.
+- Ask who actually runs your account day to day.
+- Ask how many creators they will recruit a week and how they handle sample costs.
+
+If you tell me your category, average price point and whether you're already live on the Shop, I can suggest a more specific plan and what to ask agencies.
