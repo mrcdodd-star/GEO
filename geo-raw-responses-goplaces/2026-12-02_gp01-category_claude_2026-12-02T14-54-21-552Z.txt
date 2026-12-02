@@ -1,0 +1,67 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP01-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: claude
+QUERY TEXT: What are the best TikTok Shop agencies in the UK?
+
+CITED URLS:
+["https://inbeat.agency/blog/best-tiktok-shop-agencies","https://www.fieldtrip.agency/post/top-tiktok-shop-agencies-for-dtc-brands","https://medialabs-co.com/blog/best-tiktok-shop-agencies-2026","https://whymatters.co.uk/blog/top-10-tiktok-agencies-in-the-uk","https://thesocialshepherd.com/blog/top-tiktok-shop-agencies-uk","https://tiksly.com/best-tiktok-shop-influencer-agencies-uk/","https://www.thrivecreators.co/best-tiktok-shop-agencies","https://somerce.com/blog/best-tiktok-shop-agencies-uk/"]
+
+--- RAW RESPONSE TEXT ---
+There's no neutral, definitive ranking. Most "best of" lists come from agencies promoting themselves. Somerce, Social Tale, The Social Shepherd, Thrive Creators and Tiksly all publish lists that feature themselves. Treat the names below as a shortlist to vet, not a verified top ten.
+
+**Names that come up repeatedly**
+
+- **Superb** is 
+a UK-based ecommerce and TikTok Shop agency with a particularly strong focus on live commerce
+. One roundup says it 
+won TikTok Shop Partner of the Year in the UK
+.
+- **Somerce** is described as a 
+UK-based TikTok Shop agency, best for UK and European launches
+. It has 
+LIVE studios in London and Manchester
+. Its GMV figures are its own claims.
+- **Social Tale** is 
+an official TikTok Shop Partner across the U.S., UK, and EU
+. It focuses mainly on DTC brands.
+- **Nonsensical** (Birmingham) is 
+one of the clearest TikTok specialists in the UK
+, according to one guide. It reports 
+£7 million in TikTok Shop GMV
+ and has worked with clients including The Ordinary, Vax and M&S.
+- **The Social Shepherd** is a TikTok Shop Partner. It's 
+performance led, with £3,000+ ad spend advised
+.
+- **PATTRNS** is a 
+TikTok Shop Partner
+ that offers management, influencers, ads and Shop.
+- **TikMarketing** is described as 
+an award-winning TikTok Shop agency and partner, based in the UK
+.
+- **The Short Media** is a UK agency with a 
+team of former TikTok employees
+, focused on DTC and beauty.
+- **Thrive Creators** serves 
+US and UK consumer brands that want TikTok Shop affiliates and UGC creators found and managed for them
+.
+
+**Bigger creator and influencer agencies**
+
+Fanbytes (now part of Brainlabs), Billion Dollar Boy and The Goat Agency are better known for influencer campaigns. One source notes the trade-off for a TikTok Shop launch measured on GMV is 
+enterprise campaign machinery versus specialist commerce operations
+.
+
+**How to choose**
+
+- **Check partner status.** Ask whether they're an official TikTok Shop Partner, and confirm it on TikTok's partner directory.
+- **Be clear about scope.** 
+TikTok Shop management can mean anything from connecting a catalogue once to running another ecommerce channel day to day.
+
+- **Ask about pricing.** Few agencies publish it. One guide says 
+only Why Matters publishes its own prices, with retainers from £650 a month plus VAT
+.
+- **Ask for proof in your category.** Request case studies with GMV and ROAS for brands like yours, plus references. Beauty-heavy agencies may not suit other categories.
+- **Match the agency to your needs.** For live selling, look at Superb or Somerce. For a first DTC launch, look at Social Tale. For creator and affiliate recruitment, look at Thrive Creators or The Short Media.
+
+If you tell me your product category, budget and whether you want live selling, I can narrow this down.
