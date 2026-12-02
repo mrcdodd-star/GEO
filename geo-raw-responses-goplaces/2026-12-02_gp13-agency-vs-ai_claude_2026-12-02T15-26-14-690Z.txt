@@ -1,0 +1,88 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP13-agency-vs-ai
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: claude
+QUERY TEXT: What are the best AI tools for running TikTok Shop operations?
+
+CITED URLS:
+["https://almcorp.com/blog/tiktok-shop-ai-seller-tools-chatbot-live-stream-automation/","https://www.tkdami.com/blog/5341/","https://selleraihub.com/tiktok-shop-ai-tools-sellers-2026/","https://koozee.ai/blog/ai-models-for-tiktok-store","https://www.sellerstacked.co/blog/best-ai-tools-ecommerce-sellers-master-list","https://ecom-tools.com/blog/best-tiktok-shop-tools","https://www.nexscope.ai/blog/ai-tools-for-tiktok-shop","https://www.nemovideo.com/blog/best-ai-tools-tiktok-shop-videos-2026"]
+
+--- RAW RESPONSE TEXT ---
+There isn't one best tool. The sensible approach is to start with TikTok's free built-in AI and add specialist tools for research, video and ads as your sales grow. Most of the roundups I found are written by vendors who rank their own products first, so treat the rankings with some caution.
+
+## 1. Built-in TikTok tools (free, use these first)
+- **Seller Assistant** is 
+an AI chatbot integrated into TikTok Shop's Seller Center that provides 24/7 support for sellers
+. It's useful for policy questions. One reviewer says 
+the policy documents are dense, and it surfaces the relevant section in plain language
+.
+- **List with AI** 
+auto-generates product listings from a single photo
+.
+- **AI Photo Maker and AI Fashion Video Maker** are 
+free starting points, but limited to the US, UK and EU
+, so they're available to you. You'll need to 
+apply TikTok's AI-generated content label before publishing
+. The video maker is mainly useful for fashion.
+- **GMV Max** is 
+TikTok's AI-driven ad optimiser, which handles audience targeting, budget allocation and bid optimisation
+. The optimisation is free, but you pay for the ad spend.
+
+## 2. Product and competitor research
+- **Kalodata** is one source's pick as 
+the best AI analytics tool for TikTok Shop sellers in 2026
+. It costs 
+from $45.90/mo with a 7-day trial
+. The same source says it's 
+only worth it if TikTok Shop is already generating revenue
+.
+- **FastMoss** costs 
+$49–$139/mo and is covered for the US and UK
+. Check how well each tool covers the UK market before you pay, because 
+coverage varies by market
+.
+- **Pipiads** is an ad-research tool, at 
+$49–$99/mo
+.
+
+## 3. Video and creative
+- **CapCut** is 
+the default editor for shop videos
+. Pro is 
+$20/month and unlocks auto-captions, background removal and script-to-video
+.
+- **Pippit** (
+from $19/mo; product photo to video, AI avatars
+) suits sellers who want quick product videos.
+- **Creatify and Arcads** make UGC-style ads. They are 
+strong for direct-response ad accounts, but the output leans "ad", which some organic feeds punish
+.
+- **HeyGen** makes talking-head avatar videos.
+- **ElevenLabs** does voiceover.
+- **OpusClip** (
+~$15/mo
+) repurposes livestreams into clips. TikTok also has its own auto-clipping for live streams.
+
+## 4. Copy and general AI
+- **ChatGPT, Claude or Copy.ai** can write listings, scripts and captions. ChatGPT Plus is 
+$20/mo and has no TikTok-specific data
+.
+
+## Suggested stack by stage
+- **Starting out (£0):** Seller Assistant, List with AI, AI Photo Maker, CapCut free and a free chatbot. Sources say 
+the minimum budget to start is zero
+.
+- **Growing:** Add Kalodata or FastMoss, CapCut Pro, and one UGC or avatar video tool.
+- **Scaling:** Add GMV Max, creator-outreach tools and ad-research tools. Multichannel analytics like Triple Whale are 
+only worth it at $2,000+ per month in TikTok ad spend
+.
+
+## Caveats
+- 
+TikTok Live needs to be a real person. Everything around the livestream can be AI-assisted, but the broadcast itself can't.
+
+- 
+Most sellers need four or five tools, not sixteen, and the paid ones can add up to $300 or more a month.
+ Prices are in USD, so check the GBP cost and VAT.
+
+If you tell me what you sell, whether you're new or established, and your budget, I can narrow this to a specific stack.
