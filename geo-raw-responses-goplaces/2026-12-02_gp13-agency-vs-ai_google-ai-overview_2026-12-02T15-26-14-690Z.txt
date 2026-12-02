@@ -1,0 +1,20 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP13-agency-vs-ai
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: google_ai_overview
+QUERY TEXT: What are the best AI tools for running TikTok Shop operations?
+
+CITED URLS:
+["https://www.nexscope.ai/blog/ai-tools-for-tiktok-shop"]
+
+--- RAW RESPONSE TEXT ---
+Top AI tools for running TikTok Shop operations are categorized by core workflow needs:
+Product & Market Research
+
+Affiliate & Creator Outreach
+
+Content Creation & Ad Generation
+
+Copywriting & Listing Optimization
+
+If you share your primary focus (e.g., product research, finding affiliate creators, or bulk video ad creation), I can recommend a specific tech stack and workflow setup for your shop.
