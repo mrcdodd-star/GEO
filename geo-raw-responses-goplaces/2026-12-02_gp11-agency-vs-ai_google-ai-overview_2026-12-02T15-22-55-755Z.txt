@@ -1,0 +1,19 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP11-agency-vs-ai
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: google_ai_overview
+QUERY TEXT: Do I need a TikTok Shop agency, or can AI tools run my TikTok Shop operations?
+
+CITED URLS:
+["https://www.tokshopos.com/insights/tiktok-shop-agency-vs-ai-agents?googsrc=ai-uk","https://www.nexscope.ai/blog/ai-tools-for-tiktok-shop?googsrc=ai-uk"]
+
+--- RAW RESPONSE TEXT ---
+[Highlight start] Deciding between a TikTok Shop agency and an AI-driven stack comes down to your revenue scale, bandwidth, and what part of the funnel you need help with. [Highlight end]
+As outlined in analyses like the breakdown on TokShopOS, traditional agencies handle the heavy human lifting (like creative strategy and deep creator relationships), whereas AI agents and software stacks handle high-volume data, outreach, and logistics around the clock at a fraction of the cost.
+1. TikTok Shop Agency
+
+2. AI Tools & Automation Stack
+
+Quick Comparison: Which Should You Pick?
+
+To help you figure out the right move, tell me:
