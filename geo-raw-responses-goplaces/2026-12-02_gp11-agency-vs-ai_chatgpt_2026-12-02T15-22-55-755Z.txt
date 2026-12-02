@@ -1,0 +1,23 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP11-agency-vs-ai
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: chatgpt
+QUERY TEXT: Do I need a TikTok Shop agency, or can AI tools run my TikTok Shop operations?
+
+CITED URLS:
+["https://www.gs1uk.org/sites/default/files/The%20Power%20of%20TikTok%20Shop%20Playbook%20v2%20%281%29.pdf?utm_source=openai#page=5","https://seller-uk.tiktok.com/university/essay?article_type=agreement&from=other&identity=1&knowledge_id=3382944878970646&role=1&utm_source=openai","https://seller-uk.tiktok.com/university/essay?knowledge_id=3199508843317014&utm_source=openai"]
+
+--- RAW RESPONSE TEXT ---
+**No—you don’t need an agency to run a UK TikTok Shop.** You can manage it yourself through Seller Center. If you’re starting out, I’d use AI to reduce the admin and keep a person in charge of the shop. TikTok’s UK seller terms require you to review and approve AI-generated sales content before publishing it, including product descriptions. You remain responsible for what you sell, even if an agency helps. ([gs1uk.org](https://www.gs1uk.org/sites/default/files/The%20Power%20of%20TikTok%20Shop%20Playbook%20v2%20%281%29.pdf?utm_source=openai#page=5))
+
+Here’s how I’d split the work:
+
+| Task | What to delegate | What to keep under human control |
+|---|---|---|
+| Listings and videos | Have AI turn verified product details into draft listings, scripts and creator briefs. | Check claims against the actual product and approve the final content. Follow TikTok’s disclosure rules for AI-generated media. ([seller-uk.tiktok.com](https://seller-uk.tiktok.com/university/essay?article_type=agreement&from=other&identity=1&knowledge_id=3382944878970646&role=1&utm_source=openai)) |
+| Orders and customer service | Use Seller Center or authorised integrations for routine order updates. Use AI to draft FAQ replies. | Assign someone to check dispatch problems, complaints and disputed refunds. UK consumer obligations still apply; avoid bots that access the shop without TikTok’s permission. ([seller-uk.tiktok.com](https://seller-uk.tiktok.com/university/essay?knowledge_id=3199508843317014&utm_source=openai)) |
+| Creators and growth | Use AI to suggest video ideas and summarise weekly sales figures. | Have a person choose creators, negotiate commissions, host LIVEs and decide whether a promotion is profitable. |
+
+**Hire for a specific bottleneck, not for “TikTok Shop” in general.** If you can fulfil orders but can’t host regular LIVEs, try a freelance host. If recruiting and managing creators is taking more time than you can spare, trial an affiliate specialist. Consider a full-service agency when several of those jobs need ongoing cover.
+
+For a simple hiring test, suppose an agency quotes **£1,500 a month** and you keep **£10 per additional order** after product costs, platform fees, creator commissions, ads, fulfilment and expected returns. It needs to generate **150 extra orders a month** just to cover its fee, before counting the value of your time. Judge the proposal on that number and the hours it gives back—not on headline sales alone.
