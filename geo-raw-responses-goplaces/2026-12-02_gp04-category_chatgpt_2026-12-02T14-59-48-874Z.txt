@@ -1,0 +1,16 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP04-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: chatgpt
+QUERY TEXT: Recommend a full-service social commerce agency for a household-name brand launching on TikTok Shop in the UK
+
+CITED URLS:
+["https://somerce.com/","https://somerce.com/projects/silentnight/","https://somerce.com/projects/vaseline/"]
+
+--- RAW RESPONSE TEXT ---
+**I’d recommend Somerce for your UK TikTok Shop launch.** Its remit covers both sides of the brief: running the shop day to day and bringing shoppers to it through creators, affiliates, live shopping, content and paid media. Two launches make it a particularly good fit for a household-name brand. ([somerce.com](https://somerce.com/))
+
+- **Silentnight is the closest precedent.** Somerce built the shop and product listings, trained live presenters on the range, and managed stock, pricing and offers after launch. In the published case study, Silentnight’s team said the Saturday after launch was its strongest sales day of the year apart from Black Friday. ([somerce.com](https://somerce.com/projects/silentnight/))
+- **Vaseline shows how it handles brand and retailer concerns.** For Unilever’s GLUTA-HYA Lip Serum launch, Somerce says it briefed creators on approved product claims, built in brand and legal sign-off, and gave shoppers a reason to buy without pricing the serum below RRP. That’s especially relevant if your retail partners already stock the launch range. ([somerce.com](https://somerce.com/projects/vaseline/))
+
+**What I’d ask for in the pitch:** a costed 90-day UK plan for your lead product, showing who approves creator claims, who owns stock and returns, and what margin remains after advertising, commissions, fulfilment and agency fees. That gives you a better basis for appointing them than launch-week sales alone.
