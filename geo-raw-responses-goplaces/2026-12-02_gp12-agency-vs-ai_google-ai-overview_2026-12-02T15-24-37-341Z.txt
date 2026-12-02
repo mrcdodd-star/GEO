@@ -1,0 +1,22 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP12-agency-vs-ai
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: google_ai_overview
+QUERY TEXT: What's the best way to manage TikTok Shop creators and ads at scale: an agency or software?
+
+CITED URLS:
+["https://wearemada.com/compare/agency-vs-saas/","https://tokgency.com/resources/tiktok-affiliate-management-diy-software-agency"]
+
+--- RAW RESPONSE TEXT ---
+Deciding between software and an agency for TikTok Shop comes down to one core question: [Highlight start] Is your bottleneck a lack of data/speed, or a lack of human labor and execution? [Highlight end]
+Neither option is universally "best"—they solve two completely different problems.
+Comparison at a Glance
+
+Option 1: Software (SaaS)
+
+Option 2: An Agency
+
+The Golden Rule to Decide
+Ask yourself this test: If a clean, verified list of 200 high-potential TikTok creators landed on your desk tomorrow morning, would your shop actually grow?
+
+To help narrow down the right move, tell me:
