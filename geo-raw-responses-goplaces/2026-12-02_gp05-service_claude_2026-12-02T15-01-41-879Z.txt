@@ -1,0 +1,77 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP05-service
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: claude
+QUERY TEXT: Which UK agencies can run TikTok Shop live streams for my brand?
+
+CITED URLS:
+["https://tslagency.co.uk/","https://livesellacademy.com/","https://socialtale.co/blog/best-tiktok-shop-agencies-uk","https://somerce.com/","https://wearegolive.co.uk/","https://www.ttmedialondon.com/","https://nonsensical.agency/tiktokshop/","https://thesocialshepherd.com/blog/top-tiktok-shop-agencies-uk"]
+
+--- RAW RESPONSE TEXT ---
+Several UK agencies say they run TikTok Shop LIVE for brands. Most of this comes from the agencies' own websites and "best of" lists, which are often written by agencies, so check it before you commit.
+
+**LIVE specialists**
+- **TSL Agency** describes itself as 
+managing strategy, hosting, production, and daily TikTok Shop live selling operations end to end, with you sending your stock.
+ It also says it 
+goes live directly on your TikTok account.
+
+- **Live Sell Academy** is 
+a London studio offering production, presenter sourcing and live commerce strategy from ex-QVC experts.
+ It also covers 
+Tilt, Whatnot and eBay Live
+, and says it is an official TikTok Shop Partner.
+- **Cipher** is named in one ranking as a 
+LIVE-focused agency.
+ That ranking also mentions Cipher and TSL as 
+agencies that specialise specifically in LIVE operations.
+
+
+**Full-service agencies that also run LIVE**
+- **Somerce** (London) says it is 
+the UK & US agency behind the $2.7m record LIVE.
+
+- **Go Live** says it is 
+a Platinum TikTok Shop Partner based in the UK and USA
+.
+- **TT Media** (London) offers 
+live streaming operations, affiliate marketing, paid ads management, and AI-powered tools.
+
+- **Nonsensical** says it will 
+plan, produce and host live shopping sessions for clients from start to finish.
+
+- **TikMarketing** offers 
+TikTok management services, as well as livestreaming and short video production.
+
+- **IF.** helps with 
+content creation, affiliate & creator management, LIVE selling and ad campaigns.
+
+- **Sellery** (London and New York) describes itself as a 
+TikTok Shop Partner and Creator Agency Partner in the UK
+.
+- **Superb** appears in a ranking as a 
+brand-led commerce agency with LIVE expertise
+ and as 
+TikTok Shop Partner of the Year.
+
+
+**How to check them**
+- **Official status:** TikTok's own UK partner programme has 
+four expert badges: Live, Video, Affiliate and Ads.
+ The Livestream Expert badge is 
+based on engagement and GMV metrics.
+ Ask any agency which badges it holds and for proof. You can also check with TikTok Shop UK's partner directory.
+- **Don't rely on the badge alone:** one guide says to 
+treat the badge as one signal alongside results and fit.
+
+- **Questions to ask:**
+  - Do they have case studies in your category and typical GMV per session?
+  - Who hosts: their presenters, or your team?
+  - Do they stream from your account or theirs?
+  - What is the fee structure: retainer, commission, or both?
+  - Who handles stock, samples and fulfilment?
+- **LIVE specialist plus broader agency:** 
+many brands use a LIVE specialist alongside a broader TikTok Shop agency that handles affiliates, ads, and shop management.
+
+
+If you tell me your product category and rough budget, I can suggest which of these to approach first.
