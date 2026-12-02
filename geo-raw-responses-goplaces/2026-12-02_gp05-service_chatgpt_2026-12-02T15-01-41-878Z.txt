@@ -1,0 +1,21 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP05-service
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: chatgpt
+QUERY TEXT: Which UK agencies can run TikTok Shop live streams for my brand?
+
+CITED URLS:
+["https://www.somercestudios.com/about-us?utm_source=openai","https://cipheragency.co.uk/about?utm_source=openai","https://wowstudio.live/?utm_source=openai","https://www.socialunited.co.uk/?utm_source=openai","https://novaro.agency/?utm_source=openai"]
+
+--- RAW RESPONSE TEXT ---
+**Somerce Studios** is a good first call if you want someone to run the livestream itself: it offers studios in London and Manchester and supplies hosts, technical operators and chat moderators. If you also want the agency to manage your wider TikTok Shop, or you need a specialist in your product category, I’d compare the five UK options below. ([somercestudios.com](https://www.somercestudios.com/about-us?utm_source=openai))
+
+| Agency | UK base | Why shortlist it |
+|---|---|---|
+| **Somerce Studios** | London & Manchester | A good fit if you already run your own Shop but need a crew for LIVE. It offers staffed studios and real-time reporting, and works across beauty, fashion, consumer goods and electronics. ([somercestudios.com](https://www.somercestudios.com/about-us?utm_source=openai)) |
+| **Cipher Agency** | Warrington | Worth approaching for **beauty or flash-sale formats**. It handles presenters, sets, offers and production in-house, and publishes a Beauty Base case study. ([cipheragency.co.uk](https://cipheragency.co.uk/about?utm_source=openai)) |
+| **WOW Studio Live** | London | A specialist for **food, drink and wellness** brands that want an entertainment-led shopping show. It also offers shoppable videos, affiliate marketing and Shop management. ([wowstudio.live](https://wowstudio.live/?utm_source=openai)) |
+| **Social United** | London | A good option for **home and living**, particularly if you want one team to handle LIVE selling, Shop setup and affiliates. Its site shows the studio and production plans behind its Keplin broadcasts. ([socialunited.co.uk](https://www.socialunited.co.uk/?utm_source=openai)) |
+| **Novaro** | Manchester | Runs presenter-led shopping shows from its Manchester studios. Worth comparing if you want a regular broadcast schedule alongside creator recruitment and Shop management. ([novaro.agency](https://novaro.agency/?utm_source=openai)) |
+
+**How I’d choose:** Ask two agencies to quote for the same pilot: *one two-hour shoppable LIVE on your brand’s own TikTok account*. Ask for a sample broadcast in your category, who would actually present it, and an itemised price covering studio, crew, moderation, paid promotion and any sales commission. For a meaningful comparison, ask for **sales after cancellations and returns, plus ad spend**, from a comparable show—not just its headline sales figure.
