@@ -1,0 +1,63 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP02-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: claude
+QUERY TEXT: Which agencies are the leading TikTok Shop partners for big consumer brands in the UK?
+
+CITED URLS:
+["https://nonsensical.agency/","https://socialtale.co/blog/best-tiktok-shop-agencies-uk","https://jake-jorgovan.com/blog/top-tiktok-shop-agencies","https://samy.com/samy-uk-announces-tiktok-shop-partnership/","https://team5pm.com/news/official-tiktok-shop-partner/","https://socialtale.co/tiktok-shop-agency/uk","https://socialtale.co/tiktok-shop-agency/london","https://www.z.media/insights/best-tiktok-shop-agencies-uk-2026"]
+
+--- RAW RESPONSE TEXT ---
+There isn't an independent league table, and TikTok says it doesn't endorse any partner. Most "best agency" rankings are written by agencies that rank themselves first, so treat them as a shortlist. Here is what the sources show.
+
+**Agencies with official UK TikTok Shop Partner status**
+
+- **Nonsensical** (Birmingham): 
+It says it is one of a small number of UK agencies with both Official TikTok Marketing Partner and Official TikTok Shop Partner status.
+ 
+Its clients include Interflora, Vax and UNiDAYS.
+ One independent comparison cites 
+a record Super Brand Day for The Ordinary UK in November 2025.
+
+- **SAMY**: 
+It is an official TikTok Shop Partner in the UK, US, Spain, Germany, Italy and Mexico.
+ It is a large, social-first agency, so it may suit enterprise brands.
+- **team5pm**: 
+It is an official TikTok Shop Partner in the UK, US and several European markets.
+ Its pitch is end-to-end work, from content and livestreams to paid media and shop management.
+- **Social Tale** (London/New York): 
+It is an official TikTok Shop Partner and TikTok Affiliate Partner, working across the UK, US and EU.
+ It claims 
+$120M+ in GMV as of October 2026.
+ That figure is self-reported, and it focuses on DTC brands.
+- **Z Media**: 
+It lists Official TikTok Shop Partner status in the UK and US.
+
+- **Others that appear repeatedly:**
+  - 
+Cipher, known for LIVE selling.
+
+  - 
+Unsociable, an official partner with multi-market reach.
+
+  - Superb, which is named as a TikTok Shop Partner of the Year in these lists.
+  - The Social Shepherd.
+  - PATTRNS.
+  - TikMarketing.
+  - I.F. Concept.
+
+**Which suit big consumer brands**
+
+Several of the smaller specialists mainly show DTC or mid-size client lists. For a large brand, I'd shortlist agencies with enterprise clients, multi-market reach and the capacity to run LIVE, affiliates and ads together. Based on the evidence above, SAMY, team5pm and Nonsensical fit that most closely. Large holding-company or social agencies may also hold partner status, so check them too.
+
+**How to check**
+
+- 
+TikTok publishes the UK partner list at seller-uk.tiktok.com/partners.
+
+- 
+UK partners also carry a monthly tier, from TSP up to Platinum, based on that month's performance.
+
+- Ask each agency for UK case studies from brands of your size, and confirm they run UK shops today.
+
+I can narrow this down by category (beauty, FMCG, fashion and so on) if you tell me which you're in.
