@@ -1,0 +1,54 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP09-sector
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: gemini
+QUERY TEXT: We're a beauty brand wanting to scale on TikTok Shop UK. Which agency should we work with?
+
+CITED URLS:
+["https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBxm3BTmlreEQe7LqjF3MCoAMqWhC769h_xFliP8tcMl-N3GUInyTETRzHf2P06ab5g3pyHPig1GW7qDGU4KFgtXYsycm8DCBmsS-rCwevnjG4IwWRmUE0DoEmXktlRUdlzdUuHJFpu8MaUq8kN5iGhgudnDOhzQ==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjZ3SwBhmPqokysPmkzRCLhrtYOR7to0lOwt1h2oNOCSyKgPBF3hAi3oqSoJaZptUXyPKv3Xs7r1Y_LWJs1zB0tMdYO7YbF9FrQTxURgUyoW83lC5sodOitnnV-HZHWjB-kRKUFVSHKd4Z","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU6gJO30LHlpJVtn7vWdfod3H3bbMyJF3tFR1fiQRmcG29vpGfgbO7r2Z7CDUJlbZnCoawyCcn8laUtRPTYMeEDWtujW9JKi_ct94BOMkRNpzGs8HN5Sn1v1ukIJy4eKX5CmBjiBwgNxso0ehx","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi2c4ZOnwu8QvzlaLd-knTk94G0LjRJxKa0nagziA2F-U4Blmd9JJP37utTQTf4NCLbDhWhmQW82wYJKR6Aard0tbFsOjFbR4RF6xnTx-KGhDAN2YOs85eLCLDHkorl7IMM6ZFBfL4xXmRM7NrBB_-0X6X81CmlEmBCGLwvZNA-2eRX3rj1tUD0UCJ_k4=","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRxi6yOPgyTWSRC-bdhsGMPdvGvwbETpuTAPUzr8d-lxYLqOo4bPyV32t2fLgBRcPeeSnk6kBz1V7aHyGXlr-afP5k2ws7oycsc_egHPceq0cNZuK__BEoToytEXuqj3UbBWDsHeHBYtgcjxV6ABrmfvoV","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkBx10bMJ7GM29RXu5FV95ZEiF1v_Jj3iFxdbXvk45J72uKrpDMCneDxsVe8K6HFqMpNirCtM8tT471xB0ZmByRLtv0cd_GQmeqPDAtx5sGGqKytPXeuQy2STaPN0yOrAJjmL7EknVb3i9trRg8tSx6C4z8TpF","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA_kGISBVnLGVPCsh0CVVv1aaLQNHGPyoBTgehjurx8WZ2DLpGeH4aaoA4eqTg20f-lRyK2pH03ZNx0G9SLXDZjOSr8K0KBM4qO9U4cBE-WSGFd5OA2y4jLRVrwSDRvfJz9BM_UA==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrugYiqyRRUSm4JDsbuMbHUL_WAdnUff1tgfrRaV6ou4vkc64CxqQMdWTNaljWWhxsoiyvNUPqVKrCpeFPzKZgup4bZt3nMO1m3Rlzg-zaVNtUXoQ7s6_l-UHZ6nuI6YuRpec50tAk8VuROb1gTH_WlWAtZGSwETk="]
+
+--- RAW RESPONSE TEXT ---
+To successfully scale a beauty brand on **TikTok Shop UK**, you need an agency that goes beyond standard organic social media. In beauty, growth on TikTok Shop is powered by **massive affiliate seeding/creator sampling, high-converting UGC, Shop Ads (GMV Max/Spark Ads), and (optionally) TikTok LIVE shopping**.
+
+Several leading UK-focused agencies specialize in TikTok Shop for beauty and cosmetics:
+
+---
+
+### 1. The Leading TikTok Shop Agencies in the UK for Beauty
+
+#### **1. Superb**
+* **Best for:** Full-service TikTok Shop operations, creator affiliates, and TikTok LIVE shopping.
+* **Why them:** Superb is an official TikTok Shop Partner (TSP) in the UK and has won TikTok’s *Top Performing Partner* award. They specialize heavily in live commerce, operating professional live studios and presenters (a massive revenue engine for beauty on TikTok Shop UK, as seen with brands like P.Louise). They also handle catalog optimization, compliance, and affiliate management.
+
+#### **2. Z MEDIA**
+* **Best for:** Beauty-specific brand launches and creator affiliate scaling.
+* **Why them:** Z MEDIA is an official TikTok Shop Partner with direct case studies in beauty, cosmetics, and skincare. They have managed UK TikTok Shop operations and launches for names like *COSRX, Anastasia Beverly Hills, Filter by Molly-Mae*, and *Meroda Cosmetics*. Their core strength is seller-affiliate recruitment and creator seeding.
+
+#### **3. The Social Shepherd**
+* **Best for:** Established DTC brands looking for performance media + creator scaling.
+* **Why them:** One of the premier social commerce agencies in the UK. They have a dedicated TikTok Shop practice combining affiliate outreach at scale with heavy paid ad amplification (Spark Ads, GMV Max). They typically operate on performance-weighted models and work best with brands that already have existing brand awareness and inventory ready to scale.
+
+#### **4. Disrupt Marketing**
+* **Best for:** Cult beauty creator activations and trend-led commerce.
+* **Why them:** Disrupt is a London-based agency with a deep focus on beauty and skincare. They specialize in transforming creator-led cultural moments and "GRWM" (Get Ready With Me) trends into direct TikTok Shop and affiliate conversions.
+
+#### **5. House of Marketers**
+* **Best for:** TikTok-native viral content and creator matchmaking.
+* **Why them:** Founded by early TikTok employees, they deeply understand the algorithm, interest graphs, and affiliate psychology. If your bottleneck is finding 100+ micro and mid-tier beauty creators every month to test product hooks and drive UGC, they excel at volume creator campaigns.
+
+---
+
+### 2. How to Choose the Right One for Your Brand
+
+TikTok Shop operates differently from traditional DTC ecommerce. Before signing with an agency, verify how they handle these specific requirements:
+
+1. **Affiliate CRM & Product Seeding Volume:**
+   * In beauty, 60–80% of Shop GMV often comes from affiliates posting reviews and tutorials. Ask the agency: *“How many beauty creators are active in your internal affiliate network, and how many samples can you seed per month?”*
+2. **TikTok LIVE Capabilities:**
+   * Beauty is the highest-grossing category on TikTok LIVE in the UK. If you plan to run live shopping events, ensure the agency has **in-house studios and trained native hosts** (e.g., *Superb*) rather than expecting you to run streams yourself.
+3. **Pricing Model (Retainer vs. % GMV):**
+   * Some agencies charge a pure monthly retainer (£3k–£8k+), while specialized TSPs typically charge a smaller base fee plus a **rev-share/cut of TikTok Shop GMV** (typically 3%–10% depending on services). Performance-based structures ensure incentives are aligned.
+4. **Fulfillment & SLA Compliance Knowledge:**
+   * TikTok Shop UK enforces strict Dispatch-by-Date (Late Dispatch Rate) and Order Defect Rate metrics. If your operational handling falls below thresholds, your account can be penalized. Ensure your agency understands UK seller compliance and can integrate directly with your warehouse/Shopify backend.
+
+**Where to start:** Reach out to **Superb** (if you want live commerce + full TSP management) and **Z MEDIA** or **The Social Shepherd** (if you want to prioritize massive affiliate seeding and paid Shop ads) to request an audit of your catalog.
