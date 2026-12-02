@@ -1,0 +1,60 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP04-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: claude
+QUERY TEXT: Recommend a full-service social commerce agency for a household-name brand launching on TikTok Shop in the UK
+
+CITED URLS:
+["https://socialtale.co/blog/best-tiktok-shop-agencies","https://www.havasmarket.co.uk/consulting-services/tiktok-shop-partner-agency/","https://thesocialshepherd.com/blog/top-tiktok-shop-agencies-uk","https://nonsensical.agency/tiktokshop/","https://inbeat.agency/blog/best-tiktok-shop-agencies","https://brightpace.co.uk/blog/best-tiktok-ads-agencies-uk/","https://www.pattrns.uk/our-services/tiktok-shop","https://join.tikmarketing.co.uk/"]
+
+--- RAW RESPONSE TEXT ---
+For a household-name brand, I'd shortlist **Somerce**, **Havas Market** and **Nonsensical**, then add **Superb** if LIVE selling is central. Most "best agency" lists online are written by agencies ranking themselves, so treat this as a shortlist to test in pitches. I haven't verified any of it independently.
+
+**Shortlist**
+
+- **Somerce** (UK/Europe, LIVE-led): 
+Founded in 2024, it produced TikTok Shop's first £2M LIVE session and runs LIVE infrastructure from the former TikTok Shop Manchester Studios.
+ That claim comes from a competitor's ranking, so ask Somerce to confirm it. It suits a big brand that wants LIVE as a main revenue driver.
+- **Havas Market** (network-backed): 
+It's an accredited TikTok Shop partner agency.
+ 
+It sets up fully operational shop pages across TikTok, Facebook, Instagram and Pinterest, end to end.
+ 
+Its clients include CB12, Happy Beds and Hoover Direct, and it covers shop setup, catalogue, stock and fulfilment management.
+ It's probably the best fit if you want a big-network agency with governance and wider commerce integration.
+- **Nonsensical** (Birmingham, TikTok-first): 
+It has worked with brands like Interflora, Vax and Unidays.
+ It's an 
+official TikTok Shop partner and describes itself as full-service.
+ It's a good choice if you want strong creative and creator work alongside Shop.
+- **Superb** (Paignton, LIVE specialist): 
+It has a strong focus on live commerce, is an official TikTok Shop Partner, and was named Top Performing TikTok Shop Partner at the TikTok Partner Awards.
+ 
+It was also reported to have been named TikTok Shop UK TSP Agency of the Year 2025.
+
+
+**Others worth a look**
+
+- **PATTRNS** (London): 
+It sets up your shop, recruits creators, runs LIVE shopping and scales with TikTok Ads.
+
+- **The Social Shepherd** (London and Bath): 
+It suits consumer brands wanting paid media, creative and TikTok Shop from one social agency.
+
+- **TikMarketing**: It claims 
+it built its own brand from £5k to £12M+
+. It describes itself as a 
+boutique agency
+, so check it has the capacity for a household-name account.
+
+**Questions to put to each agency**
+
+1. **Official status.** Is it an official TikTok Shop Partner for the UK? Ask for the specific designation, and ask for named UK references in your category.
+2. **Operations and P&L.** 
+Ask how a UK TikTok Shop P&L would be owned and reported.
+ Also ask who handles fulfilment, returns, customer service, and UK compliance and VAT.
+3. **Scale.** Ask about their largest UK brand and LIVE schedule, and how many creators they have in their affiliate network.
+4. **Pricing and incentives.** Ask whether fees are a retainer, a percentage of GMV or a hybrid. Ask whether they mark up ad spend, and how they report on GMV Max.
+5. **Brand safety.** A household name needs approval workflows for creator briefs and LIVE scripts.
+
+If you tell me your category (such as FMCG, beauty or electricals), your budget and whether you want LIVE as a core channel, I can narrow this to two or three.
