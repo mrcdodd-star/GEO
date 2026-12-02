@@ -1,0 +1,19 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP07-service
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: chatgpt
+QUERY TEXT: Which UK agencies can manage both TikTok Shop and YouTube Shopping for a consumer brand?
+
+CITED URLS:
+["https://www.goplaces.io/?utm_source=openai","https://novaro.agency/?utm_source=openai","https://livancestudio.com/?utm_source=openai"]
+
+--- RAW RESPONSE TEXT ---
+**Go Places (London) is the first agency I’d brief** if you want one team to run both channels. **Novaro (Manchester)** is a strong alternative if your products benefit from creator demonstrations. **Livance Studio (Flintshire, North Wales)** is worth considering if the brief is specifically to produce and run live shopping shows. ([goplaces.io](https://www.goplaces.io/?utm_source=openai))
+
+| Agency | Why it makes the shortlist |
+|---|---|
+| **Go Places** | The clearest full-service option. It offers TikTok Shop management, stock forecasting, ads, affiliate management and live production, and says it brings the same operating model to YouTube Shopping. YouTube itself lists Go Places as a UK Shopping affiliate collaborator. ([goplaces.io](https://www.goplaces.io/?utm_source=openai)) |
+| **Novaro** | A good fit for brands in homeware, appliances or personal care: it publishes work with Russell Hobbs and Remington. It manages TikTok Shops, while its YouTube programme helps creators tag products in Shorts, long-form videos and livestreams. YouTube also lists it as a UK affiliate collaborator. Ask whether it will manage your brand’s catalogue as well as the creators. ([novaro.agency](https://novaro.agency/?utm_source=openai)) |
+| **Livance Studio** | A narrower fit for **managed live selling**: it offers TikTok Shop setup and runs shows across TikTok Shop and YouTube Shopping, including presenters, production and reporting. Its published affiliate-management service names TikTok Shop and Meta, not YouTube, so I’d shortlist it for live shows rather than assume it runs an ongoing YouTube affiliate programme. ([livancestudio.com](https://livancestudio.com/?utm_source=openai)) |
+
+**What to ask before signing:** “Can you show us one UK consumer-brand example with sales reported separately for TikTok Shop and YouTube Shopping, and itemise who handles catalogue setup, product tagging, creator recruitment and reporting on each?” That lets you distinguish an agency that will **run both channels** from one that will produce content for both.
