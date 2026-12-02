@@ -1,0 +1,16 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP02-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: google_ai_overview
+QUERY TEXT: Which agencies are the leading TikTok Shop partners for big consumer brands in the UK?
+
+CITED URLS:
+["https://thesocialshepherd.com/","https://uk.pattern.com/solutions/tiktok-shop","https://www.thrivecreators.co/best-tiktok-shop-agencies","https://www.google.com/goto?url=CAESYAHEIkXXTkh8i8LVpVydNBvFOEohFcmqhKeXdEGsqIQ0g5NucQdzCNk96JUYz3xjjn3mShrOu6pQRfn8cDkaeeVf7w3paIDu7KPwlYjxFnB0QTmlwfhve243bdC7-6zY8g"]
+
+--- RAW RESPONSE TEXT ---
+Several standout agencies specialize in launching, scaling, and managing TikTok Shop operations for major consumer brands in the UK. They combine [Highlight start] creator affiliate networks, live-shopping management, and end-to-end e-commerce logistics [Highlight end] :
+
+You can also browse verified performance and technology partners directly via the official TikTok Marketing Partner Directory to filter by regional capabilities and tier.
+If you'd like, let me know:
+
+I can help narrow down which partner model fits best.
