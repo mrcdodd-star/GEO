@@ -1,0 +1,76 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP11-agency-vs-ai
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: claude
+QUERY TEXT: Do I need a TikTok Shop agency, or can AI tools run my TikTok Shop operations?
+
+CITED URLS:
+["https://selleraihub.com/tiktok-shop-ai-tools-sellers-2026/","https://www.globaldatinginsights.com/featured/tiktok-shop-rolls-out-new-tools-to-boost-seller-efficiency/","https://www.storika.ai/guides/tiktok-shop-seller-ai-black-friday-2026","https://koozee.ai/blog/ai-models-for-tiktok-store","https://kliqmgmt.com/articles/tiktok-shop-uk-fees","https://mrprime.com/tiktok-shop-agency/","https://www.beasocial.co.uk/blog/how-much-does-a-tiktok-shop-agency-cost","https://tslagency.co.uk/how-much-does-it-cost-to-outsource-tiktok-shop-management/"]
+
+--- RAW RESPONSE TEXT ---
+**Short answer:** AI tools can handle much of the admin work, but they can't run a shop end to end. Whether you need an agency depends mainly on your size and how much time you have.
+
+## What AI tools can do now
+
+- **TikTok's own tools are free.** 
+List with AI, AI Fashion Video Maker and Seller Assistant are all free for TikTok Shop sellers.
+ The Seller Assistant chatbot 
+answers questions about product listings, gives real-time performance insights and recommendations, and can connect you to live agents.
+
+- **Seller Center now has AI agents for peak periods.** In November 2026, TikTok grouped 
+six tools, including Product Growth Opportunities, One-Click SEO, Content Opportunities, LIVE Recommendations and a Campaigns agent,
+ into a Black Friday guide.
+- **Photo tools are available in the UK.** The 
+built-in AI Photo Maker is available inside Seller Center for US, UK and EU sellers.
+ TikTok allows AI-generated product visuals 
+as long as you apply the platform's AI-generated content label before publishing.
+
+- **Third-party tools cover video and research.** Examples are HeyGen, Arcads and Creatify for video, and Kalodata for product and creator research.
+
+## What AI doesn't replace
+
+Most of the difficulty is commercial, not admin. UK fees are 
+a standard 9% platform commission, inclusive of VAT, on most completed sales,
+ and 
+affiliate commission is separate from TikTok's platform commission.
+ One agency points out that 
+creators, samples, shipping and ads decide whether an order makes money.
+ The same agency says you need 
+the cash for a first payout 31 days after delivery.
+
+
+The parts that still need a person are:
+- Negotiating with creators and building affiliate relationships
+- Working out unit economics, such as whether you can pay 10–15% creator commission and still profit
+- Stock and fulfilment planning
+- Judging which content is working and why
+
+AI can assist with each of these, but it won't own them.
+
+## What agencies cost
+
+Agency pricing in the UK varies a lot depending on who you ask:
+- 
+Monthly retainers typically run £2,000 to £10,000+.
+
+- 
+GMV commission models usually take 6% to 12%.
+ Another agency puts this at 8–20%.
+- Other sources quote anything from 
+£1,000–£4,000 a month
+ up to 
+£3,000 to £25,000.
+
+
+Those figures come from agencies marketing themselves, so treat them as rough guides. Also note that 
+GMV Max and Shop Ads budgets are paid to TikTok, separate from the management fee.
+
+
+## How I'd decide
+
+- **Early-stage or small budget:** Run it yourself with TikTok's free AI tools and a few cheap add-ons. A £3k+ monthly retainer is hard to justify before you know the product sells on video.
+- **Proven product, aiming to scale (e.g. £30k+ GMV a month):** An agency or a part-time specialist is more likely to pay for itself. Creator and affiliate management and LIVE are the hardest parts to run well alone.
+- **Middle route:** Use AI for listings, SEO, content drafts and reporting. Hire a freelancer or an agency on a short project basis for creator outreach or a launch.
+- **If you do hire an agency:** Check that it's an official TikTok Shop Partner. Ask for UK case studies in your category, and be wary of long lock-ins. A hybrid fee that rewards results is a reasonable structure.
+
+If you tell me your product category, rough price point and monthly budget, I can help you work out whether the margins support creator commission and an agency fee.
