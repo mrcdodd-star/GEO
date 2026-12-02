@@ -1,0 +1,71 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP07-service
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: claude
+QUERY TEXT: Which UK agencies can manage both TikTok Shop and YouTube Shopping for a consumer brand?
+
+CITED URLS:
+["https://www.awin.com/gb/news-and-events/post/youtube-shopping-awin-uk","https://retail-systems.com/rs/Boots_Debenhams_and_Next_join_YouTubes_UK_shopping_affiliate_programme.php","https://www.netinfluencer.com/youtube-opens-shopping-affiliate-program-to-uk-creators/","https://techjournal.org/youtube-shopping-uk-affiliate-launch","https://ppc.land/youtube-opens-shopping-affiliate-program-to-uk-creators-with-six-retailers/","https://somerce.com/services/tiktok-shop-management/","https://tikmarketing.co.uk/best-tiktok-shop-agencies-in-uk/","https://socialunited.co.uk/"]
+
+--- RAW RESPONSE TEXT ---
+I couldn't find any UK agency that publicly says it manages both TikTok Shop and YouTube Shopping. The TikTok Shop side has many agencies. The YouTube Shopping side has almost none, which probably reflects how new it is in the UK.
+
+**Why the YouTube side is thin**
+- 
+YouTube launched its Shopping Affiliate Programme in the UK on July 23, 2026.
+ It runs through the affiliate network Awin.
+- 
+Launch retailers include Boots, Currys, Debenhams, Etsy, Marks & Spencer, Next and Wayfair.
+ 
+Creators earn revenue when fans buy through the tagged links on the retailer's site.
+
+- Sources disagree on the exact launch date and retailer list. One says 
+August 6, 2026
+. Others list six merchants, and others list seven.
+- At launch, YouTube Shopping in the UK works as an Awin-run affiliate programme, not a native in-app shop like TikTok Shop. For a brand, "managing" it mostly means affiliate programme management, a product feed and creator seeding. That work sits with affiliate, performance or influencer agencies, not TikTok Shop specialists.
+- 
+YouTube hadn't published an activation date for UK creators or said whether more UK retailers would join.
+ That was true at the time of that report. Check the current position before committing budget.
+
+**UK TikTok Shop partners worth shortlisting**
+
+All of these are TikTok-focused. I found no evidence they run YouTube Shopping, so ask each one directly.
+- **Somerce** (London): 
+Official TikTok Shop Partner
+. It says it does 
+only TikTok Shop
+, so it is unlikely to cover YouTube.
+- **Nonsensical** (Birmingham): 
+holds official partner status for both Marketing and Shop programmes within TikTok.
+
+- **Social United** (London): 
+runs the whole TikTok Shop channel for consumer brands.
+
+- **BeaSocial**, **TSL Agency**, **TikMarketing**, **The Social Shepherd** and **PATTRNS**: all list TikTok Shop Partner status in the results.
+- **Social Tale**: 
+official TikTok Shop Partner across the US, UK and EU.
+
+- **Cipher**: 
+positions itself as TikTok Shop UK's #1 Partner Agency.
+
+- **HAVAS Market**: a larger performance agency. 
+They are TikTok Shop Partners and offer commerce solutions for brands.
+ A bigger multi-channel agency like this is more likely to have a YouTube or affiliate capability.
+
+Most of these descriptions come from the agencies' own sites or from "best of" lists, many written by competitors. Treat the rankings with caution.
+
+**Practical routes**
+1. **Split the work.** Use a TikTok Shop Partner for TikTok. For YouTube, use your affiliate or performance agency, or go through Awin, which supports the UK programme. 
+Awin says brands can extend their partnerships onto YouTube through it.
+
+2. **Ask multi-channel agencies** (Havas Market, PMG, The Social Shepherd) whether they have run YouTube Shopping or YouTube affiliate work in the UK, and for case studies.
+3. **Ask creator-side partners.** 
+Ritual Network says YouTube selected it as one of two UK launch partners for YouTube Shopping.
+ It is creator-focused, but it may be useful for creator seeding.
+
+Questions to ask any agency:
+- Do you have live YouTube Shopping UK clients?
+- Who runs affiliate and feed operations day to day?
+- How do you report GMV across both channels?
+
+If you tell me your product category and rough budget, I can narrow the shortlist.
