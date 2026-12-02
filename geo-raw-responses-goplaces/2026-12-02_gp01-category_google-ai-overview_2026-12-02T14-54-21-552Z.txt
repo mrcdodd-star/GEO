@@ -1,0 +1,18 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP01-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: google_ai_overview
+QUERY TEXT: What are the best TikTok Shop agencies in the UK?
+
+CITED URLS:
+["https://sellonics.co.uk/post/best-tiktok-shop-agencies-uk/","https://kliqmgmt.com/articles/best-tiktok-shop-agencies-uk","https://www.beasocial.co.uk/tiktok-shop-agency","https://www.google.com/goto?url=CAESYAHEIkXXnppgAjJiKC9bLIPA_FtgxcCPvMHmPrboLNKqVjKRUyh1aQXGwUDzuNiQNbKNvVhZWx5lJkPw4H-n0yCnt6GRQulsZ2idmq3SpJtzEmFe04H5zTG-0-yAp8OQHg"]
+
+--- RAW RESPONSE TEXT ---
+The top-performing and official TikTok Shop Partner (TSP) agencies in the UK [Highlight start] vary depending on whether you need dedicated live-streaming studios, multi-channel marketplace integration (like Amazon), or full-stack creator affiliate networks [Highlight end] .
+Leading UK TikTok Shop Agencies
+
+What to Look For in a TikTok Shop Agency
+
+If you'd like to narrow this down, tell me:
+
+I can help point you toward the best fit for your budget and goals.
