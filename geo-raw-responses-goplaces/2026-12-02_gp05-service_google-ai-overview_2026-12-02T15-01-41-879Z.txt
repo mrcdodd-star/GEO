@@ -1,0 +1,16 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP05-service
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: google_ai_overview
+QUERY TEXT: Which UK agencies can run TikTok Shop live streams for my brand?
+
+CITED URLS:
+["https://tslagency.co.uk/","https://nonsensical.agency/tiktok-shop-live-agency/","https://www.tgen.limited/"]
+
+--- RAW RESPONSE TEXT ---
+When looking to scale your brand through real-time commerce on TikTok Shop in the UK, [Highlight start] several specialized, official TikTok-partnered agencies [Highlight end] manage end-to-end live streaming production, hosting, and ad-scaling.
+Prominent UK Agencies for TikTok Shop Live Streams
+
+What These Agencies Typically Handle for Brands
+
+If you'd like to narrow this down, tell me:
