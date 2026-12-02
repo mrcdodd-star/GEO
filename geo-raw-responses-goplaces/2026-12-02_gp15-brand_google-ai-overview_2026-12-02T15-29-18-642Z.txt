@@ -1,0 +1,15 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP15-brand
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: google_ai_overview
+QUERY TEXT: Who are GoPlaces' main competitors in TikTok Shop live shopping?
+
+CITED URLS:
+["https://www.goplaces.io/","https://www.hubfluence.io/blog/tiktok-live-shopping-agency"]
+
+--- RAW RESPONSE TEXT ---
+GoPlaces (Go Places Limited) positions itself as a premier end-to-end social commerce and TikTok Shop live shopping partner (notably recognized as a prominent/leading live shopping force in the UK with in-house broadcast studios and proprietary tech like 1Place).
+In the competitive landscape of TikTok Shop live-selling agencies, studio-production providers, and social commerce accelerators, GoPlaces competes with a mix of specialized live-stream agencies and full-service social commerce partners:
+Top TikTok Live Shopping & Social Commerce Competitors
+
+Are you looking at competitors from a UK/European market perspective or the US market? I can also break down how their tech platforms or studio setups compare to GoPlaces' 1Place system.
