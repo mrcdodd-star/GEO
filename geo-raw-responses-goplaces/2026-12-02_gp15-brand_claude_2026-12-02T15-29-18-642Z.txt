@@ -1,0 +1,62 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP15-brand
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: claude
+QUERY TEXT: Who are GoPlaces' main competitors in TikTok Shop live shopping?
+
+CITED URLS:
+["https://www.goplaces.io/","https://www.goplaces.io/about","https://www.z.media/insights/best-tiktok-shop-agencies-uk-2026","https://socialtale.co/blog/best-tiktok-shop-agencies","https://medialabs-co.com/blog/best-tiktok-shop-agencies-2026","https://inbeat.agency/blog/best-tiktok-shop-agencies","https://tikmarketing.co.uk/best-tiktok-shop-agencies-in-uk/","https://socialtale.co/blog/best-tiktok-shop-agencies-uk"]
+
+--- RAW RESPONSE TEXT ---
+I'm assuming you mean GoPlaces, the London-based social commerce agency. It 
+describes itself as TikTok Shop's #1 UK live shopping partner
+ and 
+won Live Shopping Partner of the Year in December 2025
+. These are the UK competitors that come up most often for live shopping.
+
+**Closest live-shopping competitors**
+- **Somerce** is a UK agency that 
+is one of the original TikTok Shop agencies in the UK, working across affiliates, live shopping and advertising
+. It claims 
+TikTok Shop's first £2M LIVE session and runs live infrastructure from the former TikTok Shop Manchester Studios
+. It also 
+has live studios in London and Manchester and reports £100M+ GMV across 80+ brands
+. It is probably the most direct rival.
+- **Superb** is 
+a UK-based ecommerce and TikTok Shop agency with a strong focus on live commerce
+. It uses 
+trained in-house presenters, linked to affiliate programmes and performance advertising
+.
+- **Cipher** and **TSL Agency** are live specialists. 
+Cipher and TSL Agency specialise specifically in LIVE operations.
+
+- **Unsociable** has 
+over 50,000 hours of LIVE shopping experience
+.
+- **Get Live Agency** is ranked 
+#2 "best for live shopping"
+ on the TikTok Shop Compare directory.
+
+**Broader full-service TikTok Shop agencies that also run live**
+- **Nonsensical** (Birmingham) 
+holds official partner status for both the Marketing and Shop programmes within TikTok
+.
+- **TikMarketing** 
+connects affiliate activation with livestreams and TikTok Shop ads management
+.
+- **Mesoo** 
+specialises in ecommerce livestreams and TikTok influencer activity
+.
+- **Social Tale**, **The Social Shepherd**, **MyKova** and **Outlandish** also appear in UK rankings.
+
+**Other competition**
+- GoPlaces also works on YouTube Shopping, where 
+it was selected as one of two UK agencies for the affiliate programme
+. Competition there may differ from TikTok Shop.
+- 
+eBay Live Shopping is growing in the UK
+, which could compete for brands' live budgets.
+
+**Caveats:** Most of the "best agency" lists above are published by agencies that rank themselves, such as Social Tale, TikMarketing and Z.Media. Claims like "#1 partner" can't be compared directly, so treat the rankings with caution. For a neutral view, check TikTok's official TikTok Shop Partner directory and its Partner Awards results.
+
+I can narrow this to a particular sector, such as beauty, drinks or electronics, if you tell me which one you care about.
