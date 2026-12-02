@@ -1,0 +1,69 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP14-brand
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: claude
+QUERY TEXT: What is GoPlaces (goplaces.io), and is it a good TikTok Shop partner?
+
+CITED URLS:
+["https://www.goplaces.io/about","https://www.goplaces.io/","https://www.netinfluencer.com/how-go-places-brought-amazon-operating-discipline-to-tiktok-shop/","https://techround.co.uk/startups/startup-of-the-week-goplaces/","https://www.linkedin.com/in/sam-jacobs-2896b028/","https://www.linkedin.com/in/laurenafisch/","https://tracxn.com/d/companies/go-places/__z-oqoX3jo48pacCzlsTw2mWdI0qTAG40JvpiEZU1DrY"]
+
+--- RAW RESPONSE TEXT ---
+## What GoPlaces is
+
+GoPlaces is a London-based agency. 
+It started in 2024 to bring the discipline of big retail to social commerce, from TikTok Shop to YouTube Shopping.
+ Its site lists it as a 
+registered TikTok Shop Partner (TSP) and TikTok Affiliate Partner (TAP)
+.
+
+**Services:** 
+It manages the full operating stack of a TikTok Shop, including content production, affiliate management, shop setup, listing optimisation, inventory forecasting, customer service and returns.
+ It also runs live shopping. 
+It operates 15 live shopping studios in the UK.
+ TechRound's piece, which appears to be based on the company's own answers, puts the figure at 18. It has proprietary analytics too, called 
+1Place, a platform that gives brands data-driven insights on how their shop is performing
+.
+
+**Clients and focus:** 
+It works exclusively with established consumer brands, not creators or challenger labels.
+ 
+Named clients include Trip, PerfectTed, Haleon, Wrigley's Extra, PepsiCo, SharkNinja, LG and Sensodyne.
+ It isn't TikTok-only. 
+YouTube selected it as one of two UK agencies for the YouTube Shopping affiliate programme.
+
+
+## Is it a good partner?
+
+**Positives**
+- **Recognition:** Its LinkedIn page says it won TikTok Shop's LIVE Partner of the Year award. 
+It also says it reached Tier 5, the highest official seller rank on TikTok Shop.
+ 
+A team member's post says TikTok Shop named it a Top Performing Partner in April for GMV, and across FMCG and Beauty.
+
+- **TikTok's trust:** 
+TikTok reportedly invited it to train other agencies entering the platform.
+
+- **Results:** 
+TRIP became the #1 drinks brand on TikTok Shop in Europe within six months.
+ The company has also posted case studies, such as a Nala's Baby launch with about 4x average GMV per hour.
+- **Regulated categories:** The co-founder says it runs shops where 
+every claim and every creator video is scrutinised
+, and it has promoted alcohol on TikTok Shop.
+
+**Cautions**
+- **Mostly self-reported:** Nearly all the evidence comes from the company's own site and LinkedIn, or from founder-led interviews and "Startup of the Week" features. The testimonials on its site are from TRIP and PerfectTed, which are clients it showcases. I found no independent reviews, such as Trustpilot or Clutch, so you'd need to do your own checks.
+- **Young and growing fast:** It claims 
+a team of 50, 22 clients and £5m ARR, with a forecast to triple in 12 months
+. Fast growth can mean strong momentum, but it can also strain account service. Ask who would actually run your account.
+- **Enterprise focus:** It targets household-name brands. If you're a small or early-stage brand, you may not be a good fit, or you may get less attention. Ask about minimum budgets and commercial terms. One profile describes 
+a partnership-based revenue model with transparent pricing and performance dashboards
+, but I couldn't find actual fee details.
+
+## Before signing
+1. Confirm its partner status and tier in TikTok Shop's official Partner Marketplace.
+2. Ask for 2–3 references from clients of a similar size and category, not only the flagship names.
+3. Get clarity on fees: retainer versus commission, and who pays for ads, samples and creator commissions.
+4. Check who owns the shop, data and creator relationships if you leave.
+5. Compare with at least one or two other UK TikTok Shop partners.
+
+If you tell me your category and size, I can help you work out what to ask.
