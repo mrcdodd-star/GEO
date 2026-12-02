@@ -1,0 +1,84 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP12-agency-vs-ai
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: gemini
+QUERY TEXT: What's the best way to manage TikTok Shop creators and ads at scale: an agency or software?
+
+CITED URLS:
+[]
+
+--- RAW RESPONSE TEXT ---
+For UK brands scaling on TikTok Shop, the choice between an **agency** (specifically a TikTok Shop Partner / TSP) and a **software stack (with an in-house team)** comes down to one question: **Do you want to buy immediate distribution, or build an in-house operational asset?**
+
+In practice, high-growth TikTok Shop brands rarely rely 100% on a full-service agency long-term. Instead, they typically use **software + a lean in-house team** for creator volume, and occasionally bring in an agency for specific high-leverage levers.
+
+A breakdown of how both options compare and a strategic framework can help determine the right approach.
+
+---
+
+### Option 1: The Agency Route (TikTok Shop Partner / TSP)
+
+*Best if: You have budget, lack internal TikTok expertise, and want revenue fast without building an operations team.*
+
+#### How it works:
+You hire an accredited TikTok Shop Partner (TSP) or influencer performance agency. They handle creator discovery, outreach, sending samples, Spark Ads whitelisting, and campaign optimization.
+
+* **Pros:**
+  * **Turnkey execution:** Immediately solves the operational headache of creator outreach, contracts, and sample tracking.
+  * **Established creator networks:** Good UK TSPs already have rosters of active, verified affiliate creators and can get your product into videos within weeks.
+  * **LIVE shopping infrastructure:** If your strategy involves LIVE shopping, agencies often have built-in studios, hosts, and tech setups in the UK.
+* **Cons:**
+  * **High cost / margin drag:** Expect retainers (£3,000–£10,000+/month) plus 10–20% of ad spend or a commission on GMV. On a platform with already tight affiliate margins, this cuts deep.
+  * **Lack of long-term leverage:** The agency owns the creator relationships. If you part ways, your affiliate momentum often collapses.
+  * **Quality variance:** Many agencies rely on mass generic outreach templates, which can burn through creator goodwill or pair your brand with low-quality accounts.
+
+---
+
+### Option 2: The Software + In-House Route
+
+*Best if: You want to protect margins, maintain brand control, and build an enduring creator CRM and paid-media engine.*
+
+#### How it works:
+You invest in software tools and hire a lean internal team (e.g., one UK-based Head of TikTok + overseas/remote Creator Outreach Specialists or Virtual Assistants) to run the operation.
+
+#### What the tech stack looks like:
+* **Creator Discovery & Intelligence:** Tools like **Kalodata** or **FastMoss** (essential for UK TikTok Shop analytics, discovering which creators are driving revenue for competitors, and tracking top-selling SKUs).
+* **Affiliate Outreach & CRM:** TikTok Shop Seller Center’s native affiliate tools (Targeted/Open Collaborations) paired with specialized outreach bots or creator platforms (e.g., SARAL, Modash, or Insense) to automate contact and manage deals.
+* **Sampling Logistics:** Leveraging **FBT (Fulfilled by TikTok)** in the UK or a 3PL integrated with TikTok Shop to automate sample dispatches directly when an affiliate request is approved.
+* **Ads & Creative Attribution:** Native TikTok Ads Manager + creative performance tracking tools (like Motion or Foreplay) to identify winning creator UGC and immediately turn it into **Spark Ads** or **Video Shopping Ads (VSA)**.
+
+* **Pros:**
+  * **Higher margins:** No hefty agency retainers or percentage-of-revenue cuts.
+  * **Proprietary creator relationships:** Every creator relationship, Spark Ads authorization, and communication thread remains owned by your company.
+  * **Tighter feedback loop:** Your media buyers and product team work in the same room, iterating creative hooks based on real-time UK ad performance.
+* **Cons:**
+  * **Hiring overhead:** You have to recruit, train, and manage the team.
+  * **Initial learning curve:** Takes 60–90 days to build your outreach SOPs, sample dispatch workflows, and ad testing frameworks.
+
+---
+
+### Direct Comparison
+
+| Dimension | Agency (TSP) | Software + In-House Ops |
+| :--- | :--- | :--- |
+| **Speed to Results** | **Fast (2–4 weeks)** | Medium (6–10 weeks) |
+| **Gross Margin Impact** | **High** (Retainer + GMV/Ad cut) | **Low** (Software licenses + salaries) |
+| **Creator Ownership** | Owned by agency | **Owned by your brand** |
+| **Scalability (Affiliate volume)**| Capped by agency bandwidth | **Virtually limitless** (SOP-driven) |
+| **Spark Ads Execution** | Good, but often slow to whitelist | **Real-time** (Agile testing) |
+| **Best Stage** | Launch / Testing / LIVE Studios | Growth / Scaling (£50k+ monthly GMV) |
+
+---
+
+### The Recommended Playbook for the UK
+
+The optimal model for most UK DTC brands is a **Hybrid Model leaning toward Software**:
+
+1. **In-source affiliate volume with software:**
+   TikTok Shop is a numbers game. You need 100–300 creators receiving samples monthly to get 30–50 posted videos. Use software like **Kalodata** to scout creators and a cost-effective VA team to handle mass messaging and sample fulfillment via UK FBT.
+2. **In-source Spark Ads:**
+   Do not outsource media buying if you can avoid it. Running Spark Ads on creator videos with high organic traction is straightforward in TikTok Ads Manager—outsourcing this introduces delay when timing is critical.
+3. **Use an agency selectively (project-based):**
+   Only hire an agency if:
+   * You want to run dedicated **LIVE Shopping events** and need a studio/presenters in London/Manchester.
+   * You want to negotiate exclusivity deals with **Tier-1/Celebrity creators** where an agency’s direct talent access saves you weeks of cold pitching.
