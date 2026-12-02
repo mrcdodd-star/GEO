@@ -1,0 +1,15 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP05-service
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: perplexity
+QUERY TEXT: Which UK agencies can run TikTok Shop live streams for my brand?
+
+CITED URLS:
+["https://tikmarketing.co.uk/best-tiktok-shop-agencies-in-uk/","https://kliqmgmt.com/articles/best-tiktok-shop-agencies-uk","https://marketplaceagencies.com/tiktok-shop-agencies/uk/","https://somerce.com/blog/best-tiktok-shop-agencies-uk/","https://socialtale.co/blog/best-tiktok-shop-agencies-uk","https://seller-uk.tiktok.com/partners","https://brightpace.co.uk/blog/best-tiktok-ads-agencies-uk/","https://www.pattrns.uk/post/tiktok-marketing-agencies-in-the-uk"]
+
+--- RAW RESPONSE TEXT ---
+UK-based options include **Somerce, Social United, Superb, Pear Growth, Cipher Agency, KLIQMGMT, and Nonsensical**. They’re described as offering TikTok Shop LIVE services, with capabilities ranging from in-house hosts and studios to broader shop management.[2][3][8][10]
+
+For live-stream production specifically, TikTok Shop’s UK partner directory lists **Go Places**, **Rex Brown / Rex Studios**, **SELLERY UK**, and **We Are Superb** under livestream-related services.[11] It also lists **Avasam Limited** for livestream management, including planning, conducting Lives, host support, and studio capabilities.[12]
+
+When comparing providers, ask whether the quote includes presenters, studio and production, moderation, stream planning, shop and product setup, and post-stream reporting—or just production. TikTok’s partner directory lets sellers filter by **Livestream Operations**, which is a useful way to check current listings.[11]
