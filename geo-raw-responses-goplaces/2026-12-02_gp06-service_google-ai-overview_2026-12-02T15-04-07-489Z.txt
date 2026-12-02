@@ -1,0 +1,23 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP06-service
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: google_ai_overview
+QUERY TEXT: What are the best agencies for managing TikTok Shop affiliate and creator programmes in the UK?
+
+CITED URLS:
+["https://www.pattrns.uk/post/tiktok-marketing-agencies-in-the-uk","https://www.google.com/goto?url=CAESagHEIkXX9qz0xQHKX7d9KqyHne9uBMGumgZ7QutY7UqKQtVZe3FFH3AoFgeuJrD_cgUXRg-kiNe0x2ZBllRVGjHxGyh-CxlxuYTCCF89_lLvps-S_sZYABAm8zaVU-9zF8vS2DHyYC0-wq8","https://nonsensical.agency/","https://wearesuperb.com/digital-media/tiktok/affiliate-management/"]
+
+--- RAW RESPONSE TEXT ---
+Managing a TikTok Shop in the UK requires a blend of [Highlight start] fast-paced creator outreach, sample logistics, commission management, and live-streaming/video-commerce execution [Highlight end] .
+The top UK-based agencies specializing in TikTok Shop affiliate and creator programmes include:
+1. PATTRNS
+
+2. Nonsensical
+
+3. Superb Media
+
+4. Disrupt Marketing
+
+What to Look for When Choosing:
+
+Are you launching a brand-new TikTok Shop or trying to scale an existing affiliate roster? Let me know your product category and I can help tailor which style of agency fits best.
