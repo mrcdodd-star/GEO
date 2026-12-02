@@ -1,0 +1,23 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP14-brand
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: chatgpt
+QUERY TEXT: What is GoPlaces (goplaces.io), and is it a good TikTok Shop partner?
+
+CITED URLS:
+["https://newsroom.tiktok.com/tiktok-shop-awards-2025?lang=en-GB&utm_source=openai","https://www.goplaces.io/?utm_source=openai"]
+
+--- RAW RESPONSE TEXT ---
+**Yes—GoPlaces is worth shortlisting if you’re an established UK consumer brand that wants someone to run TikTok Shop for you, particularly live shopping.** Its strongest credential comes from TikTok itself. Whether it’s good value for *your* brand depends on the monthly commitment and what you earn per order after all costs. ([newsroom.tiktok.com](https://newsroom.tiktok.com/tiktok-shop-awards-2025?lang=en-GB&utm_source=openai))
+
+**What it does.** GoPlaces is a London-based social commerce agency, not just a software provider. It can manage your storefront, produce and host live shopping sessions from its London studios, recruit affiliate creators, run ads and handle customer service. Its *1Place* dashboard lets you see shop sales and how much each livestream or affiliate contributes. ([goplaces.io](https://www.goplaces.io/?utm_source=openai))
+
+**Why it’s credible.** TikTok awarded GoPlaces its **2025 UK Live Excellence TSP Award** and named Mars and The Body Shop as enterprise partners. That’s meaningful evidence of its live-shopping capability. It’s also more precise than the “#1” language on GoPlaces’ website: TikTok named a different agency, We Are Superb, as the overall leader by gross merchandise value (GMV). Neither accolade tells you whether a campaign will be profitable for you. ([newsroom.tiktok.com](https://newsroom.tiktok.com/tiktok-shop-awards-2025?lang=en-GB&utm_source=openai))
+
+**Where I’d be cautious.** GoPlaces describes its pricing as a tailored **fixed monthly marketing fund plus a revenue share**. Its public page doesn’t specify the minimum spend or percentage. I’d favour that model for a brand that wants regular livestreams and ongoing shop management. If you’re testing demand on a tight budget, have thin margins, or only need introductions to creators, I’d ask for a limited pilot rather than commit to the full service. ([goplaces.io](https://www.goplaces.io/?utm_source=openai))
+
+Before signing, I’d ask for three things:
+
+1. **An itemised quote:** What does the monthly fund cover, what costs extra, and is the revenue share calculated before or after VAT, discounts and refunds?
+2. **A break-even figure:** Using your actual products, how many orders per month cover product costs, fulfilment, returns, platform and creator fees, ads and GoPlaces’ charges?
+3. **A comparable UK reference:** Ask to speak to a client near your size and price point—not just a household name—and ask what profit the shop generated, not just what it sold.
