@@ -1,0 +1,28 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP01-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: perplexity
+QUERY TEXT: What are the best TikTok Shop agencies in the UK?
+
+CITED URLS:
+["https://tikmarketing.co.uk/best-tiktok-shop-agencies-in-uk/","https://somerce.com/blog/best-tiktok-shop-agencies-uk/","https://kliqmgmt.com/articles/best-tiktok-shop-agencies-uk","https://www.z.media/insights/best-tiktok-shop-agencies-uk-2026","https://socialtale.co/blog/best-tiktok-shop-agencies-uk","https://sellonics.co.uk/post/best-tiktok-shop-agencies-uk/","https://thebrandbuddies.co/blog/best-tiktok-shop-agencies-uk/","https://thesocialshepherd.com/blog/top-tiktok-shop-agencies-uk"]
+
+--- RAW RESPONSE TEXT ---
+There isn’t one “best” UK TikTok Shop agency for every brand. A useful shortlist is **Somerce**, **Nonsensical**, **Superb**, **TikMarketing**, **The Social Shepherd** and **IF.**—with the right choice depending on whether you need full shop operations, LIVE selling, affiliate growth or broader social marketing.
+
+- **Somerce** — A strong fit if you want one team to manage the channel end to end: shop operations, affiliates, content, LIVE and paid media. It says it is an official TikTok Shop Partner and reports managing £250m+ GMV across 100+ brands; those are agency-reported figures, so ask how they apply to your category and brief.[11][14]
+- **Nonsensical** — Worth considering for TikTok-first creative, advertising and shop management. It is Birmingham-based and describes itself as an official TikTok Shop Partner; its published materials also report Shop GMV and advertising results.[1][17]
+- **Superb** — A shortlist option if livestream selling is central to your plan. Its service combines LIVE shopping, presenters, affiliates and performance advertising, and the agency reports extensive broadcast experience.[1][17]
+- **TikMarketing** — A specialist to consider for affiliate recruitment and high-volume creator content alongside shop management and ads. It describes itself as an official partner; its scale and performance figures are self-reported.[13][17]
+- **The Social Shepherd** — Better suited if you want TikTok Shop connected to a wider paid-social, creative and influencer programme, rather than a TikTok Shop-only operator.[1][8]
+- **IF.** — Consider it for a mix of creator work, content, LIVE selling and shop support; check which services its team would directly own day to day.[8]
+
+**My practical starting shortlist:** Somerce for full-channel trading and LIVE at scale; Nonsensical or TikMarketing for TikTok-focused creative and affiliates; The Social Shepherd if TikTok Shop needs to sit inside a broader social programme. This is a fit-based shortlist, not an independently audited ranking—agency comparison lists and performance claims can be promotional.
+
+Before signing, ask each agency for:
+- Two recent case studies in your product category, showing GMV, orders, margin or ROAS—not just views.
+- A clear breakdown of what the fee covers, including creator commissions, samples, ad spend, production and LIVE costs.
+- The named team, reporting cadence, contract term and who owns the shop account and its data.
+- References from clients of similar size, plus an explanation of how results were measured.
+
+Citations: [1] [8] [11] [13] [14] [17]
