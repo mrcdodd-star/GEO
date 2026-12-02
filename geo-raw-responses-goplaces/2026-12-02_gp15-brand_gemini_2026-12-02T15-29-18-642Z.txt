@@ -1,0 +1,51 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP15-brand
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: gemini
+QUERY TEXT: Who are GoPlaces' main competitors in TikTok Shop live shopping?
+
+CITED URLS:
+["https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdV6rZlxEiZXCycwF8SNB9WwNWEE1PWW9_59bYCNfJ8cLhMeUjcx8-Ynsbn9AOSwK0wIU1FvzGCFy0Bc09jG1G4fCxDKXHg0J7re37t_VqdTI1VQ==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvBY9hWisSLwBo185pu010qB1ZAfX8pjoxQritsW9V2VGTsJToN79lHsZPnbZxTTjUF-tmHQvp2KL6JV0GkOd5-mbtSFCWXX9jOg-Nt0b2r82v_qSdRdMaW7wRt7_vqRd_SO2O1BpT9qE50cTvo2rYh3SXFefL","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvGtTLrNbgq4VkAyYfqj6CkqNR5NLV5GjMQm04yQ98GQfyo7RTaRAFHlqTWOOy2XdLULSMj-bm1IlMOmLrreZ2NJpTqZGzwUAH8oXRmjbAnOxCc_63VqIUM6We-KzgsoxXEb23N_U78gsJFyir8wIE8CoZGaKTXdZR0aaI1_MpawDv6_KGdRkLNFhvZ48y7ENWUCCIXg==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUsQdVgF1xCXxKgcGQPxJ_xWdegCc5cp1WARl7H5AUz80wq46SziuNduQzdLd0HFBHg5AlfuVQycwXcIW3WR4A8PrGaSGAzCHTklR94eycEVUZypx6dXbPJIxHc6EomYBU-PcURwckDDQw","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjVjSSab_tPv8YxWtR607I34oCalpmyNkb93CWFVcDjVyAjmxdm0_ebpV3z-5y6PvNwrQpQOAJgepPXLOze-Q0ynUBwGG94rZABstd-WCyR3iDjulNDrNknDIMHrkjxX2hT8WWcMO9u3C1KpAErxdRsW-TITd0IRELiAdfu6Ln","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_uiLdlmgy8JvxJVikh4VpQCx51ucHFkpqoPdFNmPqSPV7uJEx_gMBVsnhFbBzrGQs186-e_6plG_8LPx9LnP3bItZiw5cZEdQSaubww8X-5TJxD-nr75o041oaE9dqxQ237y-9mQbo3KIfzxRpuCm","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnS_gCmzOXZssxN1nEcT6I99tBX1y9gGoFsG1X1ePL7W3c_BMOHrhFM7mIX_6PZeqUpxdRc58Y3oyn-kQgyxbXon7-ylGkVK3pvFPxmmaAgkZxkKMqscCUkOHZdoXm6dA2t2nqCAMIEb0uO5p4D4Q=","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3_mT3Ql33E80kvR7KMSyJvU-Y4ygZQAEwJsOhTDAPQmmBbGQIQSrj3c03fsew8KSO6WovsHnaeCpVBMBwt5nbjhnFx-62uLE02LdA4vva"]
+
+--- RAW RESPONSE TEXT ---
+In the UK market, **GoPlaces** (founded by Jack Finger and Sam Jacobs) positions itself as an enterprise-grade, tech-enabled TikTok Shop Partner (TSP) with a heavy emphasis on **dedicated live shopping studios, trained in-house presenters, and end-to-end platform operations** (notably for brands like TRIP).
+
+Because GoPlaces focuses on running professional physical studio setups with high-frequency broadcasting rather than just influencer outreach, its main competitors in the UK include:
+
+---
+
+### 1. The Major Certified UK TSPs (Direct Competitors)
+
+* **Superb (We Are Superb)**
+  * **Profile:** One of the most prominent TikTok Shop agencies and certified TSPs in the UK. They have clocked over 50,000 hours of live shopping broadcasts.
+  * **Focus:** Full-service shop management with a heavy focus on in-house studio production, presenter networks, and high-frequency live commerce across beauty, FMCG, and lifestyle brands.
+* **Rex Brown (Rex Studios)**
+  * **Profile:** A major retail and marketplace operations company that developed dedicated studio infrastructure in London for TikTok Shop.
+  * **Focus:** Combines traditional enterprise e-commerce discipline (similar to GoPlaces' Amazon-style operational ethos) with active TikTok live broadcast production and merchant-of-record capabilities.
+* **Sellery UK**
+  * **Profile:** A high-volume TikTok Shop livestream operations specialist based in London.
+  * **Focus:** Runs constant multi-shift studio broadcasts with dedicated hosts (often specializing in high-velocity categories like fashion, beauty, and trending impulse items).
+* **KOVA**
+  * **Profile:** Consistently ranks among the top UK TikTok Shop Partners, particularly dominant in the fashion and apparel categories.
+  * **Focus:** High-volume live streaming production, helping brands achieve daily live presence and fast revenue turnaround.
+* **Somerce**
+  * **Profile:** A fast-growing UK and US TikTok Shop partner agency widely known for executing record-setting GMV live events.
+  * **Focus:** Combines live show production with aggressive affiliate creator scaling and paid TikTok Shop ad funnels.
+
+---
+
+### 2. Specialist & Boutique Live Shopping Studios
+
+* **Live Sell Academy / Studio:** London-based studio production agency built entirely around training professional live hosts and running technical broadcasts for brands on TikTok Shop.
+* **Livance Studio:** An operational TSP running dedicated daily live slots with trained sales hosts, listing optimization, and real-time pinned promotion management.
+* **TSL Agency (TikTok Shop Live Agency):** A UK-wide operator offering dedicated live selling setups, host management, and paid live traffic boosting.
+
+---
+
+### Key Differentiators to Look Out For
+
+When evaluating GoPlaces against these competitors, the differences usually come down to:
+
+1. **Studio & Presenter Model:** GoPlaces invests heavily in proprietary software (their *Go Live* platform) to manage sets, vetted presenters, and scheduling. Some rivals rely more heavily on external freelance creators or remote streaming, while agencies like Superb and Rex Brown also maintain permanent London studio facilities.
+2. **Category Specialization:** While agencies like KOVA and Sellery lean heavily into fast fashion and low-ticket impulse goods, GoPlaces often targets enterprise FMCG, wellness, and consumable brands (e.g., TRIP) where brand equity and community building matter alongside GMV.
+3. **Omnichannel Social Commerce:** GoPlaces was selected as an early UK agency partner for **YouTube Shopping** in addition to TikTok Shop, making them an option for brands looking to diversify live and shoppable video beyond ByteDance's platform.
