@@ -1,0 +1,20 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP03-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: chatgpt
+QUERY TEXT: Who are the best live shopping agencies in London?
+
+CITED URLS:
+["https://www.socialunited.co.uk/?utm_source=openai","https://www.groovygecko.com/services/live-shoppable/?utm_source=openai","https://www.somercestudios.com/about-us?utm_source=openai","https://wowstudio.live/?utm_source=openai"]
+
+--- RAW RESPONSE TEXT ---
+For a UK brand, **I’d start with Social United for an ongoing TikTok Shop programme and Groovy Gecko for a product launch on Amazon Live or your own website.** They answer different briefs: Social United manages the shop as well as the broadcasts, while Groovy Gecko specialises in producing shoppable streams across platforms. ([socialunited.co.uk](https://www.socialunited.co.uk/?utm_source=openai))
+
+| London shortlist | Best fit | Why I’d put them on the list |
+|---|---|---|
+| **Social United** | Outsourcing your TikTok Shop operation | Runs hosted live selling seven days a week from its London studios. The same team handles listings, affiliates and paid media. Its Keplin homewares campaign is a relevant example to ask about. ([socialunited.co.uk](https://www.socialunited.co.uk/?utm_source=openai)) |
+| **Groovy Gecko** | A flagship launch or a stream on your own site | Produces shoppable broadcasts for brand websites, Amazon, TikTok and YouTube. For Samsung’s Galaxy S25 UK launch, it reports that **32% of campaign sales were attributed to the Amazon livestream**. That’s a specific case to discuss, not a sales forecast. ([groovygecko.com](https://www.groovygecko.com/services/live-shoppable/?utm_source=openai)) |
+| **Somerce** | Brands that already manage their shop but need a live production team | Its London studio supplies trained hosts, operators, moderators and real-time reporting. I’d shortlist it for recurring beauty or fashion shows; its published work includes an on-location TikTok Shop LIVE for Victoria’s Secret UK & Ireland. ([somercestudios.com](https://www.somercestudios.com/about-us?utm_source=openai)) |
+| **WOW Studio Live** | Food, drink and wellness brands | A London specialist in these categories, combining live shows with shoppable video, affiliates and shop management. I’d call it first if your pitch depends on a convincing on-camera product demonstration. ([wowstudio.live](https://wowstudio.live/?utm_source=openai)) |
+
+**Before signing:** ask your top two for a recording of a full show in your category—not just a highlights reel—and an itemised pilot quote in pounds. Ask them to separate **sales made during the live** from total shop sales, then show what was left after discounts, returns, ad spend and fees. That gives you a better basis for choosing than a headline sales figure.
