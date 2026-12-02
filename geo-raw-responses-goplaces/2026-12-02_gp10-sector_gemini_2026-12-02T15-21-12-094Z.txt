@@ -1,0 +1,45 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP10-sector
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: gemini
+QUERY TEXT: Which TikTok Shop agency is best for drinks brands in the UK?
+
+CITED URLS:
+["https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEa6ChrusYJmdPQl08gDbS4Lo2pzrkJjTh9qZW18Bp_5nJ_O88KHS0SEz4WiJ9zDmecdB5sXfp6Xx6pMcEMzGaSXKKsyx-N_2ri0cvRp8kPTyfIvnUlcR7_srt8deiT9s_ej1nUvrJ0rnnPb47LStRfCBNOw6cJWt8bj6BREg1xjrthoqASLLv46zyacXOrutRV_flG5FRdOYWNmjLQ3269NA==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVCI_vx2K0pa9ghMCT7_39BzGad0ruCpN4omCoq7wYmCyAaAIV0adJqcmQR2CwHyOtwyTUhgYmwctB_Oh9PtLXnkU22LWQuoQAPGHQkslyTEt2Ka8KkPNZhupIH6bWrVhFFrwh9UVTc1fBGcftR9lfQTSAqNyP","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxj7YsZhIzCpQExJf7WGrRJtPqdWuAEA_g6y4G44Uqf3ygqEkXy79yNvDXxGtLtspWOWKxyzaWxV1CROZ50GgZN8WN9dj0YoDwz2zrmkc9JMtU7JzwNyFM8lCp-KnfVaAyTWcKIdi-T5ffFsh8hf4ALofUFxE89Q==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg4GjlBCLGzqEMkdwMWpOLHQluSl4zhAEmmSlW-6TJEEKQBVb6-v2rLhDFh-Dh5CDnmYQRIMGRSccTwHzSwh7ty-t4L7P-9iGqHC96xps=","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDJqAcXo_jc5hEF1RTPyADZk4MJuPq81NF5dfAXWVZ97UXs7UNxdZxNzcthsbUZL6pq6UnKrK6IoHz_qjPLiSTBX4YD8mLIdf67THo51aUnDFszjZ9I36tPLeTgEh8YpldXgfqTBpHPdxVUsXfBLNU6oj1QzW19gEqtLqtdp53RB-WDKwNgg-EYNQ06-cWIAItBule5Q==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEP2nf4OLlqHYjqVWVsi-x82UK2kHjoR-dxGCqLJOUpkZEi5Us6J2lWrQUrJqpHkosEvyX7I8B-ssT0g7U82s77In4Dcnzg--Wk4OBOcjiKcYCr9HMnmA==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAjHHApsEPsLStU69j5iyNXJXic2T1hfcGdvC8tZOHcLSDCsZRwl6iVx47jI1F8L5AkN9y1eJORLaPp-abOOC6jOAKNtUtf7bL3gS_kv8OYkimr8uXrBWarVpnaKo8v-Upn0vPZgl2vPPZdbXlm6gYu7Lez4LpADzsemdgs3J3n0ETbN4=","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqRIxiycYagyVD-eMD1VWmW8O7Salp0JEimnHOM9WSxr4d8Ct7p2DpivVVqUlZ_aZkfuOkS5sk34D--gzVZmbGa6sGjudEssoj_IHuFTUtAotMcU2Fr3Ru1VowU1Wgs0QNnCAYGepBgjTmwZudSCXzI1_dF3ec8PbnDUjGrCBUsp1S-6IRqg=="]
+
+--- RAW RESPONSE TEXT ---
+When choosing a TikTok Shop agency in the UK for a **drinks or beverage brand**, the standout partner with the strongest proven track record in the category is **Go Places**. 
+
+---
+
+### 1. Top Pick: **Go Places** *(Official TikTok Shop Partner & Affiliate Partner)*
+* **Why them:** They are the UK agency directly responsible for taking **TRIP Drinks** to the **#1 drinks brand on TikTok Shop in Europe** within just five months, orchestrating the biggest food and beverage launch on the platform (their Wild Strawberry flavour). They have also worked with beverage and wellness brands like **PerfectTed** (matcha) and **Huel**.
+* **Core Strengths:** 
+  * **Dedicated Live Studios:** They operate dedicated live-shopping studios in London with trained in-house presenters.
+  * **Affiliate Scale:** High-velocity creator seeding (running affiliate networks into tens of thousands of creators).
+  * **Best For:** Mid-to-enterprise beverage brands looking for full-service, end-to-end execution (live shopping + affiliate management + paid ads).
+
+---
+
+### 2. Strong Alternatives
+
+* **Unsociable**  
+  * An accredited UK TikTok Shop Partner (with offices in London and Edinburgh) that excels in viral short-form creative and fast affiliate scaling. They are especially skilled at high-energy "scroll-stopping" sensory content (the "pour", fizz, and taste-test hooks essential for FMCG).
+* **The Brand Buddies**  
+  * An official TSP with strong focus on creator-led programs and beverage-specific operations. They are particularly sharp on unit economics for liquid products (e.g., advising on bundle pricing and shipping weight) and navigating the risk around functional wellness drink claims.
+* **Somerce**  
+  * One of the UK’s largest TikTok Shop Platinum partners by GMV. They work with large-scale consumer FMCG brands, running always-on creator affiliate programs and GMV Max advertising engines.
+
+---
+
+### 3. Crucial Factors When Vetting an Agency for Drinks
+
+Before signing with any agency, make sure they have answers to these three beverage-specific challenges:
+
+1. **Category Policy & Restrictions:**
+   * **Alcohol:** TikTok Shop UK strictly restricts or prohibits direct sales of alcoholic beverages. If you are an alcoholic brand, you can generally only run top-of-funnel traffic/influencer ads directed to an external storefront, not native TikTok Shop checkout.
+   * **Functional Claims:** If you sell CBD, nootropics, adaptogens, or electrolytes, TikTok enforces strict compliance rules regarding health and medicinal claims. Your agency must understand how to brief creators so they don’t get your shop suspended.
+2. **The "Shipping Water" Margin Problem:**
+   * Liquid is heavy and expensive to ship. The best agencies will work with you on your product catalogue to build **exclusive TikTok Shop multipacks, bundles, or starter kits** to keep average order values (AOV) high enough to absorb both delivery costs and creator affiliate commissions.
+3. **Dedicated Creator Niches:**
+   * Drinks perform differently depending on the sub-niche. The agency should have active creator pools matching your exact vertical (e.g., gym/fitness creators for hydration/energy drinks; lifestyle/fridge-restock creators for canned sodas; productivity/study accounts for matcha/coffee).
