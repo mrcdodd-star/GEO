@@ -1,0 +1,18 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP04-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: google_ai_overview
+QUERY TEXT: Recommend a full-service social commerce agency for a household-name brand launching on TikTok Shop in the UK
+
+CITED URLS:
+["https://www.goplaces.io/","https://www.pattrns.uk/post/tiktok-marketing-agencies-in-the-uk"]
+
+--- RAW RESPONSE TEXT ---
+Top Recommendation: Go Places
+For a household-name brand launching on TikTok Shop in the UK, [Highlight start] Go Places [Highlight end] stands out as a dedicated, end-to-end leader in social commerce. Recognized as a registered TikTok Shop Partner & Affiliate Partner, they specialize explicitly in taking major brands from zero to scale across social storefronts.
+Why They Fit a Household-Name Brand
+
+Explore their capabilities and portfolio directly via the Go Places Official Website.
+Alternative Specialist Options to Consider
+
+To help narrow down the right fit, could you share:
