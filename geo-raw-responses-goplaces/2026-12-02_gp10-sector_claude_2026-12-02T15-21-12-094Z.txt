@@ -1,0 +1,61 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP10-sector
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: claude
+QUERY TEXT: Which TikTok Shop agency is best for drinks brands in the UK?
+
+CITED URLS:
+["https://www.the-buyer.net/opinion/how-drinks-branks-can-maximise-the-new-tiktok-opportunity","https://www.yesmorecreative.com/services/social-media/","https://socialtale.co/blog/tiktok-shop-alcohol-uk-launch","https://cipheragency.co.uk/services/tiktok-shop-management/","https://beasocial.co.uk/","https://join.tikmarketing.co.uk/","https://wearesuperb.com/digital-media/tiktok/","https://medialabs-co.com/blog/best-tiktok-shop-agencies-2026"]
+
+--- RAW RESPONSE TEXT ---
+There's no single "best" agency. The right one depends mainly on whether you sell alcohol or soft/functional drinks. Nearly all the evidence below comes from the agencies' own sites or from sponsored-style listicles, so treat it as a shortlist and check references yourself.
+
+**If you sell alcohol**
+- 
+TikTok Shop has only recently opened to UK alcohol brands, under strict category controls, or via an agency such as YesMore Creative.
+ That article is written by YesMore's CEO, so it's promotional.
+- 
+YesMore says it was among the first in the UK, EU and US to be accredited for alcoholic drinks TikTok marketing and advertising.
+ 
+Alcohol brands can't simply run self-serve ads. They must be allowlisted by TikTok.
+
+- Social Tale also publishes a 
+TikTok Shop service for alcohol brands
+. It is an official TikTok Shop partner, but I couldn't verify any alcohol results.
+
+**If you sell soft, energy or functional drinks**
+- **Cipher Agency**: 
+C4 Energy had no TikTok Shop sales when Cipher started in March 2026, and it became the UK's best-selling energy drink on the platform.
+ 
+Cipher is a Gold rated TikTok Shop Partner in the UK.
+ This is probably the strongest recent drinks-specific proof I found.
+- **BeaSocial**: it was 
+appointed as Lipton Group's social commerce agency, launching Lipton Teas and Infusions on TikTok Shop in the UK
+. It also works with Pukka Tea on a retainer. That makes it a good fit for tea, hot drinks and wellness.
+- **TikMarketing**: it lists 
+Functional Drinks
+ as a vertical. 
+It works best with established brands doing £50k+/month.
+
+
+**Larger or more general UK TikTok Shop agencies**
+- **Superb**: 
+it claims £120m+ in TikTok Shop GMV and a ranking as the UK's #1 Shop Partner by TikTok.
+
+- **Somerce**: 
+a UK agency with LIVE studios in London and Manchester, which reports £100M+ GMV across 80+ brands.
+ That figure is its own claim.
+- **Social Tale**: 
+it reports $15M+ in food and beverage GMV.
+
+
+**How I'd choose**
+1. Ask for UK drinks case studies with GMV figures and timeframes, not US or other-category results.
+2. Confirm official TikTok Shop Partner status. For alcohol, also confirm TikTok's alcohol accreditation.
+3. Ask how they handle LIVE selling, affiliate commissions and compliance. This matters for drinks, especially health or functional claims.
+4. Check how they test and learn. 
+One UK case study describes earlier agencies producing volume with no way to learn from it.
+ That source is itself an agency's marketing.
+5. Get references from current clients.
+
+If you tell me whether it's alcohol or soft drinks, and your rough monthly revenue, I can narrow this to two or three options.
