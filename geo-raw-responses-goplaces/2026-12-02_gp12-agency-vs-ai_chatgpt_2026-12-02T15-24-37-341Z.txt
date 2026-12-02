@@ -1,0 +1,21 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP12-agency-vs-ai
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: chatgpt
+QUERY TEXT: What's the best way to manage TikTok Shop creators and ads at scale: an agency or software?
+
+CITED URLS:
+["https://seller-uk.tiktok.com/university/essay?default_language=en&knowledge_id=7753824408749825&utm_source=openai","https://seller-uk.tiktok.com/university/essay?default_language=en-GB&knowledge_id=8911155842631446&utm_source=openai","https://ads.tiktok.com/help/article/about-product-gmv-max?lang=en-GB&utm_source=openai"]
+
+--- RAW RESPONSE TEXT ---
+**For a UK TikTok Shop, I’d start with TikTok’s own tools and add an agency only if creator recruitment or content quality is holding back sales.** The deciding factor isn’t how many creators you have; it’s what work your team can’t keep up with.
+
+| What’s holding you back? | Best fit | What I’d do |
+|---|---|---|
+| Creators are posting videos that sell, but your team is losing track of samples, follow-ups or ad permissions. | **Software, run in-house** | Start with TikTok Shop’s Affiliate Centre for invitations, sample requests and messaging. Add a third-party creator management tool only if it fixes a gap you can name and saves more staff time than it costs. ([seller-uk.tiktok.com](https://seller-uk.tiktok.com/university/essay?default_language=en&knowledge_id=7753824408749825&utm_source=openai)) |
+| You’re sending samples, but few suitable creators post—or their videos rarely sell. | **Specialist UK TikTok Shop agency** | Run a limited pilot for creator selection, briefing and follow-up. Ask for results from your product category and judge the pilot on **cost per published, ad-authorised video** and **profitable orders**, not invitations sent. TikTok Shop partners can provide creator sourcing and content strategy. ([seller-uk.tiktok.com](https://seller-uk.tiktok.com/university/essay?default_language=en-GB&knowledge_id=8911155842631446&utm_source=openai)) |
+| You have a working programme and want more content without handing over the business. | **Hybrid** | Keep the Shop account, ad budget and margin targets in-house. Give the agency a defined creator brief. Use **Product GMV Max** for ad delivery: it can automatically use authorised affiliate videos featuring your selected products. ([ads.tiktok.com](https://ads.tiktok.com/help/article/about-product-gmv-max?lang=en-GB&utm_source=openai)) |
+
+**One guardrail: don’t pay an agency a percentage of all Shop sales by default.** GMV Max covers paid **and** organic activity, so its headline return isn’t proof of sales the ads or agency added. Use TikTok’s Ads × Affiliate report to compare the two, then judge the arrangement on what you keep after refunds, product costs, fulfilment, commissions, samples, ad spend and fees. ([ads.tiktok.com](https://ads.tiktok.com/help/article/about-product-gmv-max?lang=en-GB&utm_source=openai))
+
+A useful break-even test: if an agency costs **£2,000 more per month** than the in-house option and you keep **£10 per additional order** after variable costs, it needs to generate **200 additional orders a month** just to break even. That’s the number I’d take into the agency pitch.
