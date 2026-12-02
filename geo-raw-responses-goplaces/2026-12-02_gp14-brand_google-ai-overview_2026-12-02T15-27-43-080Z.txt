@@ -1,0 +1,17 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP14-brand
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: google_ai_overview
+QUERY TEXT: What is GoPlaces (goplaces.io), and is it a good TikTok Shop partner?
+
+CITED URLS:
+[]
+
+--- RAW RESPONSE TEXT ---
+[Highlight start] GoPlaces (goplaces.io) is a UK-based, full-service social commerce growth and live shopping partner specializing in scaling household-name brands on TikTok Shop and YouTube Shopping [Highlight end] .
+What GoPlaces Does
+
+Is It a Good TikTok Shop Partner?
+GoPlaces carries strong industry recognition and notable client endorsements, though suitability depends on your brand's size and budget:
+
+Are you looking to launch a specific brand on TikTok Shop, or would you like help comparing GoPlaces with other social commerce agencies?
