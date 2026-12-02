@@ -1,0 +1,22 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP14-brand
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: perplexity
+QUERY TEXT: What is GoPlaces (goplaces.io), and is it a good TikTok Shop partner?
+
+CITED URLS:
+["https://www.linkedin.com/company/go-places-io","https://techround.co.uk/startups/startup-of-the-week-goplaces/","https://www.goplaces.io/","https://www.goplaces.io/about","https://authoritymag.co/articles/sam-jacobs-of-goplace-on-social-commerce-scale-tiktok-shop-infrastructure-and-the","https://performancemarketingawards.co.uk/entries/2026/go-places/","https://m.dailyadvent.com/news/6998dc3f260530en_gb","https://active.partners/company-profile/goplaces/"]
+
+--- RAW RESPONSE TEXT ---
+GoPlaces is a London-based social-commerce agency, founded in 2024, that offers to run TikTok Shop end to end for brands. Its services include store and listing management, customer service and operations, creator/affiliate campaigns, live shopping, content, paid media and performance reporting. It says it is a registered TikTok Shop and affiliate partner, and also works with YouTube Shopping.[3][4]
+
+**Could it be a good partner? Potentially—especially for a brand that wants a largely outsourced, full-service operation.** GoPlaces appears to have relevant UK experience and live-shopping capabilities; its own site and company profile cite work with major consumer brands, and it has received industry recognition.[3][6] However, much of the strongest performance evidence available is company- or partner-reported, so it isn’t enough on its own to establish that GoPlaces will be a good fit—or deliver a return—for your particular business.
+
+Before signing, ask for:
+- References from UK brands similar to yours, with results and time periods you can verify.
+- A clear breakdown of fees, ad spend, creator commissions, fulfilment costs and any minimum commitment.
+- Specific targets and reporting for sales, contribution margin, returns, customer acquisition and incremental growth.
+- Written details on account ownership, data access, inventory responsibility, customer-service standards and exit terms.
+- A small pilot with agreed success criteria before committing to a longer engagement.
+
+In short: it looks like a credible candidate to shortlist, not an automatic yes. Its full-service model may suit an established brand with budget and operational complexity; compare its proposal against a specialist agency or in-house approach before deciding.
