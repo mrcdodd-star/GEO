@@ -1,0 +1,14 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP10-sector
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: google_ai_overview
+QUERY TEXT: Which TikTok Shop agency is best for drinks brands in the UK?
+
+CITED URLS:
+["https://www.the-buyer.net/opinion/how-drinks-branks-can-maximise-the-new-tiktok-opportunity","https://socialtale.co/tiktok-shop-agency/alcohol","https://somerce.com/industries/food-drink/"]
+
+--- RAW RESPONSE TEXT ---
+Navigating TikTok Shop in the UK for a drinks brand [Highlight start] depends heavily on whether you are selling alcoholic or non-alcoholic beverages [Highlight end] , as alcohol is subject to strict invite-only whitelist rules, age gating, and CAP compliance.
+Top agencies specializing in UK beverage and TikTok Shop growth include:
+
+Are you launching an alcoholic or non-alcoholic drinks brand, and what is your primary goal (e.g., creator seeding, TikTok LIVE shopping, or getting whitelisted)?
