@@ -1,0 +1,59 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP05-service
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: gemini
+QUERY TEXT: Which UK agencies can run TikTok Shop live streams for my brand?
+
+CITED URLS:
+["https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8sSQKyZO1DyyYChK66nAOAo-Lw8oiljMDt_e4t3wf7cxhNlvjLGhlYxzan4yBKW4nsU1lqgmx48vLhJ3FSVcfx2VFMiXSFczW7eLoLfc=","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLrUXwIXM4mMNFovhAZM2c2EPY9kTlZHRHIPj3lr7Lx-sRN7eQHwoD2RQLWDGhj4vMJRobImq5ukVTYmHVlXMCnK6bpaNmlTPR4qlnP31yFsjD-_Wrg4YpN2BXdVYNu309nUEUyh3JgJpQ9rDCYZBU9BNR","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGccMcc2rtazY9IW7NJh7BaPGyB_POCA5fKKCEG2AJG5A211l4rvrexTxAtIuLxpSlt8FSUZGOkTw2FPLfzpONMxGzn9v1NaPhzCr3sENOD6eXfed1fTOyQ-4tHN9g0kKC-cnqSp6-WwLfnDHqpK_Gt","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzzCKN4REoGfZMLWJvIesxAyX-cHuhkciafqEW3WmTyQnby9EK2VKdQb2lIeTMnGDaQix2jDSLzYQ8akev2hTb5ROlUpWr9ARWPQlNIAOs1lNwIOknOkcWpYvZ6DFYdJFaGdPAkVRtBYsl","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiDfhjhRZ7zAuhZQ8qtYtT32hYdqoxQxhNYDx0zKAMptNicdORqQiqJ78l9cXK7MOSeV6gvdwpPcJTW4fO1fl7398Dnin5l3zKKg==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfMksd1bvt_4Lqx3fq_x7I95kZX0aa6QKfClWxb40OcMprQSqyBaLYaWuEb5q0BzwALfld18pdYBMjjO9EM8UB5EAmg_aPKHHWuqcJJDg=","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrVGagijBdWrCX85RFvxxj3RzlCO78grV92S_ntJRGHBq416gZ3jRySxTTqD9caAbN1c9zU5UWb8Bs367j0bJ_0QWt9KAwk2tss1-1yZQ=","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLEGPwzrzVTX9DxIORQCR1CBh0OMwPSppVn5H4rsZxkf60I0TEEMXRfMMDd8VZ5FizqQebZCBqIXvpbGDNnBCmufFSRvkLnEEvTLsSgGX6"]
+
+--- RAW RESPONSE TEXT ---
+When choosing an agency to run TikTok Shop livestreams for your brand in the UK, you should look for an accredited **TikTok Shop Partner (TSP)**. Live selling is distinct from standard short-form video production—it requires dedicated broadcast studios, trained sales hosts, live moderation, and real-time paid ad amplification (LIVE ads).
+
+Top UK-based agencies that specialize in managing and hosting end-to-end TikTok Shop live streams include:
+
+---
+
+### 1. **Superb (We Are Superb)**
+* **Location:** UK-wide / Remote & Studio hubs
+* **Best For:** Mid-market to enterprise consumer brands.
+* **Overview:** A leading TSP that won *Top Performing TikTok Shop Partner* at the platform’s partner awards. Superb has clocked over 50,000 hours of live commerce. They provide bespoke studio production, professional presenters, catalogue management, and paid live amplification to drive high-volume GMV.
+
+### 2. **Somerce**
+* **Location:** London
+* **Best For:** High-growth DTC and enterprise brands (beauty, fashion, wellness).
+* **Overview:** Somerce is a prominent TSP behind several UK live commerce records, having worked with brands under groups like Unilever and L’Oréal. They specialize in large-scale, high-conversion live broadcast marathons, integrated with an affiliate creator network and GMV Max ad strategies.
+
+### 3. **TSL Agency (TikTok Shop Live Agency)**
+* **Location:** London / UK-wide
+* **Best For:** Brands that want a completely "done-for-you" studio and host solution.
+* **Overview:** A certified TSP, CAP (Creator Agency Partner), and TAP (TikTok Affiliate Partner). You ship them product stock, and they handle everything else: trained presenters, physical multi-camera studios, room moderation, flash sales mechanics, and running paid traffic directly into the stream.
+
+### 4. **Go Places**
+* **Location:** London
+* **Best For:** Brands looking for high-aesthetic broadcast production and multi-channel social commerce.
+* **Overview:** Featured directly in the TikTok Shop Partner Directory, Go Places provides purpose-built streaming sets, trained commercial presenters, inventory forecasting, and live-selling operations tailored to brand identities.
+
+### 5. **TGen Limited**
+* **Location:** Manchester (Derby Street)
+* **Best For:** High-volume daily livestreaming and brands looking to scale across the UK and Europe.
+* **Overview:** Operates one of the largest dedicated TikTok live streaming bases in the UK. Their multi-studio facilities in Manchester employ in-house creator and operations teams capable of running recurring, daily live streams.
+
+### 6. **Live Sell Academy / Live Sell Studio**
+* **Location:** London
+* **Best For:** Broadcast-grade production and presenter-led brand storytelling.
+* **Overview:** Founded by former TV shopping executives (with backgrounds from QVC), they blend traditional TV home-shopping psychology with TikTok's live format. They offer broadcast studios in London, experienced presenters, and presenter-coaching services if you prefer to train your own staff.
+
+### 7. **Livance Studio**
+* **Location:** Flintshire / North West
+* **Best For:** Emerging UK DTC brands seeking scheduled live-slot selling.
+* **Overview:** Provides multi-hour live selling sessions from their dedicated studio. Their presenters run structured streams during peak buying hours—managing live pinned product cards, real-time customer Q&As, and promotional giveaways.
+
+---
+
+### What to Clarify When Vetting an Agency
+
+1. **Studio vs. Home Broadcasting:** Do they broadcast from an acoustically treated, multi-camera studio, or do their hosts stream remotely from home? (Dedicated studios consistently drive higher conversion for established brands.)
+2. **Presenters vs. UGC Creators:** Live commerce requires active sales hosts capable of talking continuously for 2–4 hours, handling buyer objections, and pinning deals. Confirm that their hosts have proven live sales track records.
+3. **LIVE Ad Management:** Organic reach alone rarely scales live streams. Ensure the agency knows how to run paid TikTok LIVE Ads to drive targeted traffic into the stream while it is active.
+4. **Commercial Model:** Check whether they operate on a flat monthly retainer, a purely performance/commission basis (percentage of GMV), or a hybrid model.
