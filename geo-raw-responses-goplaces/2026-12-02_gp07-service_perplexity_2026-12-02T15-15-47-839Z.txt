@@ -1,0 +1,16 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP07-service
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: perplexity
+QUERY TEXT: Which UK agencies can manage both TikTok Shop and YouTube Shopping for a consumer brand?
+
+CITED URLS:
+["https://www.goplaces.io/","https://channelx.world/2026/08/goplaces-to-partner-with-youtube-shopping/","https://www.z.media/","https://www.z.media/services","https://thecreatorrealm.com/creator-agencies/uk","https://somerce.com/blog/best-tiktok-shop-agencies-uk/","https://convrt.media/guides/short-form-video-agencies/","https://www.sweetgenmedia.com/"]
+
+--- RAW RESPONSE TEXT ---
+Two UK agencies clearly advertise services spanning **both TikTok Shop and YouTube Shopping**:
+
+- **Go Places (London)** — Offers end-to-end social-commerce support, including shop operations, creators and affiliates, content, live shopping, and performance reporting. It says it was selected as one of two UK agencies for YouTube’s Shopping affiliate programme and serves household-name brands.[11][15]
+- **Z MEDIA** — Offers TikTok Shop management and YouTube Shopping creator programmes, and says the channels can be combined under its Managed Growth service or commissioned separately.[12][13][18]
+
+For a consumer brand seeking one partner to operate both channels, these are the strongest matches from the available information. Ask each to confirm the exact YouTube Shopping scope—such as creator recruitment, product tagging, affiliate management, and reporting—and which TikTok Shop operations they’ll own.
