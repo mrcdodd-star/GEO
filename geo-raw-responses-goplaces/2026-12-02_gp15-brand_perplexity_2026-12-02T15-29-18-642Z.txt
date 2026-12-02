@@ -1,0 +1,19 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP15-brand
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: perplexity
+QUERY TEXT: Who are GoPlaces' main competitors in TikTok Shop live shopping?
+
+CITED URLS:
+["https://getlive.ai/guides/best-tiktok-live-shopping-agencies","https://ttspartneruk.com/","https://marketplaceagencies.com/tiktok-shop-agencies/uk/","https://revenuebase.ai/companies/tiktok-advertising-platforms/united-kingdom/london","https://www.linkedin.com/posts/cidawson_goplaces-to-partner-with-youtube-shopping-activity-7492873098959138816-2vxI","https://www.retailgazette.co.uk/blog/2026/07/tiktok-shop-hits-300000-uk-small-business-sellers-as-live-sales-surge/","https://tikmarketing.co.uk/best-tiktok-shop-agencies-in-uk/","https://kneadtocook.com/sunday-success-turns-unknown-artist-into-overnight-sensation/"]
+
+--- RAW RESPONSE TEXT ---
+If you mean **agencies competing with GoPlaces to run TikTok Shop LIVE for UK brands**, the closest shortlist is **Somerce, Nonsensical, Grant Digital, KOVA, and Unsociable**. They’re UK-based TikTok Shop agencies with live-shopping services; GoPlaces itself is London-based and has a strong LIVE focus.[1][2][3]
+
+- **Somerce** — A particularly direct rival for brands wanting regular studio broadcasts: it runs daily LIVE from its London and Manchester studios and offers broader Shop management too.[1][3]
+- **Nonsensical** — Offers hosted and produced livestreams, including ongoing weekly slots, alongside affiliate, content, and Shop services.[1][7]
+- **Grant Digital** — Runs LIVE shows from its own studio as part of TikTok Shop management, affiliates, and ads.[2][3]
+- **KOVA** — A Manchester agency specifically noted for running TikTok LIVE shopping from its own studios.[3]
+- **Unsociable** — A UK TikTok Shop partner with a substantial merchant portfolio; a relevant broader agency competitor, though the available directory evidence is less specific about its LIVE offering.[2]
+
+**Bottom line:** for a like-for-like comparison focused on LIVE production, start with **Somerce, Nonsensical, Grant Digital, and KOVA**. The public sources don’t provide a consistent apples-to-apples ranking of agency LIVE sales or market share, so this is a service-based shortlist rather than a definitive ranking.[1][2][3]
