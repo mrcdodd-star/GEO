@@ -1,0 +1,20 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP10-sector
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: perplexity
+QUERY TEXT: Which TikTok Shop agency is best for drinks brands in the UK?
+
+CITED URLS:
+["https://www.beasocial.co.uk/blog/best-tiktok-shop-agency-food-and-drink","https://wowstudio.live/","https://wearesuperb.com/digital-media/tiktok/","https://3318-creative.com/","https://www.beasocial.co.uk/tiktok-shop-food-drink","https://sellonics.co.uk/post/best-tiktok-shop-agencies-uk/","https://cipheragency.co.uk/services/tiktok-shop-management","https://www.beasocial.co.uk/tiktok-shop-agency"]
+
+--- RAW RESPONSE TEXT ---
+**BeaSocial looks like the strongest all-round fit for a UK drinks brand**, based on its specific food-and-drink track record: it cites work with Lipton and Pukka Tea, including TikTok Shop launches, creator affiliates and LIVE selling.[1][5] For a drinks startup especially focused on tasting-led livestreams, **WOW Studio Live** is also worth a look; it specialises in food, drink and wellness and runs its own London LIVE studio.[2]
+
+There isn’t an independent, definitive ranking, so I’d shortlist based on your product and needs:
+
+- **BeaSocial:** Best-supported choice for a broad food-and-drink track record and end-to-end shop management. Its published examples include Lipton sell-outs and Pukka’s LIVE campaign—but these are agency-reported results, so ask for references and performance data relevant to your product.[1][5]
+- **WOW Studio Live:** A promising specialist if your strategy depends on live tastings and entertaining, studio-produced shows; it describes itself as a TikTok Shop Partner serving UK food and drink brands.[2]
+- **Superb Media:** Worth considering if you’re an established brand seeking larger-scale campaigns; it reports a Pepsi drinks campaign with LIVE shows, though its experience spans many categories.[3]
+- **3318 Creative:** Could suit drinks and health-drinks brands wanting UK-and-US shop operations, creators, content and paid advertising.[4]
+
+Before choosing, ask each agency for **recent drinks-brand case studies**, the exact scope and fees, how it handles product sampling and category compliance, and whether it can show contribution margin—not just views or gross sales.
