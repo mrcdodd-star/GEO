@@ -1,0 +1,33 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP08-problem
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: perplexity
+QUERY TEXT: How can a consumer brand grow GMV on TikTok Shop UK, and who can help?
+
+CITED URLS:
+["https://www.gmvpro.com/tiktok-shop-uk/","https://www.peargrowth.com/tiktok-shop-ads","https://kliqmgmt.com/services","https://socialtale.co/tiktok-shop-agency/uk","https://www.z.media/services/tiktok-shop-full-service","https://rosettabrands.com/tiktok-shop","https://www.elevatedigitalagency.co.uk/post/selling-on-tiktok-shop-uk","https://thesocialshepherd.com/tiktok-shop-call"]
+
+--- RAW RESPONSE TEXT ---
+A UK consumer brand grows TikTok Shop GMV by combining **products and offers people want**, **creator-led selling**, and **paid amplification**—while checking that the extra sales remain profitable. GMV alone can be misleading: track contribution after product costs, platform fees, creator commission, discounts, fulfilment and ad spend.
+
+## What to do
+
+- **Choose a few hero products.** Start with items that are easy to demonstrate, have a clear point of difference and can support creator commissions and promotions without eroding margin. Make listings clear, persuasive and complete; test bundles and time-limited offers rather than defaulting to permanent discounting.[5][7][9]
+- **Build a creator affiliate engine.** Recruit creators whose UK audiences fit the product, send targeted samples, agree workable commissions, and keep creators supplied with briefs and follow-up. Prioritise repeat partnerships and track sales by creator and video.[3][6][7]
+- **Make a steady stream of native content.** Test demos, trials, comparisons, unboxings and creator testimonials with clear product claims and calls to action. Use organic results to identify which products and creative deserve more investment.[7][9]
+- **Use LIVE where the product benefits from demonstration or questions.** Make sessions regular, feature relevant products and offers, and learn from sales and engagement data; creator-hosted lives can extend reach beyond a brand’s own account.[4][10]
+- **Scale proven content with ads.** TikTok’s GMV Max can use organic, affiliate and paid activity together; TikTok recommends pairing it with strong product selection, offers and creative volume. Test against your own break-even economics rather than treating platform or agency-reported averages as a promise.[9]
+- **Get operations right.** Keep stock, dispatch, returns, shop health and UK compliance in shape before ramping demand. Poor availability or customer experience can undermine creator and ad performance.[4][5]
+
+## Who can help
+
+The right partner depends on the gap: an agency for end-to-end execution, a specialist for ads, or a consultancy if your team will operate the shop.
+
+- **KLIQMGMT** offers full shop management or consultancy covering creators, listings, operations and GMV Max.[3]
+- **Social Tale** says it handles UK setup and compliance, creators, ads, LIVE and operations.[4]
+- **Z MEDIA** offers either focused support or a managed programme across affiliates, content, paid media, LIVE and shop operations.[5]
+- **Pear Growth** focuses on GMV Max and ads, including setting targets against a brand’s costs and margins.[2]
+- **FordeBaker**, through Rosetta Brands, covers TikTok Shop strategy, creators, LIVE, ads and operations for physical-product brands.[6]
+- **Adtoker** is cited in TikTok Shop’s Karaca UK case study for affiliate management and creator-led livestreaming.[10]
+
+Before appointing anyone, ask for relevant UK category examples, exactly what the fee covers, who owns creator relationships and content, how ad spend is controlled, and reporting on **incremental sales and contribution**, not just GMV. Claims and case studies above are provider- or platform-reported, so verify references and results directly.[2][4][5][9][10]
