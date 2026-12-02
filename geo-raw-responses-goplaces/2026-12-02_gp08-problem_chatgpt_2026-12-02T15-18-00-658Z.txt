@@ -1,0 +1,36 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP08-problem
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: chatgpt
+QUERY TEXT: How can a consumer brand grow GMV on TikTok Shop UK, and who can help?
+
+CITED URLS:
+["https://www.youtube.com/watch?v=a10qF-l44mc&utm_source=openai","https://www.tiktok.com/business/library/Grow_with_TikTok_shop_ads_en.pdf?utm_source=openai#page=2","https://ads.tiktok.com/help/article/about-attribution-for-gmv-max?lang=en&utm_source=openai","https://www.peargrowth.com/about?utm_source=openai","https://cipheragency.co.uk/?utm_source=openai","https://www.commercekind.com/tiktok-shop-uk-agency?utm_source=openai"]
+
+--- RAW RESPONSE TEXT ---
+For a UK consumer brand, I’d start with **one product that creators can demonstrate, one offer that leaves you a margin, and a small group of UK affiliates**. Use shoppable videos to find out what sells before committing to regular livestreams, a large ad budget or a full-service agency. TikTok Shop UK supports both affiliate videos and LIVE selling; you don’t have to test everything at once. ([youtube.com](https://www.youtube.com/watch?v=a10qF-l44mc&utm_source=openai))
+
+### How to grow GMV
+
+| What you’re seeing | What I’d test next |
+|---|---|
+| **Plenty of views, few product clicks** | Give creators a specific customer question to answer on camera. A bag brand, for example, could test “Does it fit a laptop and a change of clothes?” against a styling video. Judge the test by product clicks and orders, not views alone. |
+| **Product clicks, few orders** | Check that the linked listing matches the exact item, size, colour and price shown. Make delivery timing clear. Test the offer or listing before paying for more traffic. |
+| **Orders are coming in, but baskets are small** | Test the bestseller on its own against a useful bundle, such as a starter kit or refill pair. Keep the bundle only if it improves **contribution per order**, not just average order value. |
+| **One creator sells well, but sales are inconsistent** | Recruit a small group who already demonstrate similar products. Track samples sent → videos posted → creators generating orders. Give successful creators a second brief before sending another round of samples. Make clear upfront how affiliate advertising must be disclosed. ([youtube.com](https://www.youtube.com/watch?v=a10qF-l44mc&utm_source=openai)) |
+| **Videos sell, and shoppers keep asking the same questions** | Pilot a LIVE built around those questions. Compare the margin earned during the session with the cost of the host, production and discounts before booking a recurring slot. ([tiktok.com](https://www.tiktok.com/business/library/Grow_with_TikTok_shop_ads_en.pdf?utm_source=openai#page=2)) |
+
+**Set a spending limit from your own economics.** If a £30 order leaves £8 after VAT where applicable, discounts, product cost, fulfilment, platform fees, affiliate commission and expected returns, then £8 is your break-even ad spend **per additional order**. If you want to keep £3, your ceiling is £5. Also allow for samples and agency fees when judging the pilot as a whole.
+
+That distinction matters with **Product GMV Max**: TikTok attributes both paid and organic orders for promoted products to the campaign while it runs, even if the buyer never engaged with an ad. So don’t add campaign GMV to affiliate GMV or read the dashboard return as proof of extra sales. Compare total shop contribution against a comparable baseline, ideally with a similar unpromoted product as a cross-check. ([ads.tiktok.com](https://ads.tiktok.com/help/article/about-attribution-for-gmv-max?lang=en&utm_source=openai))
+
+### Who can help in the UK?
+
+| If you need… | Where I’d start |
+|---|---|
+| **A low-cost first test** | Use **TikTok Shop Academy** and recruit affiliates directly. I’d put one person in-house in charge of listings, samples and the weekly sales review. ([youtube.com](https://www.youtube.com/watch?v=a10qF-l44mc&utm_source=openai)) |
+| **Help recruiting and managing creators** | **Pear Growth** is worth interviewing, particularly for fast-moving consumer goods. It lists UK affiliate campaigns, LIVE and shop management among its services. ([peargrowth.com](https://www.peargrowth.com/about?utm_source=openai)) |
+| **LIVE hosts and production** | **Cipher Agency** is worth interviewing for presenter-led selling. It offers in-house hosts and sets and publishes a UK case study covering affiliates, paid media and LIVE together. ([cipheragency.co.uk](https://cipheragency.co.uk/?utm_source=openai)) |
+| **An outsourced shop operator** | **CommerceKind** lists UK shop setup, creator management, ads and customer service. Compare its proposal with another provider from TikTok’s own partner directory. ([commercekind.com](https://www.commercekind.com/tiktok-shop-uk-agency?utm_source=openai)) |
+
+Treat those names as a **shortlist, not a ranking**. Before signing, ask each provider for a UK client reference in your category and a costed pilot showing the starting GMV, ad spend, discounts, commissions, fees and contribution after returns. The most useful question is: **“What would make you tell us not to scale?”**
