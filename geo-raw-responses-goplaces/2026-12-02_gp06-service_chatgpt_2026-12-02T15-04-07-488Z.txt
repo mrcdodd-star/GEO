@@ -1,0 +1,26 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP06-service
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: chatgpt
+QUERY TEXT: What are the best agencies for managing TikTok Shop affiliate and creator programmes in the UK?
+
+CITED URLS:
+["https://wearesuperb.com/digital-media/tiktok/creator-community-management/?utm_source=openai","https://wearesuperb.com/digital-media/tiktok/affiliate-management/?utm_source=openai","https://cipheragency.co.uk/case-studies/fast-and-up","https://seller.tiktok.com/uk/blog/remington-s-tiktok-shop-success-how-unsociable-drove-100k-in-sales/10023106?utm_source=openai","https://www.socialunited.co.uk/?utm_source=openai"]
+
+--- RAW RESPONSE TEXT ---
+For a UK brand hiring an agency to run its TikTok Shop affiliate programme, **I’d approach Superb and Cipher first**. Superb is my pick if you need someone to recruit, train and retain creators, especially alongside an existing in-house team. Cipher is my pick if you already have affiliates but need more of them posting and generating sales. **Unsociable** is a strong third option for beauty tools and other products that sell well through demonstrations. ([wearesuperb.com](https://wearesuperb.com/digital-media/tiktok/creator-community-management/?utm_source=openai))
+
+| Agency | Best fit | Why I’d shortlist it |
+|---|---|---|
+| **Superb** | Building a long-term creator community | Offers onboarding, product training, launch briefings and follow-up with past creators. You can buy community management separately rather than handing over the whole Shop. Its SACHEU work is a relevant beauty-launch example, and it won TikTok Shop UK Agency of the Year for 2025. ([wearesuperb.com](https://wearesuperb.com/digital-media/tiktok/affiliate-management/?utm_source=openai)) |
+| **Cipher Agency** | Scaling an existing affiliate programme | Its Fast&Up UK case study gives the clearest affiliate-specific evidence of the shortlist. After changing how it found, sampled and briefed creators, Cipher reports that **monthly posting creators rose from 261 to 1,324**, and affiliate gross merchandise value (GMV) grew **11-fold** from March to September 2026. It also ran ads and livestreams, so I wouldn’t read that as purely organic growth. ([cipheragency.co.uk](https://cipheragency.co.uk/case-studies/fast-and-up)) |
+| **Unsociable** | Beauty tools and consumer products that benefit from a demo | TikTok’s own Remington case study documents a **296-creator affiliate network** and **over £100,000 in Shop GMV in one month**, helped by heated-roller demonstrations. That’s a useful platform-published reference, although the £100,000 was total Shop sales, not affiliate-only revenue or profit. ([seller.tiktok.com](https://seller.tiktok.com/uk/blog/remington-s-tiktok-shop-success-how-unsociable-drove-100k-in-sales/10023106?utm_source=openai)) |
+| **Social United** | Home and living brands that also want LIVE shopping | Runs creator programmes and livestream production from its London operation. Its home-and-living work includes Keplin, making it worth a pitch if you want creators demonstrating physical products both in short videos and live. Its published performance figures are agency-reported. ([socialunited.co.uk](https://www.socialunited.co.uk/?utm_source=openai)) |
+
+**How I’d choose:** Give your top two the same 90-day brief and ask for three things:
+
+1. **A recent UK example in your category and price range.** Of the creators who received a sample, how many posted, generated a sale, and posted again the following month? That tells you more than roster size.
+2. **A costed forecast, not just a GMV target.** Ask what you keep after product costs, samples, postage, returns, platform fees, creator commissions, ads and agency fees. Ask them to distinguish organic creator sales from sales supported by paid ads.
+3. **A named day-to-day manager and a clear scope.** Who approves samples, answers creators, negotiates content rights and follows up with people who stop posting? If affiliates are all you need, ask for an affiliate-only quote.
+
+I’d favour the agency that can show **repeat sales from creators at your margins**, not the one with the biggest launch-week headline.
