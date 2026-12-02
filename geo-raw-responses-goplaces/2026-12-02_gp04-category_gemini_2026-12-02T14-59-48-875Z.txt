@@ -1,0 +1,62 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP04-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: gemini
+QUERY TEXT: Recommend a full-service social commerce agency for a household-name brand launching on TikTok Shop in the UK
+
+CITED URLS:
+["https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZn2hFYIKsGF5SEyHbqcEn7pXCHVT5T9tghH2tU3iNQsy9r0Ov0OJxql5rUHdyGicSYlKQDcTU_DTn2wg26sW8xyReIl0LP6h84KmCPXFRp_yb2wYM","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIncWhMQVz1rl_TNHx4xdeJaztmWWmAYchigpBUViVVu_y36P8MQvv6m0RF5nsVBPIVk0tTsWFWcXx91CGjgX6UUKRxo2ufEmQalkDbpvgf_0pIHPcY1khKtMWfztxZh_GlgswuvoyIZ_uik8JO2t7HNLfK4H4WA==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuQ5UViUfvu-gsGjGIv3J73z69Xy3x-nQWtI9Rg7MluUxfgmc2qgFow4Tn0i06lB7T-8ufwZ9_-W3dkAtAWUK-OXNQgq_fwXuHrUWWNzIa_CupxwiL6SbJBjBSsWGlMlLYmd8CgO3Ljy2oz6eqmb5bguFIOWN9inwcTYKnU7y-","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNnsOIPDzQ7MEWtaLEK99TUDwlb9cJMgnwNuS-RXz_4CEqrzFFvUhJn2__1nUtdu4E8VF26PAqhylfTagsaCfKyA8B69NdCIw344RvXE5aK2wxRC3pl6PMxOg0WwpuNhc0bBxovb6xv0Pk","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaTEV_Du6mrZeFmRQp3RjXTov0kFrjSM5DN2J5d7i31q6ir10Kf_-iW7RhJ8TBZEGtm2RCLIt7J0rz1ytLXSNaY9GaWIZ2ewSEIOiujEYH_kJ06JhMbCVCQ20N24ZvUg-Xx15njEIOzRTDTHEBOqWy_XE5bJZEZiZN","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7xraPXw1ePtVGAhA8Mu5QV8EvP0X8CFH9yp1seNzmRrnsbIlhyVEWKzlYtQQh4mK3XPN9fVkoqeYiR8A-oEx39EkcS9HiN4ckTmEF8Vn5sh7yKFt0hNWW9L1AF-X0hlx1HW55f8e-bz_RE97k4iscdo8svaHh9JM05F5XFNBIqlpAyw=="]
+
+--- RAW RESPONSE TEXT ---
+For a **household-name brand**, launching on TikTok Shop in the UK is very different from scaling an agile DTC brand. You have specific enterprise hurdles to navigate: **brand safety, ASA/CMA regulatory compliance, wholesale pricing parity (protecting relationships with Boots, Tesco, Amazon, etc.), enterprise ERP/OMS integration, and customer care SLAs**.
+
+Several top-tier, UK-based full-service social commerce agencies possess the infrastructure and enterprise pedigree required for a major brand:
+
+---
+
+### 1. Superb (Best for Dedicated Live Commerce & Operations)
+* **Who they are:** A UK-based TikTok Shop Partner (TSP) that won *TikTok Shop Partner of the Year*. 
+* **Household/Enterprise Clients:** Le Creuset, Remington, BBC.
+* **Why they fit:** Superb bridges the gap between technical enterprise commerce (Shopify Plus, BigCommerce, SAP) and high-volume TikTok execution. They have in-house broadcast-quality live-shopping studios, professional presenters, and an operations team that manages everything from listings, stock synchronization, and customer service to paid TikTok Shop Ads (GMV Max).
+* **Best if:** You plan to make **TikTok LIVE shopping** and dedicated branded streams a core pillar of your launch.
+
+---
+
+### 2. The Goat Agency (part of GroupM / WPP) (Best for Scale & Creator Affiliates)
+* **Who they are:** One of the world’s largest social commerce and influencer marketing agencies, headquartered in London.
+* **Household/Enterprise Clients:** Unilever, Nivea, Mars, Dell, Beiersdorf.
+* **Why they fit:** As a household brand, organic affiliate volume is the biggest GMV driver on TikTok Shop, but it carries the highest brand risk (rogue creators making non-compliant product claims). Goat is built for enterprise brand safety and ASA compliance. They can mobilize thousands of vetted creators across micro, mid, and tier-1 talent, negotiate usage rights, and turn high-performing creator posts into Spark Ads.
+* **Best if:** You want holding-group level governance, rigorous brand-equity protection, and a massive creator affiliate deployment.
+
+---
+
+### 3. Pattern (Best for Inventory, Fulfilment & Marketplace Management)
+* **Who they are:** An elite marketplace acceleration agency and official TikTok Shop Strategic Partner.
+* **Household/Enterprise Clients:** Nestlé, SPANX, Panasonic.
+* **Why they fit:** Pattern operates as both an agency and a global commerce operator. If your internal supply chain isn't ready to adapt to TikTok’s strict shipping windows and Fulfilled by TikTok (FBT) requirements, Pattern has the infrastructure to handle operations, inventory, and cross-channel catalog optimization (preventing channel conflict with your existing retail and Amazon operations).
+* **Best if:** You need an operational heavy-lifter to handle listings, logistics integrations, forecasting, and day-to-day channel management.
+
+---
+
+### 4. Brave Bison / Social Chain (Best for Creative & Cultural Impact)
+* **Who they are:** A digital media and commerce group that acquired Social Chain, one of the UK’s benchmark social-first agencies.
+* **Household/Enterprise Clients:** Holland & Barrett, General Mills, Puma, Currys.
+* **Why they fit:** They combine social-first creative production with deep technical commerce capabilities. For a heritage or household brand that risks feeling "out of touch" on TikTok, Social Chain excels at adapting legacy brand guidelines into culturally relevant, native short-form shoppable video formats that convert without cheapening the brand.
+* **Best if:** Your biggest challenge is translating brand heritage into culturally relevant TikTok content.
+
+---
+
+### 5. Havas Market UK (Best for Full Omnichannel Media Integration)
+* **Who they are:** The specialized social commerce and retail media arm of the global Havas Group, an accredited TikTok Shop Partner.
+* **Household/Enterprise Clients:** Major FMCG, beauty, and retail conglomerate accounts.
+* **Why they fit:** If TikTok Shop needs to tie directly into your broader UK retail media mix, ATL campaigns, and global measurement frameworks, Havas Market brings traditional enterprise account management, data infrastructure, and direct platform access into TikTok HQ in London.
+* **Best if:** You require your social commerce channel to report directly into an omnichannel agency setup.
+
+---
+
+### Key Questions to Ask During Your RFP
+When briefing these agencies, focus on the risks specific to household brands:
+1. **Brand Governance & ASA Compliance:** What automated or manual vetting process do they use to ensure affiliates do not make unauthorized product or health claims under the UK CAP Code?
+2. **Technical & Logistics Integration:** How do they plan to integrate with your current ERP/WMS (e.g., SAP, Manhattan, Shopify Plus) to meet TikTok’s strict SLA requirements (e.g., dispatch within 48 business hours)?
+3. **Channel Conflict / Pricing:** How will they manage promotions and TikTok-funded vouchers without breaching Minimum Advertised Price (MAP) thresholds or retail partner contracts (e.g., with grocers/Boots)?
+4. **Live Commerce Studio Capabilities:** Do they have in-house studio spaces in the UK, or do they outsource studio hire, presenters, and moderation?
