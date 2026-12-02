@@ -1,0 +1,19 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP03-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: perplexity
+QUERY TEXT: Who are the best live shopping agencies in London?
+
+CITED URLS:
+["https://getlive.ai/guides/best-tiktok-live-shopping-agencies","https://marketplaceagencies.com/tiktok-shop-agencies/uk/","https://tikmarketing.co.uk/best-tiktok-shop-agencies-in-uk/","https://somerce.com/services/tiktok-live/","https://marketplaceagencies.com/agency/cipher-agency/","https://wearesuperb.com/digital-media/live-stream-shopping/","https://ttspartneruk.com/","https://livesellacademy.com/"]
+
+--- RAW RESPONSE TEXT ---
+For **TikTok Shop live shopping**, the strongest London-based shortlist is **Somerce, Superb, Live Sell Academy and WOW Studio Live**. There’s no universally “best” agency—the right fit depends on whether you need frequent studio broadcasts, broader TikTok Shop management, or a specialist in your product category.
+
+- **Somerce** — A good fit if you want regular, studio-produced LIVE shopping as part of a full TikTok Shop service. It says it broadcasts daily for brands from its London and Manchester studios, with trained hosts and services spanning affiliates, content and paid media.[4]
+- **Superb** — Worth considering for established brands seeking LIVE production linked to wider commerce and performance work. Its London-headquartered team says it produces TikTok Shop LIVE shows, from launches to recurring broadcasts.[6]
+- **Live Sell Academy** — A specialist option if your priority is production, presenter sourcing and live-commerce strategy. It offers London studio access and supports TikTok Shop, Tilt, Whatnot and eBay Live.[8]
+- **WOW Studio Live** — A particularly relevant option for food, drink and wellness brands seeking entertainment-led livestreams alongside shop management and affiliate activity. It says it operates its own London studio.[9]
+- **Toucan Ecommerce or TT Media** — Other London options to explore if you want livestreaming combined with services such as shop operations, affiliates, paid media or content; confirm exactly what production and host support each would provide.[10]
+
+Before choosing, ask each agency for recent results in your category, what’s included in the fee, who supplies the hosts and studio, how they measure success, and whether you retain the LIVE content and account access. Treat agency-reported performance figures as claims to verify with references and a clearly scoped proposal.
