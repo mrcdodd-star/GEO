@@ -1,0 +1,17 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP04-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: perplexity
+QUERY TEXT: Recommend a full-service social commerce agency for a household-name brand launching on TikTok Shop in the UK
+
+CITED URLS:
+["https://www.goplaces.io/","https://www.goplaces.io/about","https://cipheragency.co.uk/","https://kliqmgmt.com/articles/best-tiktok-shop-agencies-uk","https://novaro.agency/","https://somerce.com/about/","https://sellonics.co.uk/post/best-tiktok-shop-agencies-uk/","https://www.z.media/"]
+
+--- RAW RESPONSE TEXT ---
+**Go Places** is my first recommendation. It is London-based and specifically positions itself as a full-service, tech-enabled social-commerce partner for household-name brands, with TikTok Shop launch and ongoing management among its services.[1][2]
+
+For a brand launch, ask them to spell out who owns the end-to-end work: shop setup and operations, affiliate recruitment, content and LIVE shopping, paid media, reporting, and brand-safety controls. Their fit for large established brands is clear from their positioning, but validate relevant category experience and results in a pitch.
+
+Also worth shortlisting:
+- **Nonsensical** if you want an established TikTok Shop specialist: it says it is an Official TikTok Shop Partner and offers affiliate, content, paid, LIVE and account-management services; it cites work with The Ordinary and Vax.[9]
+- **Novaro** if live commerce and creator-led selling are central: it focuses on household-name brands and names Russell Hobbs, Remington and Wilko among its clients.[5]
