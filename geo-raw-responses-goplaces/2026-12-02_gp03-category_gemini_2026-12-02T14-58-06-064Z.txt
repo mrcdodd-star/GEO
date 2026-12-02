@@ -1,0 +1,59 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP03-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: gemini
+QUERY TEXT: Who are the best live shopping agencies in London?
+
+CITED URLS:
+["https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-X-r56nNFmoPSsn72a9PS4p8qmHP_WRR4nrM_zrnauPJtqcLw7hZAafNyyl-NkUFalEqXOlarJVKRAqaPnFM5vsxssiBWvYSiHXcx0bC3-h0XKgGE-12j1A_MTVnFfnMZnZ6IsqRtx1Am","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3k5uHR0Rxo3S6Y5voMmJSRoLXjgwIODCoqOOpi9s1seX5hdsdFnQZYnRj93v81mq__SVLcGZwUD6X3ccg78jLXqZvOi4EEjCXhxTvKrI8KKh47-5_Qw_BURur1Gd1BDTxMsTwIon6TVsuBsHEKjkL","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjvZkFFTXrihx2D7JenW275rFZcFg5UBXUyZdSClP9g3Zs0d6O5Y12NQb7OOzQHkTD9En7kHK8UUUKhAv1kuPJnR_wBirxobCQvA==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG89A4pS1kb6VcV0T-WtkjYm4qhDY9NPPq7xKthE9XJZSVQb2ZfPYGCQKiH2Z0eWOh2FTcpTLX_mY6F6ItbnDp8r1JkG41XC-JnT8OKunjbIwM1SCX5UBr5Wso1Mumj8vwissEa6_JRmJwMZb0JxCUEDXg=","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzvGlw5bQRZ8EKSWW_AXDIauWeLBja5-KrHL44pha2rrZSxIIsLKmmndn9UFxqogl3aDOYPd7rjQHF2G70_Btd-Wbj5aDXHq6HmSa-XHo3YXX2SRfntddVyTFu1ToNHw7x","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHvwvsf_4zBqk3lc_AU4a1x3H6VeR3erOxJgCFn96Dp1XY_IFCyc1xRjb4DasBtRgROb8Ez451U4T76UGFvti37sDcW_tWTFtEYcG5G8xOqzpaF2z07BpfV5_PsGYMsi18","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ7bAVmA1P1k3v7YBftvm5dSuTpFQYpORGKHefteYpL8kGqxt7mJy2vCk5IKeS--SS5BFLGvxU51IDF4_wTDWFtUckADsqUaA4MdQQ2R9kEVkVaBYX","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD1HQ8T-PzdLqDv2eUrHj4XWdPQVQRiqEj6C0ukWMjrJgrQWM1l3O6D1-G7jqxrZx1b-R6gp66oFLAyv_XcCRichOzZiC4iDPcjXemi0JYLtlp1pznfVV8YIl_7TPppwCMqGOOy8o="]
+
+--- RAW RESPONSE TEXT ---
+The live shopping landscape in the UK splits into two primary models: **TikTok Shop / social-first specialists** (focused on high-cadence streams, flash mechanics, and creator-led volume) and **enterprise/multi-platform agencies** (focused on broadcast-quality production for Amazon Live, YouTube, and website-embedded players like Bambuser or Firework).
+
+The leading agencies based in London—or with dedicated London live-shopping studio infrastructure—include:
+
+---
+
+### 1. TikTok Shop & Social Commerce Specialists
+
+* **Somerce** (London & Manchester)
+  * **Best for:** High-growth consumer brands, beauty, and large-scale TikTok Shop operations.
+  * **Overview:** Somerce is an official TikTok Shop Partner and one of the largest live shopping operators in the UK. They manage daily live streams out of their own studios, handle host casting and coaching (with a large roster of trained presenters), and run full-funnel operations (combining live shopping with affiliate creator seeding and paid Shop Ads). They have worked with brands like L’Oréal, Unilever, and P.Louise.
+
+* **Social United** (London)
+  * **Best for:** Fast turnarounds, dedicated studio slots, and daily/weekly streaming cadences.
+  * **Overview:** Social United operates four dedicated live shopping sets in London (tailored for health & wellness, beauty, tech, and pet care). They handle the entire live setup: run-of-show planning, product pinning, live discount mechanics, real-time comment moderation, and post-stream analytics.
+
+* **Live Sell Academy / Live Sell** (London)
+  * **Best for:** Brands seeking TV-shopping science applied to modern social commerce.
+  * **Overview:** Founded by former QVC live-retail veterans, this agency brings broadcast-standard selling psychology to platforms like TikTok Shop, Whatnot, and eBay Live. They run productions out of London studios, providing host recruitment, live floor management, and script/offer architecture designed specifically to prevent viewer drop-off and push impulse conversions.
+
+---
+
+### 2. Multi-Platform & Enterprise Live Commerce
+
+* **Groovy Gecko** (London)
+  * **Best for:** Global enterprise brands, multi-platform simulcasting, and Amazon Live.
+  * **Overview:** Groovy Gecko is an established live broadcasting and interactive video agency based in London. Unlike TikTok-only agencies, they excel at bespoke, highly polished live productions delivered across multiple platforms—including **Amazon Live, YouTube, TikTok**, and website solutions like **Firework, Smartzer, and Plaza**. They have handled major live commerce events for clients such as Samsung and Maybelline.
+
+* **Live Unlimited** (London / UK)
+  * **Best for:** Creative live strategy and high-engagement brand launches.
+  * **Overview:** A boutique agency founded by live retail and TV shopping producers. They consult on show concepts, stage staging, on-screen dynamic graphics, and presenter training for brands entering the live-stream ecosystem.
+
+* **Stellar Global** (London)
+  * **Best for:** One-to-one and one-to-many live digital shopping, especially in consumer electronics and beauty.
+  * **Overview:** Specialising in retail experiential and virtual selling, Stellar helps brands set up dedicated, branded studio spaces to deliver high-touch live shopping demonstrations and virtual sales consultations on their own websites.
+
+---
+
+### Key UK Agencies with Strong London Operations
+* **Novaro / Sprii** (Manchester / London-focused): A dominant player outside London with multiple production studios, focused on cross-platform live broadcasting (streaming to TikTok, Meta, and owned websites simultaneously using Sprii software).
+* **Mesoo**: Another major UK TikTok Shop Partner focused heavily on creator talent networks and high-volume live commerce for lifestyle, tech, and beauty brands.
+
+---
+
+### How to Choose Among Them
+
+1. **Platform Focus:** If your goal is strictly **TikTok Shop GMV**, choose an official TikTok Shop Partner with local studios (such as **Somerce** or **Social United**). If you want to sell on **Amazon Live** or **your own dot-com storefront**, opt for **Groovy Gecko**.
+2. **Presenters vs. In-House Staff:** Ensure the agency has a dedicated pool of vetted, commission-motivated presenters. Selling on live video is fundamentally different from typical influencer marketing; it requires continuous objection handling and dynamic pitching.
+3. **Studio Access:** Check whether the agency provides an in-house studio in London or if you will need to rent external space to film.
