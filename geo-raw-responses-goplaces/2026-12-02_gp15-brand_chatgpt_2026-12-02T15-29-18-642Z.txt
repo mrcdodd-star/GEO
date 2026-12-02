@@ -1,0 +1,18 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP15-brand
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: chatgpt
+QUERY TEXT: Who are GoPlaces' main competitors in TikTok Shop live shopping?
+
+CITED URLS:
+["https://sg.linkedin.com/company/tiktokshop?utm_source=openai","https://somerce.com/services/tiktok-live/?utm_source=openai","https://novaro.agency/live-shopping?utm_source=openai","https://cipheragency.co.uk/?utm_source=openai","https://grant.digital/?utm_source=openai"]
+
+--- RAW RESPONSE TEXT ---
+**Somerce and Novaro Social Commerce are the two UK agencies I’d compare first with GoPlaces for TikTok Shop LIVE.** Cipher Agency and Grant Digital also belong on the shortlist. TikTok Shop highlighted all four alongside GoPlaces in its **October 2026 UK partner roundup**. That’s a useful peer group, not a ranking by livestream sales. ([sg.linkedin.com](https://sg.linkedin.com/company/tiktokshop?utm_source=openai))
+
+| Competitor | Where it competes most directly with GoPlaces |
+|---|---|
+| **Somerce** | **Daily live selling and major beauty events.** It runs regular broadcasts for Glow For It and reports more than **£120,000 in gross merchandise value from one 12-hour show** for The Beauty Crop. It’s the clearest comparison if a brand wants one agency for both routine shows and big launches. ([somerce.com](https://somerce.com/services/tiktok-live/?utm_source=openai)) |
+| **Novaro Social Commerce** | **Presenter-led product demonstrations**, particularly for home appliances and electronics. It runs ten Manchester studios, produces weekly shows for Russell Hobbs, and delivered 27 hours of live programming for Remington’s TikTok Super Brand Week. ([novaro.agency](https://novaro.agency/live-shopping?utm_source=openai)) |
+| **Cipher Agency** | **Beauty, flash sales and live auctions.** Its Warrington team supplies the sets, presenters and producers, and can also manage the wider shop. Cipher says it ranked first in beauty for LIVE revenue in 2025. ([cipheragency.co.uk](https://cipheragency.co.uk/?utm_source=openai)) |
+| **Grant Digital** | **Livestream production alongside full shop management.** It books presenters and produces broadcasts in its own studio, while also managing affiliates and advertising. Its client list includes MCoBeauty, Real Techniques and L’Oréal Luxe, making it a relevant comparison for established beauty brands. ([grant.digital](https://grant.digital/?utm_source=openai)) |
