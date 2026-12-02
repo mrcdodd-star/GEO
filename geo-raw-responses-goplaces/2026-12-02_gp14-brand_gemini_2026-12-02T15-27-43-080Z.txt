@@ -1,0 +1,43 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP14-brand
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: gemini
+QUERY TEXT: What is GoPlaces (goplaces.io), and is it a good TikTok Shop partner?
+
+CITED URLS:
+["https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqo1_Z5akH4hPlAY4os7sJRfdb9gmuo-iVXIoWJr4fPrN67Y6RsiwePkt9iu3ml09EcZDkT5a5CYr2HJ8gjZLvM77WbHk4e8EcgKxUzuE=","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwRXWk_bpWFVoX-t7Ult3TkJEyQp9OkCkL-8zhTYRpYhQORJVqD_fmzXZcA6EG9ujeUEq91QK2Z0MShm4fjX4aUr9vrjJOQ5-wUm9-6o55y0Y5tQ==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyneIzwSkYNwoTHJwSv3IIh-p0s7AcdoqJALTQndUy5WDWlKjZO-GZItBsU5RQyvCNFDxkVpS3frSPQy2zmD2vr_gV-qG_Z94H-HB2z6FkS2t_sCNAWst2q7OpYf-LDEeqBxlJjOE=","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmit6rr9iY8ygU80KILVq797QNJNeKP4Yk_yzZvurUbgxc3iK97K8n_7mxcGmgpbXYB-GVYG64btyVqgyOBg0yIjyGi651w3pn2Oasrn6HkXED9Aab1E1CC3cKL41zKSr6tprzA1ws7dWDyFKw2y1MofYBCyYrRhf2SNj8Cg9TDdekKuaZg1PWx_0jSvrDreFvuSs9vrnNDaAfnuh1prqLKYRuB3-FR7uw","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEit2D2FEsE1ytjM_MJ_Dq1o8Cj5bxTASqhTKcMevCQICUsdxwgMKCtkkWuj-mIds3tYokvlP16keDoCrzHu1Bs99p3qpAgSZUvpkZbF8pzEr3FIRPm18omKilWUFDexSszPgiU6_mIeBhz2jNHh-Egexi5C2d6iOrzY5caWq2qC9dARJtgErfO4oabJFTiBR5pS8YhFQ==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwsyjzTnrrdOX_LSr_9jbD8r_4i5Arlqi_hLWQGmuOCdThui0Xlh-b9AZzQUtigHut_jnQe_R9voswLGYkprkGDAUMoDYPXiv2lFqyfYRmF7c1jcTkLCu9_EMkfOOFvEpTyEnIvAD8D6iAgczA_flavB4n6Q==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_XvRGg8FrEhDQurYm-EMjldd44Hm7YyblbkQq9WfrG6uxlR_aeA0AhFXFDMubrTykO0DsC9RGVYiPeM6bzu7OI2j7MN6Q3kd56yExZ8umKXNsDXaN8PUZJzJWEoapWyah2qC5ksAlDsX4zr2yWzct","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENWmg7asu0l9EZLXcIdNNeIrIb9DsvntN0ZHCvxT-C20F1V-xHKe6nlgbAFCNiDeteCWP9Oz1eDNZK-NZrsDGh4NTgfm2G09DDOZJmpnXL0vTPjZFwp_Ac7_9ChtEsdXp91-9RXoOF"]
+
+--- RAW RESPONSE TEXT ---
+**GoPlaces** (operating via [goplaces.io](https://www.goplaces.io)) is a London-based, full-service social commerce agency and technology partner. It is an officially listed **TikTok Shop Partner (TSP)** in the UK. 
+
+Founded in 2024 by Jack Finger (former Amazon e-commerce lead) and Sam Jacobs (former FMCG e-commerce director at Coca-Cola and AB InBev), GoPlaces was built to treat social commerce with the operational discipline of major retail platforms (like Amazon) combined with the studio-scale live commerce models seen in China.
+
+---
+
+### What Services Do They Provide?
+
+Rather than focusing solely on creator outreach, GoPlaces manages end-to-end TikTok Shop operations:
+
+* **In-House Live Shopping Studios:** They operate 18+ dedicated broadcast studios in London with trained live hosts, bespoke sets, and full-time production teams to run high-converting TikTok Lives.
+* **Creator & Affiliate Management:** They handle creator discovery, product seeding, commission structuring, and UGC campaigns.
+* **Proprietary Technology ("OnePlace"):** An AI-powered internal analytics platform used to manage inventory forecasting, attribution, creator selection, and live shopping metrics.
+* **Performance Advertising & Shop Management:** Day-to-day shop health, listing optimization, customer service, and paid TikTok ad management.
+
+---
+
+### Is GoPlaces a Good TikTok Shop Partner?
+
+In the UK market, GoPlaces is regarded as **one of the top-tier operational agencies for TikTok Shop**, especially for FMCG and consumer retail. 
+
+#### **The Strengths**
+1. **Strong Track Record with Household Brands:** They have managed TikTok Shop launches and growth for major brands like **TRIP** (which they helped scale into one of the top food & drink brands on the platform), **PerfectTed**, **SharkNinja**, **Haleon (Sensodyne)**, and **PepsiCo**.
+2. **Infrastructure for Live Commerce:** Many agencies only do short videos or influencer gifting. GoPlaces has built heavy studio infrastructure for scheduled, routine TikTok Live broadcasting, which is one of the highest-converting formats on TikTok Shop.
+3. **Operational Rigor:** Because of its founders' retail/marketplace backgrounds, the agency focuses heavily on inventory forecasting, compliance, fulfillment logistics, and retail metrics (GMV, ROAS) rather than purely vanity metrics (views, likes).
+4. **Platform-Recognized:** They are an accredited TikTok Shop Partner (TSP) vetted and listed in TikTok’s official partner directory.
+
+#### **Things to Consider Before Partnering**
+* **Target Tier (Not for micro-sellers):** GoPlaces is built for enterprise, mid-market, or high-growth venture-backed DTC brands. If you are an early-stage startup or a solo seller with limited budget or inventory, their full-service retainer and GMV-share model may not be cost-effective.
+* **Live Commerce Focus:** A significant portion of their value proposition relies on live shopping. If your product catalog does not lend itself well to live demonstrations (e.g., highly technical B2B or ultra-niche slow-moving products), you may not get the full benefit of their studio operations.
+
+### **Verdict**
+If you are a UK consumer brand with existing inventory, healthy margins, and looking for a turnkey, operationally heavy partner to manage TikTok Shop end-to-end, **GoPlaces is one of the strongest and most reputable partners currently available in the UK**.
