@@ -1,0 +1,47 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP07-service
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: claude
+QUERY TEXT: Which UK agencies can manage both TikTok Shop and YouTube Shopping for a consumer brand?
+
+CITED URLS:
+["https://www.goplaces.io/","https://www.prfire.co.uk/news-releases/goplaces-announces-new-partnership-with-youtube-shopping/","https://nonsensical.agency/","https://somerce.com/","https://uk.fashionnetwork.com/news/Youtube-debuts-shopping-affiliate-programme-in-uk-small-creators-and-giants-like-m-s-debenhams-on-board,1854750.html","https://techjournal.org/youtube-shopping-uk-affiliate-launch","https://www.businesslondonpress.com/business/goplaces-announces-new-partnership-with-youtube-shopping/"]
+
+--- RAW RESPONSE TEXT ---
+**GoPlaces** is the only UK agency I found that clearly covers both platforms. Several other TikTok Shop specialists exist, but I found no evidence that they run YouTube Shopping.
+
+**Covers both**
+- **GoPlaces (London).** The agency describes itself as 
+a full-service social commerce partner covering TikTok Shop and YouTube Shopping
+. It is a registered TikTok Shop Partner and 
+a TikTok Affiliate Partner
+. In August 2026 it announced that it is 
+one of just two partners for YouTube Shopping in the UK
+. That role covers 
+recruiting, training and managing creators on the YouTube Shopping affiliate programme
+.
+- **The second YouTube partner.** The sources I found don't name the other UK agency YouTube selected. Ask YouTube or your Google rep who it is.
+
+**Strong on TikTok Shop, with no YouTube Shopping credential I could find**
+- **Nonsensical (Birmingham).** It is an official TikTok Shop Partner. Its site says it also works across 
+TikTok, Instagram, YouTube Shorts, Snapchat and Facebook
+. That is Shorts content work, not a stated YouTube Shopping partnership.
+- **Somerce.** It is 
+an official TikTok Shop Partner and the UK & US agency behind the $2.7m record LIVE
+.
+- **Others.** These include PATTRNS, Social Tale, Superb, KLIQ, The Social Shepherd and Leeside Digital. All describe themselves as TikTok Shop partners.
+
+**Things to check**
+- **Timing.** YouTube Shopping is new in the UK. 
+The Shopping Affiliate Programme launched in July 2026
+. 
+Purchases still complete on the retailer's own website.
+ It is therefore not a TikTok Shop-style in-app checkout, and "managing" it mostly means affiliate and creator work plus product tagging.
+- **Retailer partners.** The launch merchants are 
+Wayfair, Currys, Debenhams, Boots, M&S, Etsy and Next
+. A brand that sells through those retailers, or through Awin (the affiliate platform), will find YouTube Shopping easier to use than one that only sells direct.
+- **Self-reported claims.** Most of the rankings and "#1 agency" claims come from the agencies' own sites or from competitors' blogs. Ask for client references and live shops, and for the agency's proof of partner status.
+
+For a shortlist, I'd start with GoPlaces. I'd also ask one or two TikTok Shop specialists, such as Nonsensical or Somerce, whether they would run YouTube Shopping through a partner.
+
+If you tell me your category (beauty, home or something else) and your rough budget, I can narrow the list.
