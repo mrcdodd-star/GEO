@@ -1,0 +1,71 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP06-service
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: claude
+QUERY TEXT: What are the best agencies for managing TikTok Shop affiliate and creator programmes in the UK?
+
+CITED URLS:
+["https://www.z.media/insights/best-tiktok-shop-agencies-uk-2026","https://medialabs-co.com/blog/best-tiktok-shop-agencies-2026","https://whymatters.co.uk/blog/top-10-tiktok-agencies-in-the-uk","https://tikmarketing.co.uk/best-tiktok-shop-agencies-in-uk/","https://inbeat.agency/blog/best-tiktok-shop-agencies","https://www.fieldtrip.agency/post/top-tiktok-shop-agencies-for-dtc-brands","https://www.thrivecreators.co/best-tiktok-shop-agencies","https://socialtale.co/blog/best-tiktok-shop-agencies-uk"]
+
+--- RAW RESPONSE TEXT ---
+There's no neutral ranking of these agencies. Almost every "best of" list I found was published by an agency that appears on it, or by a rival. Treat the lists below as a shortlist to research, not a verdict.
+
+## Frequently named UK agencies
+
+- **Somerce** is described as 
+one of the original TikTok Shop agencies in the UK, operating globally across affiliates, live shopping, and advertising
+. One roundup says it has 
+Official TikTok Shop Partner status with LIVE, Video and Affiliate badges
+. Another recommends it for 
+UK and European brands launching on TikTok Shop
+.
+- **Z Media** is London-based and lists itself as an 
+official TikTok Shop Partner (UK and US)
+. Its services include 
+creator affiliate recruitment and community building, GMV Max ad management, and content creation
+.
+- **The Social Shepherd** covers 
+strategy, setup, product SEO, bundling, compliance, creator and affiliate programmes, UGC, live commerce, Shop ads and GMV Max
+. It's 
+supported by a network of more than 5,000 creators
+.
+- **TikMarketing** is 
+an official TikTok Shop partner delivering end-to-end TikTok Shop management
+. It 
+holds LIVE, Video and Affiliate badges
+.
+- **Superb** is 
+a UK-based ecommerce and TikTok Shop agency with a particularly strong focus on live commerce
+. A third-party comparison suggests it suits 
+UK and European ecommerce brands wanting live shopping, affiliate growth, paid media and day-to-day shop operations handled together
+.
+- **Social Tale** is described as an 
+official TikTok Shop and Affiliate Partner in the US, UK and EU
+. It works across the UK, EU and US.
+- **Thrive Creators** targets 
+US and UK consumer brands that want TikTok Shop affiliates and UGC creators found and managed for them
+. Its offices are in London, Bath, New York and Miami.
+- **I.F Concept** 
+focuses on the creator infrastructure behind TikTok Shop growth, and its model begins with affiliate recruitment
+.
+- **Other names that came up:** TT Digital, MyKova, Havas Market, PMG, Alpha Intellisense, Uptickk and Advertise Purple (the last offers 
+the TikTok Shop Affiliate programme as a standalone service
+).
+
+## Choosing between them
+
+1. **Check official status yourself.** Many agencies claim to be TikTok Shop Partners (TSPs). Ask for proof, and check which markets and badges (Affiliate, LIVE, Video) the status covers.
+2. **Decide whether you want affiliate management alone or full Shop operations.** One roundup describes an affiliate-focused agency as 
+strong on the creator side but lighter on full-stack Shop operations
+. Another source says a specialist in a single area may need 
+a more full-service partner alongside
+ it.
+3. **Ask how they run outreach and what they measure.** One agency, for example, claims its team contacts 
+more than 500 affiliates a week
+. Ask each agency for UK-specific results in your category, plus their commission strategy, sample logistics, and reporting on GMV and creator performance.
+4. **Check category fit.** Some agencies lean towards beauty, while others have a 
+broader spread across FMCG, hospitality and consumer goods
+.
+5. **Get references.** Speak to two or three current UK clients, and compare fee structures (retainer, commission or hybrid).
+
+If you tell me your category, budget and whether you need full Shop management or just affiliates, I can help narrow the list and draft questions to put to each agency.
