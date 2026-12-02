@@ -1,0 +1,17 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP10-sector
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: chatgpt
+QUERY TEXT: Which TikTok Shop agency is best for drinks brands in the UK?
+
+CITED URLS:
+["https://seller.tiktok.com/uk/blog/how-trip-became-tiktok-shop-s-no-1-drinks-brand-in-just-5-months/10023483?utm_source=openai","https://www.beasocial.co.uk/blog/best-tiktok-shop-agency-food-and-drink","https://seller-uk.tiktok.com/university/essay?knowledge_id=2280553251309314&utm_source=openai"]
+
+--- RAW RESPONSE TEXT ---
+**Go Places would be my first call for a UK non-alcoholic drinks brand**, especially one selling cans or bottles and looking to grow through creators and live shopping. Its work with TRIP is the strongest public evidence I found: TikTok says TRIP became its No. 1 UK drinks brand within five months, and the campaign won Gold for Best Social Commerce Campaign at the 2026 Performance Marketing Awards, which names Go Places as the agency. ([seller.tiktok.com](https://seller.tiktok.com/uk/blog/how-trip-became-tiktok-shop-s-no-1-drinks-brand-in-just-5-months/10023483?utm_source=openai))
+
+**For tea or infusions, I’d call BeaSocial first instead.** It has directly comparable work with both Lipton and Pukka. BeaSocial reports that Lipton’s Ice Tea range sold out during its two-hour launch livestream, and that 87.8% of buyers during one Pukka livestream were new customers. Those are agency-reported results, but they give you two relevant campaigns to ask about. ([beasocial.co.uk](https://www.beasocial.co.uk/blog/best-tiktok-shop-agency-food-and-drink))
+
+Before signing either agency, I’d ask for a **90-day pilot costed against your actual bestselling pack**: *“After product cost, postage, samples, creator commission, ads and your fee, how many packs do we need to sell to break even?”* That answer matters more than a headline sales figure.
+
+If you sell **alcohol**, I’d change the brief: ask for a reference from a UK alcohol seller and a plan that meets TikTok Shop’s alcohol-specific seller and promotion requirements before choosing on the strength of a soft-drinks campaign. ([seller-uk.tiktok.com](https://seller-uk.tiktok.com/university/essay?knowledge_id=2280553251309314&utm_source=openai))
