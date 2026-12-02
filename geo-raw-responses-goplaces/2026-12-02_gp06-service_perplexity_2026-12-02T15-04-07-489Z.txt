@@ -1,0 +1,28 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP06-service
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: perplexity
+QUERY TEXT: What are the best agencies for managing TikTok Shop affiliate and creator programmes in the UK?
+
+CITED URLS:
+["https://tikmarketing.co.uk/best-tiktok-shop-agencies-in-uk/","https://www.z.media/insights/best-tiktok-shop-agencies-uk-2026","https://somerce.com/blog/best-tiktok-shop-agencies-uk/","https://sellonics.co.uk/post/best-tiktok-shop-agencies-uk/","https://thebrandbuddies.co/blog/best-tiktok-shop-agencies-uk/","https://www.pattrns.uk/post/tiktok-marketing-agencies-in-the-uk","https://ttspartneruk.com/","https://marketplaceagencies.com/tiktok-shop-agencies/uk/"]
+
+--- RAW RESPONSE TEXT ---
+For a UK brand specifically looking for **TikTok Shop affiliate and creator programme management**, I’d put these on the shortlist:
+
+- **Somerce** — A strong fit if you want affiliates managed as part of a broader Shop operation, including LIVE, content and paid media. Its published agency figures are substantial, but ask for recent results in your category and clarify who runs affiliate operations day to day.[3][5]
+- **Nonsensical** — Worth considering for a TikTok-focused team covering creator and affiliate activity alongside Shop management, content, ads and LIVE. It reports TikTok Shop GMV and identifies as a TikTok Shop partner; verify the figures against relevant client examples.[1][4]
+- **I.F. Concept (IF.)** — A potential fit if your main need is building and coordinating an affiliate programme, with creator activity tied to Shop performance. It also offers Shop, content and LIVE services.[1][4]
+- **The Social Shepherd** — Better suited if you want TikTok Shop creators within a wider social, creative and paid-media programme. Ask specifically how its team handles affiliate recruitment, ongoing partner management and Shop trading.[3][10]
+- **Superb** — Consider it if livestream commerce is central to your creator strategy; its offer connects trained LIVE presenters with affiliates and performance advertising.[1][2]
+- **TikMarketing** — A TikTok Shop-focused option offering affiliate activation alongside Shop management, content and ads. Its published scale claims are agency-reported, so request references and performance data for brands like yours.[1]
+
+Treat these as a **shortlist, not a definitive ranking**: many “best agency” lists are published by agencies themselves, and their metrics aren’t directly comparable. A UK partner directory also lists multiple agencies and identifies some as TikTok Shop Elite partners, but partner status alone doesn’t demonstrate that a particular team will perform well for your brand.[2][7]
+
+Before choosing, ask each agency for:
+- Two recent case studies in your product category, showing **affiliate-attributed sales, creator activation and contribution margin**—not just views or total GMV.
+- The operating plan: creator sourcing, sample handling, commissions, briefing, follow-up, content rights and how top affiliates are retained.
+- Named day-to-day account leads, expected creator volume, reporting cadence, fees and contract terms.
+- Confirmation of current TikTok Shop partner status and exactly which services are included.
+
+If creator recruitment and affiliate operations are your main bottleneck, start with **Somerce, Nonsensical and I.F. Concept**. If creators need to sit within a broader social programme, include **The Social Shepherd**; if LIVE is a priority, include **Superb**.[1][3][4]
