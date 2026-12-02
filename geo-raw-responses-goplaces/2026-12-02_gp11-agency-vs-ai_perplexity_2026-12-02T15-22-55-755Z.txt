@@ -1,0 +1,20 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP11-agency-vs-ai
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: perplexity
+QUERY TEXT: Do I need a TikTok Shop agency, or can AI tools run my TikTok Shop operations?
+
+CITED URLS:
+["https://www.peargrowth.com/tiktok-shop-agency-vs-in-house","https://volyat.com/knowledge-hub/tiktok-shop-agency-vs-freelancer-vs-in-house/","https://www.tokshopos.com/insights/replace-tiktok-shop-agency-with-ai","https://www.tokshopos.com/insights/ai-agents-replace-tiktok-shop-agency","https://www.tokshopos.com/insights/tiktok-shop-agency-alternative-2026","https://nixxiesolutions.com/blog/tiktok-shop-management-agency-uk/","https://aether-agency.co.uk/insights/tiktok-shop-agency-uk","https://wearemada.com/compare/agency-vs-saas/"]
+
+--- RAW RESPONSE TEXT ---
+**You probably don’t need an agency just to get started—but AI tools alone shouldn’t be left to run the whole shop.** A sensible choice depends on how much time and TikTok Shop experience you have in-house.
+
+- **Start yourself** if you have a small range, manageable orders, and someone who can regularly handle listings, customer messages, stock and basic content. Add software for analytics or repetitive admin as needed.[6][10]
+- **Use AI and automation as support, not as the accountable operator.** They can help with drafting content, organising creator outreach, summarising performance and routine checks; a person should still approve pricing, ad spend, product claims, creator choices and anything affecting customers or account health. Tools can reduce busywork, but they don’t provide ownership or judgment.[2][5][8]
+- **Consider an agency** if you lack an experienced owner, need to launch or scale quickly, or can’t consistently manage creators, samples, content, ads and shop health. Those tasks take ongoing coordination, not just software access.[2][8][10]
+- **Consider a hybrid** once you have traction: keep brand, margins, stock and approvals in-house, and outsource a defined bottleneck such as creator operations or live selling.[9]
+
+Before hiring, ask for a clear scope, named day-to-day operators, measurable targets, and confirmation that your business retains access to its shop account, data and creator records. Treat agency and AI-provider claims about savings or “full automation” as sales claims until you verify them against a small pilot.
+
+**Bottom line:** if you can assign a capable person to own the shop, start lean with AI-assisted workflows. If nobody can own it week to week, an agency—or a carefully scoped hybrid—is safer than expecting AI to run it unsupervised.
