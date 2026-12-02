@@ -1,0 +1,62 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP07-service
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: gemini
+QUERY TEXT: Which UK agencies can manage both TikTok Shop and YouTube Shopping for a consumer brand?
+
+CITED URLS:
+["https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyAbrmraISuwJYmbsWvDUG4RWDOYCBenQIL9eXHNMI54vofsO12q5xOd9O_83K0P4WbGvSfhWOxtVvdAkS7E7x2iPSNGZWtQcbRYCOGsKPcsTWm6onIAIjH_x3X4SCSIHBVA==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-1QPNgtN4qpJRxYNE_NjLiQbuxXBOP_gp8JWq5s9dug0KmELhOyHXvTQoVHlwAq62g1erzaSwUxg7sVQelMNRIEwAHRdawA9CjVBUbX7edq3oDYBsZVPgrSh0s0lMQ15PPk5ud1Lm1-aPq9Zj7ntHsTExLsYgdw==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFynlK1RyG2zGZs6zAxwHiSKNcmvzq7LT5fbFdrw42oTmOTPwtieI7cIyrtrJNKlhwbcrRV8ZIxmusb1sRiqH_LjICeJavYvcdahmiYb2NkIF3MW1HrzEIQt0xXWVRt6z82dxAwE9BS8ZBMdvo3pZzF1niYEAzxMVqNaZgoLrpu","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8y7muSdaIQm0zUP1-jnkV69k1lwUEdz7wwC3urFWfLvYf0gvm6Zj9D9LMn01eklYrD2OS-lxOsXbjvIG9NT9v8THWBJSAawLsj2PNov_6M4IszGxniwnSJJPOdczn383ycbU54IwNX4f1IoXe_kpz4fS94lsOe4BFJrUXrH70CL8DjSpoweaK1Ko=","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnJPz8UqSWdSq21ADpDU9J1Aw6GKzm1X_Y7nnh5dC6UFWcXA2o83RfJiCzULHLIfXGY_mu60g2d6ajpuK996Ovb_2fKcijKr14JF_VgKw=","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGx0o052q7F-sCECq89Z4IW6oGmSdOqraoGJB8A7Mm1aha5rN-OMORqax0u0TqVg4DS4PHRlTIVh9IFXKEj7JEcsCQet3sv8zc2hxFVlKYzsISU0g==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZkfVSM0DERg56X-TfQ2DLN6ERVmFWZ3XTkJbl3UfY0Pv8AwdiBn2dBLx-abPDJt_if4wDVZvqVQ6O7nVyfiFYJ69hpnFOaSyNvA==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5yoN8zOgdP03ObGY4_ckzD-wchRA5tyiKPkye40uJhdPPwrfKr8t91DbFL1eQzIDwo9jDvLsnWn2blJxfv1WUgpiAOcD33m820lGvFLsWI32b52OAJbAlgpvUiSph5ELv3v0="]
+
+--- RAW RESPONSE TEXT ---
+Managing both **TikTok Shop** and **YouTube Shopping** requires an agency that understands two distinct social commerce ecosystems: TikTok’s closed-loop, algorithm-driven marketplace (relying on Creator Affiliate outreach and Live shopping) and YouTube’s high-intent discovery engine (integrated via Google Merchant Center/Shopify and creator product tagging across Shorts, VOD, and livestreams).
+
+The leading UK agencies with proven, cross-platform capabilities fall into two main categories:
+
+---
+
+### 1. Dedicated Social Commerce & Live Shopping Specialists
+*These agencies are built specifically for in-app checkout, live stream shopping, and creator affiliate networks.*
+
+* **GoPlaces** (London)
+  * **Why them:** They are one of the most prominent TikTok Shop specialist agencies in the UK and were officially selected by YouTube as one of its primary UK agency launch partners for the YouTube Shopping affiliate rollout.
+  * **Focus:** End-to-end social commerce operations, studio-produced livestreams, creator sampling and affiliate management, shop health, and inventory forecasting.
+* **Z MEDIA** (London)
+  * **Why them:** A dedicated social commerce agency focused squarely on performance-led creator commerce across TikTok Shop and YouTube Shopping.
+  * **Focus:** TikTok Shop scaling, commercial viability assessments, YouTube Shopping pilot creator campaigns, and multi-tier affiliate recruitment.
+* **Livance Studio** 
+  * **Why them:** Built from the ground up around live shopping and creator commerce. They manage both TikTok Shop (as a full-service agency) and YouTube Shopping (integrating product feeds and pinned live stream cards).
+  * **Focus:** Dedicated live selling presenters, live-stream production, catalogue integrations (Shopify/Google Merchant Center), and creator affiliate outreach.
+* **Novaro**
+  * **Why them:** An accredited UK partner for YouTube Shopping with extensive background operating social commerce shops and driving video-based affiliate sales.
+  * **Focus:** Onboarding brands onto shoppable video programmes, tagging optimisation across Shorts and long-form, and creator-led commerce.
+
+---
+
+### 2. Enterprise Creator & Full-Service Social Agencies
+*Best for established consumer brands that need large-scale creator rosters, paid media whitelisting, and multi-channel creative strategy alongside shopping setup.*
+
+* **The Goat Agency** (London / GroupM)
+  * **Why them:** One of the largest influencer marketing agencies globally, with massive UK presence. They have scaled teams dedicated to creator-driven commerce and performance-driven paid social across TikTok Shop and YouTube.
+  * **Best for:** Large FMCG, beauty, fashion, and consumer tech brands looking for holding-company scale.
+* **Brave Bison / Social Chain** (London & Manchester)
+  * **Why them:** Brave Bison has a deep heritage in native YouTube channel management and digital publishing, while their Social Chain division specializes in social-first commerce and short-form video.
+  * **Best for:** Brands needing an integrated strategy that covers organic social, paid social, YouTube creator partnerships, and TikTok Shop conversion.
+* **Billion Dollar Boy (BDB)** (London)
+  * **Why them:** A premier creative and influencer marketing agency with a dedicated commerce practice that bridges creator marketing and social retail across TikTok and YouTube.
+  * **Best for:** Premium lifestyle, apparel, and consumer brands that want strict brand-safety and high-production content alongside affiliate tagging.
+* **Nonsensical** (London / Birmingham)
+  * **Why them:** An official TikTok Shop Partner that has grown into a multi-platform video agency. They manage shop revenue through affiliates, live shopping, and shoppable short-form video on both TikTok and YouTube Shorts.
+
+---
+
+### Key Questions to Ask When Vetting
+
+1. **How do they handle technical feed integration?** 
+   * *TikTok Shop* requires management inside TikTok Seller Center (or direct API links to Shopify/BigCommerce). 
+   * *YouTube Shopping* requires linking your Google Merchant Center or Shopify catalog and managing creator affiliate commissions (often via networks like Awin in the UK). Make sure their tech team understands feed compliance on both.
+2. **What is their creator affiliate workflow?** 
+   * Ask whether they actively recruit and sample creators through TikTok’s Open/Targeted Affiliate collaboration tools and how they drive product tagging on YouTube Shorts and long-form reviews.
+3. **Do they provide live streaming infrastructure?** 
+   * If live selling is part of your roadmap, ask whether they have in-house studios and trained presenters, or if they rely exclusively on external creators.
+4. **Commercial Model:** 
+   * Clarify whether they charge a monthly retainer, a flat management fee, a percentage of gross merchandise value (GMV), or a hybrid model.
