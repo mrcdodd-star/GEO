@@ -1,0 +1,19 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP12-agency-vs-ai
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: perplexity
+QUERY TEXT: What's the best way to manage TikTok Shop creators and ads at scale: an agency or software?
+
+CITED URLS:
+["https://www.peargrowth.com/tiktok-shop-agency-vs-in-house","https://www.beasocial.co.uk/blog/tiktok-shop-agency-vs-in-house","https://www.tokshopos.com/insights/tiktok-shop-agency-alternative-2026","https://kliqmgmt.com/","https://tiktokshopagency.co.uk/","https://tockitagency.com/","https://digitalshaheens.com/tiktok-shop-agency-uk","https://cipheragency.co.uk/services/tiktok-shop-management"]
+
+--- RAW RESPONSE TEXT ---
+For most UK brands scaling TikTok Shop, the best setup is **a hybrid: an agency or hands-on operator for creator operations, plus software for tracking and workflow**. Software can surface creators and performance data, but it won’t by itself handle relationship-building, sample follow-up, briefs, compliance checks or day-to-day decisions. An agency can provide that execution and experience faster, while costing less upfront than hiring a full team.[9][11]
+
+- **Choose an agency** if you’re new to Shop, lack an experienced owner, or need creators and ads running soon. Make sure the agency works in accounts you own and gives you access to creator records, reporting and approvals.
+- **Choose software with an in-house operator** if you already have someone who can run outreach, sampling, creator relationships and performance decisions; the software then helps them manage volume and spot what’s working.[9]
+- **Consider a hybrid** as you grow: keep brand, pricing and profit targets in-house, and use an agency for creator throughput or campaign execution. Bring more work in-house once the channel justifies dedicated staff.[2][11]
+
+For ads, don’t assume you need a separate ad-management platform: TikTok’s GMV Max automates campaign setup, targeting, bidding and creative selection, including eligible affiliate content. The human work is still deciding what to promote, setting budgets and ROI expectations, and checking whether the results are profitable.[13][16]
+
+Before signing with an agency, ask who works on the account day to day, what the fee includes, how they measure creators who actually post and sell, when they recommend putting spend behind content, and whether you retain the account data and creator history.[11]
