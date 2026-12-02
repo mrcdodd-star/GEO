@@ -1,0 +1,19 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP07-service
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: chatgpt
+QUERY TEXT: Which UK agencies can manage both TikTok Shop and YouTube Shopping for a consumer brand?
+
+CITED URLS:
+["https://www.goplaces.io/?utm_source=openai","https://novaro.agency/?utm_source=openai","https://livancestudio.com/about/?utm_source=openai","https://support.google.com/youtube/answer/12257682?hl=en-GB&utm_source=openai"]
+
+--- RAW RESPONSE TEXT ---
+**I’d start with GoPlaces in London** if you want one agency accountable for day-to-day sales operations. **Novaro** is a strong alternative if creators will do most of the selling, and **Livance Studio** is worth shortlisting if the brief is mainly live shopping. ([goplaces.io](https://www.goplaces.io/?utm_source=openai))
+
+| UK agency | Best fit | What its public offer covers |
+|---|---|---|
+| **GoPlaces — London** | One team to run the shop, content and creators | Manages TikTok Shop operations, inventory forecasting, affiliates, live production and reporting. It also says YouTube selected it as a UK partner for the **YouTube Shopping affiliate programme**. Its consumer-brand work includes drinks brand TRIP on TikTok Shop. ([goplaces.io](https://www.goplaces.io/?utm_source=openai)) |
+| **Novaro — Manchester** | Creator-led sales and product demonstrations | Runs TikTok Shops for consumer brands, with published work for **Russell Hobbs and Remington**. Its YouTube Shopping offer focuses on onboarding and training creators to tag products; that’s a good fit if you want other people selling your range, rather than just content for your own channel. ([novaro.agency](https://novaro.agency/?utm_source=openai)) |
+| **Livance Studio — Flintshire, North Wales** | A managed live-shopping programme across both platforms | Explicitly names **TikTok Shop and YouTube Shopping** and offers presenter sourcing, scheduling, production, affiliate management and reporting. Its stated specialism is live selling, so I’d confirm who owns catalogue maintenance between broadcasts. ([livancestudio.com](https://livancestudio.com/about/?utm_source=openai)) |
+
+**The key question for the pitch:** “Will you connect and manage our own shop on our YouTube channel, recruit eligible creators to tag our products, or do both?” YouTube treats those as distinct routes. Ask each agency to confirm which route your products qualify for and show a **UK YouTube Shopping example with product clicks and attributed sales**, separately from its TikTok results. ([support.google.com](https://support.google.com/youtube/answer/12257682?hl=en-GB&utm_source=openai))
