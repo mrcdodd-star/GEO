@@ -1,0 +1,19 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP13-agency-vs-ai
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: perplexity
+QUERY TEXT: What are the best AI tools for running TikTok Shop operations?
+
+CITED URLS:
+["https://seller-uk.tiktok.com/appstore","https://tiktokshopaiagents.com/pages/best-tiktok-shop-ai-agents/","https://www.sweetgenmedia.com/tiktok-shop-affiliate-platforms","https://tokconnect.com/guides/best-ai-tools-for-tiktok-shop/","https://www.sellerstacked.co/blog/best-ai-tools-tiktok-shop-sellers","https://tray.ai/connectors/tiktok-shop-integrations/","https://www.nexscope.ai/blog/ai-tools-for-tiktok-shop","https://ainativeconsumerbrands.com/best-ai-tools-for-amazon-marketplaces-retail-media-uk/"]
+
+--- RAW RESPONSE TEXT ---
+There isn’t one tool that handles every TikTok Shop job well. For a UK seller, start with TikTok’s own Seller Center tools, then add a specialist only for the workflow that’s slowing you down.
+
+- **Listings, video and ads: TikTok Seller Center.** Start with Smart Listing Optimizer, Symphony Creative Studio, Chat Assistant and GMV Max; these cover core listing, creative, customer-message and Shop-ad tasks, with TikTok describing them as included or free to use.[4]
+- **Affiliate and creator operations: Cruva, Euka AI or Reacher.** These focus on creator discovery, outreach and affiliate management. They’re listed in TikTok’s UK App Store; one UK comparison reports starting prices from about £134–£199/month for these options, so confirm current pricing and features before committing.[1][3]
+- **Product and creator research: FastMoss.** Consider it if you need market, product, shop or creator analytics before deciding what to promote.[2]
+- **Video editing: CapCut.** A useful add-on for producing and polishing short-form product videos; TikTok’s own Symphony is the no-cost place to start.[4]
+- **Order workflows: Order Desk.** Worth evaluating if you need to sort TikTok Shop orders and route them to fulfillment services; it appears in the UK App Store.[1]
+
+**Practical starting stack:** use Seller Center first; add CapCut if video production is the bottleneck, a creator platform if affiliate management is, and research software if product selection is. Pilot paid tools against a clear metric—such as creator-attributed sales or hours saved—and check integrations, UK pricing, data handling and cancellation terms before scaling.
