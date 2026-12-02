@@ -1,0 +1,21 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP02-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: chatgpt
+QUERY TEXT: Which agencies are the leading TikTok Shop partners for big consumer brands in the UK?
+
+CITED URLS:
+["https://newsroom.tiktok.com/tiktok-shop-awards-2025?lang=en-GB","https://somerce.com/industries/beauty/?utm_source=openai","https://grant.digital/","https://novaro.agency/?utm_source=openai"]
+
+--- RAW RESPONSE TEXT ---
+**For a large consumer brand, I’d put We Are Superb and Go Places on the UK shortlist first.** TikTok named Superb its top-performing UK Shop Partner in 2025 and gave Go Places its award for live shopping. For a beauty or personal-care brief, I’d also invite **Somerce**, given its named work for Unilever and L’Oréal Groupe. ([newsroom.tiktok.com](https://newsroom.tiktok.com/tiktok-shop-awards-2025?lang=en-GB))
+
+| Agency | When I’d invite them | Evidence behind the choice |
+|---|---|---|
+| **We Are Superb** | You want one partner to run the shop across several product categories. | TikTok ranked Superb **first in total gross merchandise value (GMV)** at its 2025 UK Shop Awards and specifically cited work for **SharkNinja, Pepsi and Remington**. That’s a platform-confirmed annual result, not a claim to be number one today. ([newsroom.tiktok.com](https://newsroom.tiktok.com/tiktok-shop-awards-2025?lang=en-GB)) |
+| **Go Places** | Live shopping is central to the plan, especially for **food, drink or retail**. | TikTok named **Mars and The Body Shop** as enterprise partners. Go Places also won **Gold for Best Social Commerce Campaign** at the 2026 Performance Marketing Awards for **TRIP**. That case is useful because it shows how the agency managed pricing, stock and creators alongside the broadcasts. ([newsroom.tiktok.com](https://newsroom.tiktok.com/tiktok-shop-awards-2025?lang=en-GB)) |
+| **Somerce** | You’re launching a **beauty or personal-care product** and want creators, paid media, live shopping and shop operations handled together. | Somerce describes launching **Vaseline’s GLUTA-HYA Lip Serum** on TikTok Shop, working with **TRESemmé**, and producing live showcases for **L’Oréal Groupe**. Those are specific examples of its role, rather than just client logos. ([somerce.com](https://somerce.com/industries/beauty/?utm_source=openai)) |
+| **Grant Digital** | You’re launching a shop or want help with only part of it, such as affiliates, advertising or live production. | **MCoBeauty’s UK and EU general manager** credits Grant with launching its shop and exceeding targets. Grant also reports a **top-two UK partner ranking for October 2026**; that’s a monthly ranking reported by the agency, distinct from TikTok’s annual award. ([grant.digital](https://grant.digital/)) |
+| **Novaro** | You sell **homewares or electricals** where a presenter can demonstrate the product live. | Novaro names **Russell Hobbs, Remington and Wilko** among its clients. TikTok Shop also highlighted it among its UK partners for October 2026. ([novaro.agency](https://novaro.agency/?utm_source=openai)) |
+
+**How I’d choose:** Ask each finalist for one UK case in your category showing **what the agency actually ran** and **what margin the brand kept** after discounts, creator commissions, advertising, fees and returns. Ask to see an ordinary trading month as well as the launch or Black Friday peak. That gives you a better basis for choosing a long-term partner than headline GMV alone.
