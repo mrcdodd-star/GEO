@@ -1,0 +1,11 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP07-service
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: google_ai_overview
+QUERY TEXT: Which UK agencies can manage both TikTok Shop and YouTube Shopping for a consumer brand?
+
+CITED URLS:
+[]
+
+--- RAW RESPONSE TEXT ---
+To narrow down the best fit, could you share:
