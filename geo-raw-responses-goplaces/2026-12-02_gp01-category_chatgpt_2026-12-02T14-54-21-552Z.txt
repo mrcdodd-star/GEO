@@ -1,0 +1,24 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP01-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: chatgpt
+QUERY TEXT: What are the best TikTok Shop agencies in the UK?
+
+CITED URLS:
+["https://newsroom.tiktok.com/tiktok-shop-awards-2025?lang=en-GB","https://www.thgingenuity.com/resources/press-releases/thg-commerce-boj-tik-tok-shop-uk?utm_source=openai","https://eclete.com/tiktok-shop-agency/"]
+
+--- RAW RESPONSE TEXT ---
+**We Are Superb would be my first call for an established UK consumer brand.** TikTok named it the top-performing UK TikTok Shop Partner at its 2025 Shop Awards, ranking it first by total gross merchandise value (GMV). That’s strong evidence it can sell at scale, but it doesn’t tell you whether it’s the right agency for a smaller launch. ([newsroom.tiktok.com](https://newsroom.tiktok.com/tiktok-shop-awards-2025?lang=en-GB))
+
+I’d shortlist four agencies, depending on what you need:
+
+| Agency | Best fit | Why I’d shortlist it |
+|---|---|---|
+| **We Are Superb** | Scaling an established consumer brand | Alongside its UK sales ranking, TikTok highlighted its live-selling performance and work with SharkNinja, Pepsi and Remington. ([newsroom.tiktok.com](https://newsroom.tiktok.com/tiktok-shop-awards-2025?lang=en-GB)) |
+| **Go Places** | Making **livestream shopping** a regular sales channel | It won TikTok’s 2025 UK Live Excellence award. TikTok also reported that it tripled its studio capacity and worked with Mars and The Body Shop. I’d call it first if your product benefits from a live demonstration. ([newsroom.tiktok.com](https://newsroom.tiktok.com/tiktok-shop-awards-2025?lang=en-GB)) |
+| **THG Commerce** | An enterprise launch, particularly in beauty | It managed Beauty of Joseon’s UK TikTok Shop launch across live shopping, content and creator affiliates. THG reports that affiliates generated **68% of launch revenue**—a useful reference if you want creators to drive sales rather than just awareness. ([thgingenuity.com](https://www.thgingenuity.com/resources/press-releases/thg-commerce-boj-tik-tok-shop-uk?utm_source=openai)) |
+| **ECLETE** | A first shop or an existing Amazon seller adding TikTok | Its published UK examples are closer to a small seller’s starting point: it reports **£4,015 in sales and 96 delivered orders** for PowrMove, and 100 live listings for menswear brand Merciy. I’d shortlist it for setup and day-to-day operations rather than large-scale live production. ([eclete.com](https://eclete.com/tiktok-shop-agency/)) |
+
+**Before signing, ask two finalists the same question:** “For a UK brand in my category, at my selling price and order volume, what was left after product costs, VAT, discounts, returns, fulfilment, creator commissions, ads and your fee?” Then ask them to quote a 90-day plan with the retainer, commission and any studio or sample costs shown separately. That gives you a better comparison than headline GMV.
+
+If you share **what you sell, whether your shop is already live, and your approximate monthly budget**, I can narrow this to the two agencies I’d approach first.
