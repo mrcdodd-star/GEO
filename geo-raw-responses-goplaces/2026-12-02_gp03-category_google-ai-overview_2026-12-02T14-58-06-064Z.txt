@@ -1,0 +1,14 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP03-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: google_ai_overview
+QUERY TEXT: Who are the best live shopping agencies in London?
+
+CITED URLS:
+["https://www.groovygecko.com/services/live-shoppable/","https://somerce.com/studios/"]
+
+--- RAW RESPONSE TEXT ---
+London is home to several specialized agencies leading the charge in live-stream shopping, interactive commerce, and real-time social selling across platforms like [Highlight start] Amazon Live, TikTok LIVE, YouTube, and site-embedded tools [Highlight end] .
+Top Live Shopping & Live Commerce Agencies in London
+
+If you'd like to narrow this down, let me know:
