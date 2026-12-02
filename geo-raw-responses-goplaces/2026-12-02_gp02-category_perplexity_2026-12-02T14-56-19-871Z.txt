@@ -1,0 +1,23 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP02-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: perplexity
+QUERY TEXT: Which agencies are the leading TikTok Shop partners for big consumer brands in the UK?
+
+CITED URLS:
+["https://ttspartneruk.com/","https://sellonics.co.uk/post/best-tiktok-shop-agencies-uk/","https://socialtale.co/blog/best-tiktok-shop-agencies-uk","https://somerce.com/blog/best-tiktok-shop-agencies-uk/","https://thebrandbuddies.co/blog/best-tiktok-shop-agencies-uk/","https://thesocialshepherd.com/blog/top-tiktok-shop-agencies-uk","https://kliqmgmt.com/articles/best-tiktok-shop-agencies-uk","https://www.thrivecreators.co/best-tiktok-shop-agencies"]
+
+--- RAW RESPONSE TEXT ---
+For large UK consumer brands, the strongest starting shortlist is **Go Places, Somerce, Unsociable, Rex Brown, Cipher Agency, Nonsensical and Onyx Commerce**. They appear as TikTok Shop UK **Elite TSPs**—a designation for partners selected for merchant-service capability, investment and seller-growth performance—and their listed clients include major names such as SharkNinja, PepsiCo, L’Oréal, Maybelline, NIVEA, Crocs and MAC Cosmetics.[1]
+
+- **Go Places** — Enterprise-oriented, with FMCG and beauty experience; listed clients include SharkNinja, Sensodyne, TRIP and SodaStream.[1]
+- **Somerce** — Full-channel shop management, affiliates, paid media and LIVE; listed clients include GHD Hair, Victoria’s Secret and Coca-Cola, and the agency says it works with L’Oréal and Unilever brands.[1]
+- **Rex Brown** — A fit to explore for global key accounts and brands wanting end-to-end operations; listed clients include L’Oréal Paris, Maybelline, NIVEA, Philips and JBL.[1]
+- **Unsociable** — Beauty and home/living expertise; listed clients include Revolution Beauty, Tefal and The Inkey List.[1]
+- **Cipher Agency** — Beauty, electronics and home experience; listed clients include Mylee, C4 Energy and Harringtons.[1]
+- **Nonsensical** — Full-shop management, affiliate marketing and LIVE; listed clients include MAC Cosmetics, VAX and Cuisinart.[1]
+- **Onyx Commerce** — Enterprise and international social-commerce operations; listed clients include Crocs, Michael Kors and The Ordinary.[1]
+
+Also consider **Novaro Social Commerce** for electronics/home and **Flywheel Digital** for enterprise beauty and fashion; the directory lists brands including Remington, Russell Hobbs, e.l.f. Cosmetics and Levi’s.[1]
+
+Treat this as a shortlist, not a definitive league table: agency directories and rankings can be self-reported, and “leading” depends on whether you need day-to-day shop operations, creator affiliates, livestreaming, paid media, or fulfilment. Ask each agency for recent UK case studies in your category, named account-team experience, references, and a clear breakdown of who owns the commercial results. A separate 2027 comparison also names THG Commerce and Dentsu UK among options for enterprise brands, particularly when fulfilment or a larger media-agency setup matters.[2]
