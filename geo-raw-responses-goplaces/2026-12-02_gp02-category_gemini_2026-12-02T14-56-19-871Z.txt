@@ -1,0 +1,55 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP02-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: gemini
+QUERY TEXT: Which agencies are the leading TikTok Shop partners for big consumer brands in the UK?
+
+CITED URLS:
+["https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB3HAKFx-M2pk72wLDEnwODdMlDtJKiDpXO2D4y2Bbme_fg44z9VnVtbJbtKX6Y_dHZ48yKt9tmttGoYcQNQ8IpBWJFWrMyH5Q8w==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiAPOg05HtXwJFgGQ2ypLFvN6I-bLcvEEZxoh48GftBnaBaW9jNJj9mZveEAw8cduQzgNHjZuBkq4d5Z0G3NKLWfSHcRWWu8scqSId2g_lRC_oYz29hjfoIpr_R4hGVAYdZiPGF29P0yPt","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFELig43RjAbX7HaYCTH19omLy6UTvAyyes-WpRWR5cb_s3r-wvgnBT4QeRswBle7WQupPdfglYBhdk_jN7MjuVUrfNi2yjwd_JGI_cYiML0PQRNNuLoPwXs5jfJYE1V7Yqu5o-4H6kn7BapKW5CzuphMzayDoRkNUS","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFz_hpe7eJLY4u-vxJnw73o7Ebck7JSnfxHoRQX0vwX30sqdq9so-TaSbv9u1usVXoGkVfNMtMuUnQrKV_01mw4cHE8ipcwIiKBHLsFZQ1N8pDfB7haSDNjFiTPWpBpsE89ZO2KFX140DJYyrLDziFdxZLzpf0Ua1z5C9PVj-QJ","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfmKCGAVEa0bdBrzcmy8agbawjUYRmrQI-cJbU5OTtgE__6ovXhIYxUD_8uavP8kogUOck-ucrB8b4F9V_1NWrUGBXXu-N_QRTQVyktciuk330Z5Naui9MwmtIr-r-GopjlAohsQc2tdHzXFHA","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfoIF2n1-D4eO-C9K1Pt5J0AjDpvGKfJWiF4Ol8kVhhvAsK-ZM8TrTsih8JO41jq3JfSRSNt6bNvTGeYdIMarrhwXyEvw85KnSf1cNHcuYWDabd6GFJ1BNDZqJGK4kqssk6NsLuQofkC8Hryh9v195ylkpiXopzA==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3bdP3gr1FZZjEiAm2JfRC_GgN-FKlsff9RKqe1XYGBuj0InMYuUo4J-2QucVB4aDcNnitxiVkeHB5GIwHYxlZjOi9JGiFMZWuZja-1UzXmLbxyRmLuoQ7YIhZE6alIM_t_lvaH-HX6FBG","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFxxf6csWsAxWJ7UEXi0TeOc74DkNMOi7WImOABYJijk71pDLorqTrFyvihsJVhGOQJf3PvZl_PRj7OX4lrKM1xiJiDUvcMIx6H2zKhgXGUaqA26y4DoC6FCjiHlD_vXM4e0qxtxd77zDeazwHrEZTuG99lLQTHHNzeIlUxABIUMUyMVliAvxqgw6yaD-JQH-l8-7vICVgpKKMd9RQc7YMlw=="]
+
+--- RAW RESPONSE TEXT ---
+For large consumer brands and enterprise CPG/retailers in the UK, scaling on TikTok Shop is fundamentally different from a typical dropshipper or single-product DTC setup. Big brands require **enterprise-grade brand safety, inventory and catalog integration, strict affiliate compliance, and broadcast-quality live streaming.**
+
+In the UK, several leading **TikTok Shop Partners (TSPs)** and specialized agencies manage large-scale accounts, along with major creative networks tailored to corporate consumer brands:
+
+---
+
+### 1. Enterprise Specialists & Certified TSPs
+
+* **Somerce**  
+  * **Best for:** Blue-chip consumer brands and high-impact live shopping.
+  * **Profile:** A major certified TikTok Shop Partner operating in the UK and US, trusted by enterprise clients including **L'Oréal Groupe, Unilever, and The Coca-Cola Company**. They specialize in running large-scale affiliate networks alongside high-production, multi-hour shopping livestreams (including record-breaking UK brand launch LIVEs).
+* **Superb**  
+  * **Best for:** Broadcast-standard LIVE shopping and end-to-end shop operations.
+  * **Profile:** Named a **Top Performing TikTok Shop Partner** at the TikTok Partner Awards, Superb is one of the UK’s premier live-commerce agencies. They have proprietary studio infrastructure and professional in-house presenters, running thousands of live-selling hours alongside full catalog management, GMV Max ad strategy, and performance reporting.
+* **Pattern**  
+  * **Best for:** Enterprise brands integrating TikTok Shop with broader omnichannel and marketplace fulfillment.
+  * **Profile:** Recognized as a global strategic marketplace accelerator and official TikTok Shop Partner, Pattern is ideal for multinational brands that need TikTok Shop treated with the operational rigor of Amazon or direct retail. They handle Seller Center operations, inventory modeling, MoR (Merchant of Record) logistics, and retail media.
+* **Social Tale**  
+  * **Best for:** Massive creator affiliate funnels (TAP) and structured brand-safe seeding.
+  * **Profile:** Holding dual accreditation as an official **TSP (TikTok Shop Partner)** and **TAP (TikTok Affiliate Partner)**, Social Tale specializes in mobilizing thousands of creators while filtering for compliance, conversion, and repeat-posting rates. They are known for scaling large beauty and FMCG portfolios on TikTok Shop UK.
+* **Nonsensical**  
+  * **Best for:** TikTok-native content strategy, shoppable video, and data benchmarking.
+  * **Profile:** A dedicated UK-native TikTok agency that produces widely referenced quarterly UK TikTok Shop market intelligence. They focus heavily on high-converting short-form shoppable videos, managing creator rosters, and handling multi-territory TikTok Shop rollouts (UK, EU, and US).
+* **The Social Shepherd**  
+  * **Best for:** Established consumer brands wanting creative-led paid performance + Shop.
+  * **Profile:** A social-first agency based in the UK and US with strong FMCG and retail chops. They bridge the gap between creative storytelling, paid Spark Ads/GMV Max, and day-to-day TikTok Shop affiliate strategy for household consumer brands.
+
+---
+
+### 2. Global Holding Company & Large Influencer Networks
+
+If your brand sits inside a multinational group (like Nestlé, Unilever, or Diageo), traditional media agencies and enterprise creator shops often execute the creator and brand-activation layer of TikTok Shop:
+
+* **The Goat Agency (GroupM / WPP):** Deeply embedded with large FMCG giants (Unilever, Calvin Klein, L'Oréal), running performance-driven creator campaigns and affiliate commerce programs.
+* **Billion Dollar Boy / Influencer:** Premium influencer agencies that integrate TikTok Shop Creator Affiliate programs with tier-one macro and celebrity talent.
+
+---
+
+### How to Choose Among Them
+
+When vetting an agency for a major consumer brand in the UK, prioritize how they handle these three pillars:
+
+1. **TSP vs. TAP Capabilities:** Does the agency just manage creator outreach (**TAP**), or do they possess the operational clearance to manage your **Seller Center**, catalog inventory, promotions, and logistics (**TSP**)?
+2. **Affiliate Vetting & Governance:** For a big brand, unvetted affiliate creators making unsubstantiated claims (especially in cosmetics, health, and food) can trigger CAP Code/ASA violations. Ensure the agency has automated compliance checks and strict sampling workflows.
+3. **LIVE Studio Infrastructure:** If live shopping is central to your strategy, ask to visit their studio setups. Agencies like **Superb** or **Somerce** run purpose-built production sets with professional hosts, which is essential to avoid the "cheap/flea-market" aesthetic that often deters enterprise brands.
