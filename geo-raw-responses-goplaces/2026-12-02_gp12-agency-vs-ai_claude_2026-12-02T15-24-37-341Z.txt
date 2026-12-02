@@ -1,0 +1,78 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP12-agency-vs-ai
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: claude
+QUERY TEXT: What's the best way to manage TikTok Shop creators and ads at scale: an agency or software?
+
+CITED URLS:
+["https://www.hubfluence.io/blog/tiktok-shop-creator-management-software","https://ambassadorflow.com/tiktok-shop-affiliate-software","https://www.hubfluence.io/","https://cruva.com/","https://www.brandgrowthiq.com/blog/tiktok-shop-agency/","https://socialtale.co/blog/best-tiktok-shop-agencies","https://aether-agency.co.uk/insights/tiktok-shop-agency-uk","https://volyat.com/knowledge-hub/tiktok-shop-agency-vs-freelancer-vs-in-house/"]
+
+--- RAW RESPONSE TEXT ---
+**Short answer:** for most UK brands it's a hybrid. Use software for the creator workflow, which is repetitive and high-volume. Use an agency, or one strong in-house owner, for the judgement-heavy parts: offer, content, ad strategy and shop health. Which one leads depends mainly on your GMV and on whether you can hire someone who has run a shop.
+
+Almost everything I found was written by agencies or software vendors, so each source favours its own category. Treat the claims below as directional.
+
+**What software does well**
+- It covers the repetitive workflow. 
+Creator management software finds creators in your category, contacts them, handles samples and attributes the GMV each creator drives.
+
+- TikTok's native Affiliate Center is a free starting point. 
+It offers open and targeted collaborations, creator search, sample management and a basic dashboard.
+ Third-party tools add automation and better reporting on top.
+- Several tools are built for this. Reacher, Hubfluence, Cruva, Euka and Trendio are examples. 
+Hubfluence, for instance, claims a 4M+ creator database and up to 10,000 DMs a day, with plans from $149 a month.
+ 
+Reacher also lists GMV Max ad automation.
+
+- Cruva has a UK example on its site: 
+Laka built a UK creator network from zero by automating collab invites and DMs.
+ That is a vendor case study.
+- Software doesn't fix weak offers, listings or content. It also needs someone to own it.
+
+**What agencies do well**
+- They give you speed and expertise straight away. 
+An agency makes sense when you need creator relationships immediately and can't wait 6–12 months to build them.
+
+- They bring a wider remit. 
+A full-service agency covers shop setup, listings, compliance, ads, content and reporting, with affiliate management as one part.
+
+- They are expensive. 
+Typical structures are $3K–15K monthly retainers, often with a 5–15% GMV performance component.
+ Another source puts 
+performance-based deals at 10–20% of attributed revenue.
+
+- Hiring in-house is hard. One founder said 
+there's no large pool of TikTok Shop managers to hire from.
+
+
+**Rough decision guide**
+- **Early stage or testing the channel:** start with an agency, or with the free Affiliate Center plus one capable person. 
+Most brands prove the channel with an agency first, then bring parts in-house at scale.
+
+- **Scaling, with a dedicated owner:** run it in-house with software. 
+One agency's estimate puts the crossover where in-house beats agency economics at around $500K+ monthly GMV.
+ That agency has an interest in the answer, so check the figure against your own margins.
+- **Strong shop operations but weak creator capacity:** consider a campaign-only affiliate partner. 
+Brands with strong in-house shop operations can hire a campaign-only partner. Most brands get more from affiliate management run inside full shop management.
+
+- **Retention matters more than recruitment.** 
+Roughly a hundred creators typically drive half a shop's affiliate revenue.
+ Whichever route you choose, check it has a system for keeping proven posters posting.
+
+**If you hire a UK agency**
+- Ask who owns the shop and the data. 
+If the agency registers the shop under its own company, you lose the channel when you leave.
+
+- Check any partner claim against TikTok's directory. 
+TAP (TikTok Affiliate Partner) covers affiliate campaigns, while TSP (TikTok Shop Partner) covers shop operations.
+ 
+Certification shows the agency completed TikTok's training, but it doesn't guarantee category experience or fair terms.
+
+- Be sceptical of guaranteed results. 
+Nobody controls TikTok's algorithm or your conversion rate, so a guarantee usually means heavy discounting or a number nobody will be held to.
+
+- Confirm UK compliance. 
+A UK shop needs a UK business, a UK-resident representative, UK stock and UK returns.
+
+
+If you tell me your monthly GMV, category, team size and whether you already have a shop live, I can give a more specific recommendation.
