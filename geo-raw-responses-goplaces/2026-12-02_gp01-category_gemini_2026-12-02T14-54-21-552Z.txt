@@ -1,0 +1,91 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP01-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: gemini
+QUERY TEXT: What are the best TikTok Shop agencies in the UK?
+
+CITED URLS:
+["https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6vayLPnLVio4UCg13NmOIa2uNZxAopN6xK-9gur91EJ2_yLeDvZ5c4N9b6pix8KZBa2oyae8b5dEmEmIfBegkw9F3Br6Ott37_nELGqdyBX14BGRPmPpQ9CUvd6V5V7IpMmcAfJL8GErB","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmL3RiRP4xMU6tU5dSribzBn5Vhb0FfXevfqMTL0nsmCTyFABdj144ATOkvcoYl6BLoYiuyqjw3eluli1EGOoaNAOLJmn3_8TKXaxn6661vuTaL5aSxSqA7pe94WoFQre3PFHA7D7CbOmuNrj_w_CwewXAeFY-0KOExmHL8GG5","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHL1MLPko58qB0gYjEt3N4tT5iWyTGE_ohaYftQN_tC05Q0O8Oyur4qWYopq1Z859QkXv94dzAMs9RYcQVZpWq8NzwzUwaHa2CY6CtM9FI=","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgn-FDjDzTcusttpFCpOwu_OWa0LrSE3FaMr6rCiRloqdvoY8oWYM_3PuBeJnVGlsrn9zEDQi43yFMYLs-J8qE9uXpMlmlkbgjf6_m0YgqIw6IDfe17QlONZoIp4V9GE0R-Ho=","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiPxFWGzmhJlyDhyPJYDzvVLFjtHzzuO0ICPus43mgFtVrvZ-avS_CPNxqtgCN5rcJqrSaYK_1unk72wSgQzbxcF1NNdEx3mZQ0u9lko2-eIkeUl45fPJFbyPG6J869YQn6_iKOS6fZ3uzQ7M8s96f","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMYOG5S0iUZT32X5x_ECZsFybJFlwtWzQm4wZpTlQDaduMVn7y00ajEj5vHxvXOdjUgw4c1h1T9bCDjSsIPd8qj7yJjG496i4Hq6wLHaYe9CDjw7i9lo6_uuOQdl6Pdzg48AWgtp2e7Mwr","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgWvZQNAnufkTFfTFTtmEjLWDXSudP_crFr8pCxycJCVGf1zm2ODCnIGxQ9nX97bv_ZxpznsosCIa7_72FIcgqeW33oCJ4kDpIetdrMFjWTcK4glDAbnVDr_kJig==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHklNFs3RQOK1sjtqpydNsCvsfByVfThnmr1EXXsz-ZIABFTFYp3aE9H9F193x906SQRZbh157jr_qguJVOg4l8t6LK9y-MXt_WpdCCaRf_ErZt5DCRUqd64cNKZz6XIZDtYcBTR4fbbsC47S3YzVNHuQtXnuzbCudxnmPb6z2p1CZmNEfYi329UTC1nyrDjgv4wJ-Dam2zcF_i3kEwojDr5R2j9MrZhqsTuN2VSUtnBz7q1dXadN4k6KpH8wRYF-Y="]
+
+--- RAW RESPONSE TEXT ---
+Choosing the best TikTok Shop agency in the UK depends on whether you need **dedicated livestream production**, **large-scale creator affiliate recruitment**, or **performance media (Shop Ads / GMV Max)**. 
+
+The most reputable and award-winning TikTok Shop Partner (TSP) agencies in the UK include:
+
+---
+
+### 1. **Superb (We Are Superb)**
+* **Best for:** Live Commerce and End-to-End E-Commerce Scaling
+* **Locations:** London / Nottingham
+* **Overview:** Superb is widely recognized as one of the leading TikTok Shop agencies in the country, having been named the **UK’s #1 TikTok Shop Partner** at the official TikTok Partner Awards. 
+* **Strengths:** 
+  * Massive focus on **TikTok LIVE selling**, with purpose-built studios and trained, professional presenters.
+  * Deep technical e-commerce background (integrations with Shopify Plus, ERPs, and inventory feeds).
+  * Comprehensive management covering catalogue listing, daily shop operations, creator affiliates, and TikTok paid ads.
+
+---
+
+### 2. **Nonsensical**
+* **Best for:** Creator Affiliates, Cold-Starts, and Organic Social Virality
+* **Locations:** Birmingham & London
+* **Overview:** An official TikTok Shop Partner agency with a native, platform-first approach. Nonsensical specialises in taking brands from zero presence to consistent GMV through creator partnerships and creative testing.
+* **Strengths:**
+  * Massive outbound creator outreach and active network (having managed tens of thousands of creators and affiliate product samples).
+  * Category intelligence reporting to help brands see what competitors and top creators are actively selling.
+  * Complete full-funnel coverage: shop setup, native shoppable short-form videos, LIVE production, and GMV Max ad management.
+
+---
+
+### 3. **The Social Shepherd**
+* **Best for:** Fast-Growing DTC Brands & Performance-Led Social Commerce
+* **Locations:** Bath & London
+* **Overview:** A leading UK social-first performance agency that has built out a dedicated social commerce and TikTok Shop division led by former TikTok Shop insiders.
+* **Strengths:**
+  * Performance marketing integration: They excel at combining UGC, creator content, and TikTok paid media (Spark Ads, Product Shopping Ads, GMV Max campaigns).
+  * High-retention video production specifically tailored to stop the scroll and drive checkouts.
+  * Excellent fit for venture-backed and mid-to-large DTC brands already selling successfully on Shopify.
+
+---
+
+### 4. **Somerce**
+* **Best for:** Multi-Territory Growth (UK, US, & EU)
+* **Locations:** London & Manchester (with US footprint)
+* **Overview:** A specialised social commerce agency dedicated entirely to TikTok Shop. If you are a UK brand aiming to launch simultaneously or expand into the US TikTok Shop market, Somerce is built around cross-border infrastructure.
+* **Strengths:**
+  * Full-stack operational management: listing optimisation, compliance, and fulfillment monitoring.
+  * In-house TikTok LIVE hosts and scheduled broadcast calendars.
+  * Performance scaling via creator affiliate seeding and paid ad spend.
+
+---
+
+### 5. **Avasam (TikTok Shop Division)**
+* **Best for:** FMCG, Beauty, Fashion, and Marketplace Infrastructure
+* **Locations:** London
+* **Overview:** An accredited TikTok Shop Partner focusing heavily on the operational, logistics, and retail supply chain side of social selling. 
+* **Strengths:**
+  * On-site studios in London for live selling sessions led by dedicated sales presenters.
+  * Strong roots in multi-channel integration, catalogue listing synchronisation, and fulfilment mechanics.
+  * Ideal for consumer goods and retail brands that need heavy operational support rather than just purely creative advice.
+
+---
+
+### 6. **The Goat Agency (GroupM / WPP) & Brainlabs**
+* **Best for:** Enterprise, Global, and High-Budget Brands
+* **Locations:** London
+* **Overview:** For large multinational brands looking for massive enterprise budgets, large-scale influencer campaigns, and multi-market scale, Goat and Brainlabs (which acquired Fanbytes) are tier-one media networks with deep relationships at TikTok.
+* **Strengths:**
+  * Ability to deploy massive creator rosters across beauty, gaming, food, and retail.
+  * Strong cross-channel integration (unifying TikTok Shop with wider digital media buying, PR, and TV).
+
+---
+
+### Key Questions to Ask When Choosing a UK Agency:
+
+1. **Are they an Official TikTok Shop Partner (TSP)?** 
+   * Agencies with verified TSP status have dedicated partner managers at TikTok, meaning direct troubleshooting support, early access to beta features (like GMV Max updates), and co-funding incentives.
+2. **Do they have their own LIVE studio?** 
+   * If your strategy relies on daily or weekly livestreams (common for beauty, fashion, and collectibles), check whether the agency has physical broadcast sets and trained presenters in the UK.
+3. **How do they handle affiliate creator outreach?** 
+   * The bulk of revenue on TikTok Shop is driven by open-affiliate and target-affiliate video seeding. Ask how many active UK creators they can sample your product to per month.
+4. **Do they handle shop health & compliance?** 
+   * TikTok Shop has strict UK delivery metrics, late-dispatch rates, and moderation rules. Ensure the agency monitors customer service, order fulfillment integrations, and listing violations.
