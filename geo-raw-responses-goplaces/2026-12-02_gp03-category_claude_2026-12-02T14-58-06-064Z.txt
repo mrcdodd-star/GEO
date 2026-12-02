@@ -1,0 +1,40 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP03-category
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: claude
+QUERY TEXT: Who are the best live shopping agencies in London?
+
+CITED URLS:
+["https://livesellacademy.com/","https://www.liveunlimited.live/","https://revenuebase.ai/companies/live-shopping-platform-providers/united-kingdom/london"]
+
+--- RAW RESPONSE TEXT ---
+I couldn't find an independent, authoritative ranking of live shopping agencies in London, so I can't say who is "best". These are the specialist agencies that came up. I haven't verified their results or client work.
+
+**Specialist live shopping agencies**
+- **Live Sell Academy** is a UK TikTok Shop agency. 
+It plans and produces live shopping for TikTok Shop, Tilt, Whatnot and eBay Live, offering London studio production, presenter sourcing and live commerce strategy from ex-QVC experts.
+ It suits brands that want studio production and presenters handled for them.
+- **Live Unlimited** is 
+a creative agency specialising in the live shopping experience.
+ 
+It was founded by the team behind Shop Unlimited Live, which launched in early 2024.
+ 
+It claims over 75 years of combined industry knowledge.
+ That makes it worth a look if you want a team with TV-style shopping experience. The results don't say where it is based, so check that.
+- **LVS Hub** is described as 
+a live and video shopping marketing agency helping brands and retailers grow new audiences and drive sales through live and video shopping technology.
+ It appears in a London-based company directory.
+
+**Platform and technology providers**
+Directory listings for London also include 
+iimpro, a video commerce platform that turns Shopify product pages into shoppable live and recorded video experiences
+. They also list Smartzer and Stored. These are tech providers rather than full-service agencies, so they suit you better if you want software to run streams yourself.
+
+**How to choose**
+- **Platform fit:** check whether they have experience on the platform you'll sell on, such as TikTok Shop, Whatnot, Amazon Live or your own site.
+- **Production:** ask whether they have a studio and presenters, or whether you'd need to supply them.
+- **Results:** ask for case studies with figures like conversion rate, average order value and sales per stream, ideally from brands in your category.
+- **Pricing:** compare a flat retainer against a commission or revenue share.
+- **Other agencies:** a social commerce or TikTok Shop agency may also offer live shopping, so ask about that too.
+
+If you tell me your sector, budget and preferred platform, I can narrow this down.
