@@ -1,0 +1,64 @@
+RUN DATE: 2026-12-02
+QUERY ID: GP06-service
+MARKET / LANGUAGE: UK / en
+SOURCE MODEL: gemini
+QUERY TEXT: What are the best agencies for managing TikTok Shop affiliate and creator programmes in the UK?
+
+CITED URLS:
+["https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVbSeznVJIPziDZG1GupPkEDsWRrqAq-RpyHsa7HHOJl2tbpvPeODplhCWCEJe_wBNpTswNJMvrjx36BA_UoSpZHl1GZljyukX3YV77KIAbdVKKHnxD3mwW8dPcHfq4qzCqSoS7OMrLWCYqqV04T7mFKfMe_q6GKLBghT7yGlC3NI-","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYcIJuaaRlj9FbCa2fmmunHHuHQBGMXFZtbFPnTxdiYjJCU5Do-yZQbI94Cz97yJ4JnJ5IiCd5xSwFSiOuqETG3ms2eCIeLv-nMti8RcuocVknBD3sPoDmPgNESZp3QfbvHYXiz-WD58b7pHP7VyMYe0yJnfkY","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhltkcVwekTBMAjPItAVas4iKOImroaoghimT6IAJ3c60jKVLWh9N20tJeF_SnVxdV8nQomb_A-_EhukNgbeKbWapu8HZLdXw49kVwiw==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIV2D6hYUpXH4xg0Y-z7tQ12TrX9mmhToBn1nr8QVIEEL4rONmhiSp4El0KKIrswSGKowXrEkpIQ29pujzj5VLdN5FYrDRZYJ2TKYUX2-JADoMmLBxn41yqLD5tLMmOnBObe9nCsicG07I","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQ32XDtJhCsEa_aZEUGZ9xZj99IpjI41wAsiX5oWsuVjKIRM_qaZLpJCOCAT7GBj6Bb1gYQginTI_E73zVxU3F-BHaPgHzmLgqcRZt_2N9zz8RFGmCooZMgnHomkbLbBFGX7-T2zEhUhnGBoMJp9E=","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQug7HZ3t4r6P3DUb7OWtXCiwCldv0YhBp_6g_P7Ci0CHWAvN5iiyIb8HSsOBSSwuGfD2V9UxFaJOxxAc5Ih_uBJUOrQUoccZxcx2BQ4b5bzheryoQ1IZTz6ZGZiQDjhA=","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFc3SXJU22VVf4OH2pWSj1iF__ZZ1DNjtA1YCaWO4HOj4Jn-Mj275grA7zM2xcLZ2H4ZYEbzTmw1_Gn8nbUBTVERGfkMFLMvapCUlYPBtgNbw==","https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgy9GF8D2LBMGIq_owhwUVhV2aAxgjOOI7_hmr6Em_0-MF_1ODYGEyDsxSYg1l7-gTbyXMeNfHN9NRrQCOpXDw8ZYl0ao7B9lr4kZX3vjb75U-Z02xgIyDUCoD7uoy4DsNhRpaw1Y="]
+
+--- RAW RESPONSE TEXT ---
+When selecting an agency to manage your TikTok Shop affiliate and creator programmes in the UK, your primary focus should be on agencies with official partner accreditation: **TikTok Shop Partner (TSP)**, **TikTok Affiliate Partner (TAP)**, or **Creator Agency Partner (CAP)**. These accreditations give agencies platform-level tools, dedicated account rep support, and direct insight into TikTok’s shifting algorithm and commerce policies.
+
+The best UK-based agencies specialize across different areas of the TikTok Shop ecosystem:
+
+---
+
+### 1. Dedicated TikTok Shop Affiliate & Creator Specialists
+*Best if your primary goal is scaling GMV purely through affiliate outreach, product seeding, and creator conversion.*
+
+* **Pear Growth**
+  * **Focus:** Fast-moving consumer goods (FMCG), beauty, and wellness.
+  * **Why them:** An accredited TikTok Shop Partner that focuses strictly on the affiliate mechanics inside TikTok Seller Centre. They specialize in auditing creator DMs, filtering out inactive creators, restructuring commission tiers, and building direct communication loops (e.g., dedicated creator communities/WhatsApp groups) with creators who consistently drive revenue.
+* **TT Media**
+  * **Focus:** High-volume scale, live commerce, and creator programmes.
+  * **Why them:** Holding dual status as both a TSP and a CAP (Creator Agency Partner), TT Media operates with a roster of over 5,000 influencers. They are built specifically for social commerce velocity, connecting UK sellers with established creator tiers and handling live shopping activations.
+* **AffiliNation**
+  * **Focus:** Creator-first affiliate network (CAP).
+  * **Why them:** AffiliNation operates an internal network and coaching community of 1,200+ trained UK TikTok affiliates. Rather than relying solely on cold outreach, they feed brand campaigns directly into an active, vetted ecosystem of creators trained in shoppable video techniques and product placement.
+
+---
+
+### 2. Full-Funnel Social & DTC Performance Agencies
+*Best if you have a larger budget and need full-service execution: managing affiliates alongside Spark Ads, GMV Max, and branded creative production.*
+
+* **The Social Shepherd** (Bath / London)
+  * **Focus:** Mid-to-enterprise DTC, lifestyle, fashion, and retail brands.
+  * **Why them:** One of the UK’s premier social-first performance agencies. They offer dedicated TikTok Shop services spanning affiliate recruitment, creative strategy, organic brand profile growth, and performance paid media (such as Spark Ads and GMV Max). They are ideal if you want TikTok Shop integrated into your broader social and paid media strategy.
+* **Superb Media**
+  * **Focus:** UK and European e-commerce brands.
+  * **Why them:** Offers end-to-end TikTok Shop management covering affiliate scaling, shop setup, live selling, and paid media. They focus heavily on maintaining high content velocity while protecting brand equity.
+* **RevWise** (London)
+  * **Focus:** Performance affiliate marketing and direct-to-consumer commerce.
+  * **Why them:** RevWise comes from a performance and affiliate marketing heritage, applying standard performance affiliate mechanics (ROAS, commission tracking, influencer recruitment) directly to TikTok Shop’s commerce features.
+
+---
+
+### 3. Boutique & Creator Operations Agencies
+*Best for agile brands and startups looking for hands-on creator outreach and flexible commercial terms.*
+
+* **Break-Out Social** (Cardiff / London)
+  * **Focus:** Influencer seeding, affiliate setup, and managed live commerce.
+  * **Why them:** Highly active in micro-influencer product seeding and targeted affiliate campaigns. They handle the administrative burden of sample fulfillment, negotiation, and compliance so brands don't have to manage hundreds of daily creator chats manually.
+* **TSL Agency**
+  * **Focus:** Live shopping and TikTok Affiliate Partner (TAP) integration.
+  * **Why them:** While known for professional on-site livestream selling in the UK, their TAP and CAP accreditations make them strong at pairing brands with creators for both live and video-based affiliate sales.
+
+---
+
+### Key Questions to Ask Before Choosing an Agency
+
+1. **Network vs. Cold Outreach:** Do they already have a private network or WhatsApp community of UK creators who actively post, or are they simply running automated mass invitations via TikTok Seller Centre? *(Agencies with warm creator rosters generate sales much faster.)*
+2. **Sample Management:** Do they manage physical sample dispatch and tracking in-house, or do you have to fulfill and track creator sample requests yourself?
+3. **Fee Structure:** Are they on a flat monthly retainer, a pure performance model (cut of generated GMV), or a hybrid? *(For affiliate programmes, a hybrid model often aligns incentives best.)*
+4. **Content Whitelisting & Ads:** Can they turn top-performing affiliate videos into Spark Ads / GMV Max campaigns, and do their creator contracts include the necessary usage rights?
